@@ -4,6 +4,8 @@
   "name": "Wuchepack: Winterabig",
   "kurz": "Fondue, Schlittle und Hochnäbel.",
   "farbe": "#FFFFFF",
+  "de": { "name": "Wochenpack: Winterabend", "kurz": "Fondue, Schlitteln und Hochnebel." },
+  "en": { "name": "Weekly pack: Winter night", "kurz": "Fondue, sledging and low fog." },
   "werWuerd": [
     "Wer würd am ehnschte bim erschte Schneeflöckli dur s ganz Huus «Es schneit!» rüefe?",
     "Wer würd am ehnschte bi de Schneeballschlacht d Siite wächsle und {name} i Rugge falle?",
