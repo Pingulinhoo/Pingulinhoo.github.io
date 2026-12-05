@@ -62,13 +62,21 @@
   <body>
     <main>
       <h1>Datenschutzerklärung</h1>
-      <p class="stand">App «Bisch en Eidgnoss?» für Android und iOS. Stand: November 2026.</p>
+      <p class="stand">App «Bisch en Eidgnoss?» für Android und iOS. Stand: Dezember 2026.</p>
 
       <h2>Kurz gesagt</h2>
       <ul>
-        <li>Du brauchst kein Konto. Die App hat keinen eigenen Server.</li>
+        <li>Für die Spiele auf dem Handy brauchst du kein Konto.</li>
         <li>
-          Spielernamen, eigene Karten, Quiz-Resultate und der Spielstand bleiben auf deinem Gerät, ausser du teilst
+          Für «Di 7 vom Tag» und das Online-Duell erstellst du ein Konto mit Benutzername, E-Mail-Adresse und Passwort.
+          Die E-Mail-Adresse sehen andere nicht. Dann speichert die App deinen Benutzernamen, deine Freunde, deine Duelle mit Ranglisten-Punkten,
+          Chat-Nachrichten im Duell, deine Tagesresultate (bei den Schätzfragen mit Benutzername in der Tagesrangliste),
+          eingereichte Fragen und deine Stimmen dazu, Party-Räume für Stadt Land Fluss mit Namen und Antworten, einen
+          allfälligen Eintrag auf der Warteliste und deine Meldungen bei Google Firebase. Die Datenbank liegt in Zürich,
+          die Anmeldung bearbeitet Google auch in den USA. Löschen kannst du das Konto selbst in der App.
+        </li>
+        <li>
+          Spielernamen (ausser beim Online-Duell), eigene Karten, Quiz-Resultate und der Spielstand bleiben auf deinem Gerät, ausser du teilst
           selbst etwas. Steht in einer geteilten Karte ein Spielername, ist er auch im Bild.
         </li>
         <li>Neue Karten für das Wuchepack lädt die App von GitHub Pages. Dabei erhält GitHub deine IP-Adresse.</li>
@@ -94,16 +102,25 @@
         </li>
         <li>deine Quiz-Einstellungen, zum Beispiel ob du allein oder in der Runde spielst und wie viele Fragen,</li>
         <li>das zuletzt geladene Wuchepack und bis wann ein Bonus-Paket freigeschaltet ist,</li>
-        <li>ob du den Ton an- oder ausgeschaltet hast.</li>
+        <li>ob du den Ton an- oder ausgeschaltet hast,</li>
+        <li>
+          online: ob du angemeldet bist, wen du blockiert hast, eine angefangene Runde, das gewählte Spiel mit Stufe,
+          deine Serie bei «Di 7 vom Tag», welche Fragen du online schon hattest (damit neue zuerst kommen), über welche
+          eingereichten Fragen du abgestimmt hast und wie viele Fragen du heute eingereicht hast.
+        </li>
       </ul>
-      <p>Diese Angaben schickt die App weder an uns noch an Dritte.</p>
+      <p>
+        Diese Angaben schickt die App weder an uns noch an Dritte, ausser was für die Online-Spiele nötig ist (siehe
+        Abschnitt Online-Spiele).
+      </p>
       <p>
         Je nach Einstellung deines Geräts nimmt das Betriebssystem App-Daten in die Geräte-Sicherung auf (Google-Sicherung
         auf Android, iCloud auf iOS). Das steuerst du in den Einstellungen deines Geräts.
       </p>
       <p>
         Löschen kannst du die Angaben jederzeit: Spielernamen und eigene Karten direkt in der App. Alles zusammen löschst
-        du auf Android über «Speicher löschen» in den App-Einstellungen, auf iOS, indem du die App löschst.
+        du auf Android über «Speicher löschen» in den App-Einstellungen, auf iOS, indem du die App löschst. Dein
+        Online-Konto bleibt dabei bestehen. Es löschst du in der App unter Online-Duell › Konto löschen.
       </p>
 
       <h2>Karte teilen</h2>
@@ -125,6 +142,104 @@
         Die Bestenliste vom Blitz gilt nur für dein Gerät und wird nirgends hochgeladen. Tippst du nach einer Runde auf
         «Öpper usefordere», öffnet die App den Teilen-Dialog mit einem kurzen Text: deine Punktzahl und der Name der
         App, aber nicht dein Name. Gibt es keinen Teilen-Dialog, kopiert die App den Text in die Zwischenablage.
+      </p>
+
+      <h2>Online-Spiele: Konto, Online-Duell und «Di 7 vom Tag»</h2>
+      <p>
+        Die Online-Spiele nutzen Firebase, einen Dienst von Google Ireland Limited und Google LLC. Dafür erstellst du ein
+        Konto mit Benutzername, E-Mail-Adresse und Passwort. Telefonnummer oder deinen echten Namen brauchst du nicht.
+        Die E-Mail-Adresse liegt nur bei der Anmeldung von Firebase (Firebase Authentication), nicht in der Datenbank mit
+        den Spielständen. Andere Nutzerinnen und Nutzer sehen sie nicht. Wir verwenden sie für die Anmeldung und, wenn du
+        «Passwort vergessen?» tippst, für eine Mail mit einem Link zum Zurücksetzen. Diese Mail verschickt Google für uns.
+        Werbung oder Newsletter schicken wir dir nicht. Wir sehen die E-Mail-Adresse in der Firebase-Konsole, geben sie
+        aber nicht weiter. Für die Anmeldung und das Zurücksetzen bearbeitet Google sie auch in den USA (Garantien siehe
+        unten). Löschst du dein Konto, ist die Adresse sofort weg. Versuchst du ein Konto mit einer Adresse zu erstellen,
+        die schon angemeldet ist, sagt dir die App das. Vom Passwort speichert Google nur einen Hash (Firebase nutzt eine
+        abgewandelte Form von scrypt), wir sehen es nie. Solange du kein Online-Spiel öffnest, schickt die App nichts an
+        Firebase.
+      </p>
+      <p>In der Datenbank (Cloud Firestore, Standort Zürich) speichert die App:</p>
+      <ul>
+        <li>
+          deinen Benutzernamen (3 bis 15 Zeichen), eine zufällige Kennung deines Kontos, die Zuordnung des klein
+          geschriebenen Benutzernamens zu dieser Kennung und den Zeitpunkt, an dem du das Konto erstellt hast,
+        </li>
+        <li>deine Freundesliste: Benutzernamen und Kennungen der Personen, die du hinzugefügt hast,</li>
+        <li>
+          deine Duelle: wer gegen wen spielt, die Namen beider, das Spiel und die Stufe, die gewählten Kategorien und
+          Fragen, welche Fragen ihr richtig beantwortet habt, wer an der Reihe ist, wann zuletzt gespielt wurde und, falls
+          jemand aufgegeben oder 48 Stunden nicht gespielt hat, wer das war,
+        </li>
+        <li>
+          für die Rangliste: deine Punkte (Sieg 3, Unentschieden 1), deine Punkte pro Spiel und welche Duelle schon
+          gezählt sind. Die Ranglisten zeigen Benutzernamen, Level und Punkte, gesamt und pro Spiel,
+        </li>
+        <li>
+          Chat-Nachrichten im Duell (Text, Absender-Kennung, Zeitpunkt): Sie werden online gespeichert und nur dein
+          Gegenüber im Duell sieht sie. Löschst du dein Konto, werden deine Nachrichten gelöscht,
+        </li>
+        <li>
+          wenn du eine Frage einreichst: Frage, Antworten, Quiz, Stufe, deinen Benutzernamen, deine Kennung, den Zeitpunkt
+          und wie viele Daumen hoch und runter sie bekommen hat. Andere Angemeldete sehen die Frage mit deinem
+          Benutzernamen, zuerst zum Abstimmen und, wenn sie angenommen ist, im Duell,
+        </li>
+        <li>
+          wenn du über eine Frage abstimmst: deine Stimme (hoch oder runter) mit deiner Kennung und in deinem Profil,
+          über welche Fragen du abgestimmt hast. Wie jemand abgestimmt hat, zeigt die App niemandem,
+        </li>
+        <li>
+          bei «Di 7 vom Tag»: für jeden gespielten Tag, welche der sieben Fragen du richtig hattest, wann du fertig
+          warst, und die Tage, an denen du gespielt hast. Daraus zählt die App, wie viele mitgespielt haben, den Schnitt
+          und wie viel Prozent jede Frage gewusst haben. In dieser Statistik erscheint dein Name nicht. Die Resultate
+          sind aber mit deiner Kennung verknüpft, und weil Angemeldete Kennung und Benutzername im Profil lesen können,
+          lassen sie sich dir zuordnen. Bei den Schätzfragen von «Di 7 vom Tag» speichert die App für jeden gespielten Tag
+          deinen Benutzernamen und deine Punkte (pro Frage und total) online und zeigt sie allen Angemeldeten in der Tagesrangliste,
+        </li>
+        <li>
+          wenn du einen Zufallsgegner suchst: deinen Namen, das Spiel, die Stufe und den Zeitpunkt auf der Warteliste,
+          bis jemand gegen dich antritt, du abbrichst oder dich abmeldest,
+        </li>
+        <li>
+          im Party-Raum: den Raum-Code, die Benutzernamen und Kennungen der Personen im Raum, Runde, Buchstaben und
+          Startzeit sowie die Antworten aller bei Stadt Land Fluss. Alle im Raum sehen Namen und Antworten der anderen,
+        </li>
+        <li>
+          wenn du jemanden blockierst und meldest oder eine Frage meldest: deine Kennung, die Kennung und den Namen der
+          gemeldeten Person, das Duell oder die Frage, den Grund und den Zeitpunkt.
+        </li>
+      </ul>
+      <p>
+        Technisch können alle angemeldeten Nutzerinnen und Nutzer der App Benutzernamen, Freundeslisten, Punkte, die
+        Warteliste, die Tagesresultate, die Party-Räume (Code, Namen, Runde), eingereichte Fragen und bei welchen Fragen
+        jemand abgestimmt hat (nicht wie) lesen. Duelle und ihre Chat-Nachrichten können nur die zwei Beteiligten lesen,
+        die Antworten in einem Party-Raum nur die Personen in diesem Raum. Wir und Google haben technisch Zugriff auf alle
+        Daten. Es gibt keine Fotos und keinen Standort.
+      </p>
+      <p>
+        Blockieren und Melden ist ein Knopf. Die Liste, wen du blockiert hast, liegt nur auf deinem Gerät. Die Meldung
+        geht an uns.
+      </p>
+      <p>
+        Wie bei jeder Verbindung ins Internet erhält Google dabei technische Daten wie deine IP-Adresse. Die Anmeldung
+        bearbeitet Google in den USA, gestützt auf die unten bei der Werbung genannten Garantien (Standardvertragsklauseln,
+        Swiss-U.S. Data Privacy Framework; siehe
+        <a href="https://firebase.google.com/support/privacy">Datenschutz bei Firebase</a>).
+      </p>
+      <p>
+        Grundlage ist, dass du die Online-Spiele nutzen willst. Meldungen lesen wir, um Missbrauch zu stoppen. Die Daten
+        bleiben gespeichert, bis du dein Konto löschst. Das geht selbst in der App: Online-Duell › Konto löschen, zur
+        Bestätigung mit deinem Passwort. Die App löscht dann sofort dein Profil mit Freundesliste, deinen Benutzernamen,
+        deinen Eintrag auf der Warteliste, deine Tagesresultate (auch die Schätzfragen in der Tagesrangliste), deine
+        Duelle mit deinen Chat-Nachrichten (sie verschwinden damit auch beim Gegner), deine eingereichten Fragen (auch
+        angenommene, sie fallen dann aus dem Spiel), deine Stimmen und das Konto selbst mit deiner E-Mail-Adresse.
+        Nicht automatisch gelöscht werden Party-Räume, in denen du mitgespielt hast (Name und Antworten); auf Anfrage
+        an die Adresse unten löschen wir sie.
+        Die Zahl der Daumen bei Fragen anderer bleibt, ohne Bezug zu dir. In den Freundeslisten anderer bleibt dein Name stehen, bis sie ihn entfernen oder dich
+        herausfordern wollen, dann entfernt ihn die App. Hast du das Passwort vergessen, setzt du es mit «Passwort
+        vergessen?» zurück. Kommst du gar nicht mehr in die App, schreib uns von der E-Mail-Adresse deines Kontos mit
+        deinem Benutzernamen an
+        <a href="mailto:supportbischeneidgenoss@gmail.com">supportbischeneidgenoss@gmail.com</a>, dann löschen wir es.
+        Meldungen bewahren wir so lange auf, wie es zum Schutz vor Missbrauch nötig ist.
       </p>
 
       <h2>Neue Karten (Wuchepack)</h2>
@@ -173,7 +288,7 @@
       </p>
       <p>
         Wo es vorgeschrieben ist, fragt die App beim ersten Start mit einem Dialog von Google nach deiner Einwilligung.
-        Deine Wahl kannst du später in der App unter «Datenschutz» mit dem Knopf «Werbe-Iistellige» (Einstellungen für Werbung) ändern, sofern
+        Deine Wahl kannst du später in der App unter «Datenschutz» mit dem Knopf «Werbe-Iistellige» (auf Hochdeutsch «Werbe-Einstellungen») ändern, sofern
         Google diese Einstellung für dein Land anbietet. Auf iOS fragt die App zusätzlich, ob sie die Werbe-ID verwenden
         darf. Sagst du Nein, siehst du trotzdem Werbung, aber ohne diese Kennung. Auf Android kannst du die Werbe-ID in
         den Einstellungen des Geräts zurücksetzen oder löschen.
@@ -198,9 +313,12 @@
 
       <h2>Alter</h2>
       <p>
-        Die App richtet sich an Personen ab 13 Jahren. Die Karten und Fragen der App enthalten keine Inhalte zu Sex,
-        Alkohol oder Drogen. Karten, die du selbst schreibst, bleiben auf deinem Gerät. Für ihren Inhalt bist du selbst
-        verantwortlich.
+        Die App richtet sich an Personen ab 13 Jahren. Die mitgelieferten Karten und Fragen enthalten keine Inhalte zu
+        Sex, Alkohol oder Drogen. Karten, die du selbst schreibst, bleiben auf deinem Gerät. Für ihren Inhalt bist du selbst
+        verantwortlich. Im Online-Duell gibt es einen Chat nur zwischen den zwei Beteiligten (Smileys, fertige Sätze, kurzer Text). Die App filtert Benutzernamen, Chat-Texte und eingereichte Fragen
+        mit einer einfachen Wortliste, ganz ausschliessen kann sie Beleidigungen aber nicht. Eingereichte Fragen prüfen
+        die Spielerinnen und Spieler mit Daumen hoch oder runter; wir prüfen sie nicht vorab. Gegner und Fragen kannst du
+        melden, Fragen beim Abstimmen und im Duell, Gegner auch blockieren.
       </p>
 
       <h2>Deine Rechte</h2>
@@ -210,9 +328,10 @@
         Deine Einwilligung zu personalisierter Werbung kannst du jederzeit widerrufen, wie oben beschrieben.
       </p>
       <p>
-        Wir selbst speichern keine Daten über dich, ausser du schreibst uns. Dann verwenden wir deine E-Mail-Adresse und
-        deine Nachricht nur, um dir zu antworten. Für Daten, die Google oder GitHub bearbeiten, wendest du dich am
-        einfachsten direkt an diese Unternehmen. Bei Fragen erreichst du uns über die Kontaktangabe am Ende dieser Seite.
+        Wir selbst speichern keine Daten über dich, ausser du nutzt die Online-Spiele (siehe oben) oder schreibst uns.
+        Dann verwenden wir deine E-Mail-Adresse und deine Nachricht nur, um dir zu antworten. Für Daten, die Google für
+        die Werbung oder GitHub bearbeiten, wendest du dich am einfachsten direkt an diese Unternehmen. Anfragen zu den
+        Daten der Online-Spiele beantworten wir selbst. Bei Fragen erreichst du uns über die Kontaktangabe am Ende dieser Seite.
       </p>
       <p>
         Beschweren kannst du dich beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) und, wenn die
@@ -226,8 +345,9 @@
       </p>
 
       <p class="klein">
-        Verantwortlich: Sascha Wyss, Abtwil SG, Schweiz. Kontakt: die E-Mail-Adresse auf
-        <a href="https://pingulinhoo.github.io/">pingulinhoo.github.io</a>, die auch im Store-Eintrag der App steht.
+        Verantwortlich: Sascha Wyss, Abtwil SG, Schweiz. Kontakt:
+        <a href="mailto:supportbischeneidgenoss@gmail.com">supportbischeneidgenoss@gmail.com</a>. Weitere Angaben auf
+        <a href="https://pingulinhoo.github.io/">pingulinhoo.github.io</a> und im Store-Eintrag der App.
       </p>
     </main>
   </body>
