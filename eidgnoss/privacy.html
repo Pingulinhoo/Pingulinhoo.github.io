@@ -71,8 +71,8 @@
           Für «Di 7 vom Tag» und das Online-Duell erstellst du ein Konto mit Benutzername, E-Mail-Adresse und Passwort.
           Die E-Mail-Adresse sehen andere nicht. Dann speichert die App deinen Benutzernamen, deine Freunde, deine Duelle mit Ranglisten-Punkten,
           Chat-Nachrichten im Duell, deine Tagesresultate (bei den Schätzfragen mit Benutzername in der Tagesrangliste),
-          eingereichte Fragen und deine Stimmen dazu, Party-Räume für Stadt Land Fluss mit Namen und Antworten, einen
-          allfälligen Eintrag auf der Warteliste und deine Meldungen bei Google Firebase. Die Datenbank liegt in Zürich,
+          eingereichte Fragen und deine Stimmen dazu, Party-Räume für Stadt Land Fluss mit Namen und Antworten, Jass-Tische mit
+          Namen und Spielzügen, einen allfälligen Eintrag auf der Warteliste und deine Meldungen bei Google Firebase. Die Datenbank liegt in Zürich,
           die Anmeldung bearbeitet Google auch in den USA. Löschen kannst du das Konto selbst in der App.
         </li>
         <li>
@@ -209,13 +209,18 @@
           Startzeit sowie die Antworten aller bei Stadt Land Fluss. Alle im Raum sehen Namen und Antworten der anderen,
         </li>
         <li>
+          am Jass-Tisch: den Tisch-Code, die Benutzernamen und Kennungen der vier Personen am Tisch, den Spielstand und
+          alle gespielten Züge (Trumpf, Schieben, gespielte Karten). Die vier am Tisch sehen die Namen der anderen und
+          die gespielten Karten; die Karten in der Hand der anderen zeigt die App nicht,
+        </li>
+        <li>
           wenn du jemanden blockierst und meldest oder eine Frage meldest: deine Kennung, die Kennung und den Namen der
           gemeldeten Person, das Duell oder die Frage, den Grund und den Zeitpunkt.
         </li>
       </ul>
       <p>
         Technisch können alle angemeldeten Nutzerinnen und Nutzer der App Benutzernamen, Freundeslisten, Punkte, den Zeitpunkt «zuletzt online», die
-        Warteliste, die Tagesresultate, die Party-Räume (Code, Namen, Runde), eingereichte Fragen und bei welchen Fragen
+        Warteliste, die Tagesresultate, die Party-Räume (Code, Namen, Runde), die Jass-Tische (Code, Namen, Züge), eingereichte Fragen und bei welchen Fragen
         jemand abgestimmt hat (nicht wie) lesen. Duelle und ihre Chat-Nachrichten können nur die zwei Beteiligten lesen,
         die Antworten in einem Party-Raum nur die Personen in diesem Raum. Wir und Google haben technisch Zugriff auf alle
         Daten. Es gibt keine Fotos und keinen Standort.
@@ -237,8 +242,9 @@
         deinen Eintrag auf der Warteliste, deine Tagesresultate (auch die Schätzfragen in der Tagesrangliste), deine
         Duelle mit deinen Chat-Nachrichten (sie verschwinden damit auch beim Gegner), deine eingereichten Fragen (auch
         angenommene, sie fallen dann aus dem Spiel), deine Stimmen und das Konto selbst mit deiner E-Mail-Adresse.
-        Nicht automatisch gelöscht werden Party-Räume, in denen du mitgespielt hast (Name und Antworten); auf Anfrage
-        an die Adresse unten löschen wir sie.
+        Party-Räume und Jass-Tische (mit Namen, Antworten und Zügen) löscht die Datenbank ungefähr eine Woche nach dem
+        Erstellen automatisch, unabhängig von deinem Konto. Räume aus älteren App-Versionen ohne dieses Ablaufdatum
+        löschen wir auf Anfrage an die Adresse unten.
         Die Zahl der Daumen bei Fragen anderer bleibt, ohne Bezug zu dir. In den Freundeslisten anderer bleibt dein Name stehen, bis sie ihn entfernen oder dich
         herausfordern wollen, dann entfernt ihn die App. Hast du das Passwort vergessen, setzt du es mit «Passwort
         vergessen?» zurück. Kommst du gar nicht mehr in die App, schreib uns von der E-Mail-Adresse deines Kontos mit
@@ -323,7 +329,8 @@
         verantwortlich. Im Online-Duell gibt es einen Chat nur zwischen den zwei Beteiligten (Smileys, fertige Sätze, kurzer Text). Die App filtert Benutzernamen, Chat-Texte und eingereichte Fragen
         mit einer einfachen Wortliste, ganz ausschliessen kann sie Beleidigungen aber nicht. Eingereichte Fragen prüfen
         die Spielerinnen und Spieler mit Daumen hoch oder runter; wir prüfen sie nicht vorab. Gegner und Fragen kannst du
-        melden, Fragen beim Abstimmen und im Duell, Gegner auch blockieren.
+        melden, Fragen beim Abstimmen und im Duell, Gegner auch blockieren. Was in den Online-Spielen erlaubt ist, steht
+        in den <a href="https://pingulinhoo.github.io/eidgnoss/nutzungsbedingungen.html">Nutzungsbedingungen</a>.
       </p>
 
       <h2>Deine Rechte</h2>
