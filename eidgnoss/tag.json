@@ -10,8 +10,16 @@
         "info": "Das Roman-Teleskop gilt als Nachfolger von Hubble und soll pro Jahr über 500 Terabyte Daten liefern.",
         "quelle": "https://www.srf.ch/news/international/weltraumforschung-nasa-zeigt-erste-bilder-vom-nancy-grace-roman-space-telescope",
         "medium": "SRF",
-        "de": { "frage": "Die Nasa zeigt erste Bilder des Roman-Teleskops. Wie weit ist der Galaxienhaufen Abell 3128 entfernt?", "einheit": "Millionen Lichtjahre", "info": "Das Roman-Teleskop gilt als Nachfolger von Hubble und soll pro Jahr über 500 Terabyte Daten liefern." },
-        "en": { "frage": "NASA showed the first images from the Roman telescope. How far away is the galaxy cluster Abell 3128?", "einheit": "million light-years", "info": "The Roman telescope is seen as Hubble's successor and should deliver over 500 terabytes of data per year." }
+        "de": {
+          "frage": "Die Nasa zeigt erste Bilder des Roman-Teleskops. Wie weit ist der Galaxienhaufen Abell 3128 entfernt?",
+          "einheit": "Millionen Lichtjahre",
+          "info": "Das Roman-Teleskop gilt als Nachfolger von Hubble und soll pro Jahr über 500 Terabyte Daten liefern."
+        },
+        "en": {
+          "frage": "NASA showed the first images from the Roman telescope. How far away is the galaxy cluster Abell 3128?",
+          "einheit": "million light-years",
+          "info": "The Roman telescope is seen as Hubble's successor and should deliver over 500 terabytes of data per year."
+        }
       },
       {
         "frage": "Frankriich wott acht wiiteri AKW baue. Wie vill AKW sind det hüt scho am Netz?",
@@ -20,8 +28,16 @@
         "info": "Dazu kommen sechs bereits beschlossene neue Kraftwerke, die ab 2038 laufen sollen.",
         "quelle": "https://www.srf.ch/news/international/fuer-die-klimaziele-frankreich-will-acht-weitere-atomkraftwerke-bauen",
         "medium": "SRF",
-        "de": { "frage": "Frankreich will acht weitere AKW bauen. Wie viele AKW sind dort heute schon am Netz?", "einheit": "AKW", "info": "Dazu kommen sechs bereits beschlossene neue Kraftwerke, die ab 2038 laufen sollen." },
-        "en": { "frage": "France plans eight more nuclear plants. How many are already connected to the grid today?", "einheit": "nuclear plants", "info": "Six new plants already approved come on top, due to run from 2038." }
+        "de": {
+          "frage": "Frankreich will acht weitere AKW bauen. Wie viele AKW sind dort heute schon am Netz?",
+          "einheit": "AKW",
+          "info": "Dazu kommen sechs bereits beschlossene neue Kraftwerke, die ab 2038 laufen sollen."
+        },
+        "en": {
+          "frage": "France plans eight more nuclear plants. How many are already connected to the grid today?",
+          "einheit": "nuclear plants",
+          "info": "Six new plants already approved come on top, due to run from 2038."
+        }
       },
       {
         "frage": "Indie vergrösseret sis Parlament. Wie vill Sitz söll s Unterhuus nachher ha? (bis jetzt 543)",
@@ -30,8 +46,16 @@
         "info": "Heute vertritt eine Abgeordnete oder ein Abgeordneter im Schnitt rund zweieinhalb Millionen Menschen.",
         "quelle": "https://www.srf.ch/news/international/wahlreform-in-indien-ein-abgeordneter-auf-zweieinhalb-millionen-menschen",
         "medium": "SRF",
-        "de": { "frage": "Indien vergrössert sein Parlament. Wie viele Sitze soll das Unterhaus danach haben? (bisher 543)", "einheit": "Sitze", "info": "Heute vertritt eine Abgeordnete oder ein Abgeordneter im Schnitt rund zweieinhalb Millionen Menschen." },
-        "en": { "frage": "India is enlarging its parliament. How many seats will the lower house have afterwards? (so far 543)", "einheit": "seats", "info": "Today each member represents about two and a half million people on average." }
+        "de": {
+          "frage": "Indien vergrössert sein Parlament. Wie viele Sitze soll das Unterhaus danach haben? (bisher 543)",
+          "einheit": "Sitze",
+          "info": "Heute vertritt eine Abgeordnete oder ein Abgeordneter im Schnitt rund zweieinhalb Millionen Menschen."
+        },
+        "en": {
+          "frage": "India is enlarging its parliament. How many seats will the lower house have afterwards? (so far 543)",
+          "einheit": "seats",
+          "info": "Today each member represents about two and a half million people on average."
+        }
       },
       {
         "frage": "Wie vill LED-Liechtli lüüchted i de Wiehnachtsbeleuchtig vo de Oxford Street z London?",
@@ -40,8 +64,16 @@
         "info": "Laut SRF sind es mehr als 300'000 LED-Lichter, eine der bekanntesten Beleuchtungen Europas.",
         "quelle": "https://www.srf.ch/news/international/festtagszauber-die-spektakulaersten-weihnachtsbeleuchtungen-der-welt",
         "medium": "SRF",
-        "de": { "frage": "Wie viele LED-Lichter leuchten in der Weihnachtsbeleuchtung der Oxford Street in London?", "einheit": "LED-Lichter", "info": "Laut SRF sind es mehr als 300'000 LED-Lichter, eine der bekanntesten Beleuchtungen Europas." },
-        "en": { "frage": "How many LED lights shine in the Christmas lights of Oxford Street in London?", "einheit": "LED lights", "info": "According to SRF it is more than 300,000 LEDs, one of the best-known displays in Europe." }
+        "de": {
+          "frage": "Wie viele LED-Lichter leuchten in der Weihnachtsbeleuchtung der Oxford Street in London?",
+          "einheit": "LED-Lichter",
+          "info": "Laut SRF sind es mehr als 300'000 LED-Lichter, eine der bekanntesten Beleuchtungen Europas."
+        },
+        "en": {
+          "frage": "How many LED lights shine in the Christmas lights of Oxford Street in London?",
+          "einheit": "LED lights",
+          "info": "According to SRF it is more than 300,000 LEDs, one of the best-known displays in Europe."
+        }
       },
       {
         "frage": "Las Vegas: En Tourist hät de Flamingo «Peachy» klaut. Wie alt isch de Vogel gsi?",
@@ -50,8 +82,16 @@
         "info": "Der Kanadier wurde wegen Tierquälerei verurteilt und muss jährlich 100 Stunden im Tierschutz arbeiten.",
         "quelle": "https://www.srf.ch/news/international/tierquaelerei-tourist-klaut-flamingo-in-las-vegas-19-monate-auf-bewaehrung",
         "medium": "SRF",
-        "de": { "frage": "Las Vegas: Ein Tourist hat den Flamingo «Peachy» gestohlen. Wie alt war der Vogel?", "einheit": "Jahre", "info": "Der Kanadier wurde wegen Tierquälerei verurteilt und muss jährlich 100 Stunden im Tierschutz arbeiten." },
-        "en": { "frage": "Las Vegas: a tourist stole the flamingo «Peachy». How old was the bird?", "einheit": "years", "info": "The Canadian was convicted of animal cruelty and must do 100 hours of animal welfare work each year." }
+        "de": {
+          "frage": "Las Vegas: Ein Tourist hat den Flamingo «Peachy» gestohlen. Wie alt war der Vogel?",
+          "einheit": "Jahre",
+          "info": "Der Kanadier wurde wegen Tierquälerei verurteilt und muss jährlich 100 Stunden im Tierschutz arbeiten."
+        },
+        "en": {
+          "frage": "Las Vegas: a tourist stole the flamingo «Peachy». How old was the bird?",
+          "einheit": "years",
+          "info": "The Canadian was convicted of animal cruelty and must do 100 hours of animal welfare work each year."
+        }
       },
       {
         "frage": "En Künstler in Japan hät mit KI Fake-Datesätz gmacht, zum Cyberkriminelli z narre. Wie vill?",
@@ -60,8 +100,16 @@
         "info": "Das Projekt soll 2027 in einer Ausstellung gezeigt werden.",
         "quelle": "https://www.watson.ch/digital/japan/221250179-aktivist-erstellt-600-millionen-gefaelschte-datensaetze-aus-gruenden",
         "medium": "watson",
-        "de": { "frage": "Ein Künstler in Japan hat mit KI Fake-Datensätze erstellt, um Cyberkriminelle zu täuschen. Wie viele?", "einheit": "Millionen Datensätze", "info": "Das Projekt soll 2027 in einer Ausstellung gezeigt werden." },
-        "en": { "frage": "An artist in Japan used AI to create fake data records to trick cybercriminals. How many?", "einheit": "million records", "info": "The project is to be shown in an exhibition in 2027." }
+        "de": {
+          "frage": "Ein Künstler in Japan hat mit KI Fake-Datensätze erstellt, um Cyberkriminelle zu täuschen. Wie viele?",
+          "einheit": "Millionen Datensätze",
+          "info": "Das Projekt soll 2027 in einer Ausstellung gezeigt werden."
+        },
+        "en": {
+          "frage": "An artist in Japan used AI to create fake data records to trick cybercriminals. How many?",
+          "einheit": "million records",
+          "info": "The project is to be shown in an exhibition in 2027."
+        }
       },
       {
         "frage": "Wie lang isch de Stau vor em Gotthard-Nordportal Richtig Süde am 8. Dezember gsi?",
@@ -70,8 +118,144 @@
         "info": "Der Zeitverlust betrug kurz vor 18 Uhr bis zu drei Stunden und 15 Minuten.",
         "quelle": "https://www.watson.ch/schweiz/auto/774020420-18-kilometer-stau-vor-dem-gotthard-nordportal",
         "medium": "watson",
-        "de": { "frage": "Wie lang war der Stau vor dem Gotthard-Nordportal Richtung Süden am 8. Dezember?", "einheit": "Kilometer", "info": "Der Zeitverlust betrug kurz vor 18 Uhr bis zu drei Stunden und 15 Minuten." },
-        "en": { "frage": "How long was the traffic jam at the Gotthard north portal heading south on 8 December?", "einheit": "kilometres", "info": "Just before 6 pm, delays reached up to three hours and 15 minutes." }
+        "de": {
+          "frage": "Wie lang war der Stau vor dem Gotthard-Nordportal Richtung Süden am 8. Dezember?",
+          "einheit": "Kilometer",
+          "info": "Der Zeitverlust betrug kurz vor 18 Uhr bis zu drei Stunden und 15 Minuten."
+        },
+        "en": {
+          "frage": "How long was the traffic jam at the Gotthard north portal heading south on 8 December?",
+          "einheit": "kilometres",
+          "info": "Just before 6 pm, delays reached up to three hours and 15 minutes."
+        }
+      }
+    ],
+    "2026-12-09": [
+      {
+        "frage": "In Zhuhai lauft Chinas grössti Luftfahrtschau. Wie vill Ussteller mached mit?",
+        "antwort": 1100,
+        "einheit": "Ussteller",
+        "info": "Laut Staatsmedie sinds meh als 1100. D Mäss findet alli zwei Jahr statt.",
+        "quelle": "https://www.srf.ch/news/international/airshow-china-2026-chinas-groesste-luftfahrtschau-hat-begonnen",
+        "medium": "SRF",
+        "de": {
+          "frage": "In Zhuhai läuft Chinas grösste Luftfahrtschau. Wie viele Aussteller nehmen teil?",
+          "einheit": "Aussteller",
+          "info": "Laut Staatsmedien sind es mehr als 1100. Die Messe findet alle zwei Jahre statt."
+        },
+        "en": {
+          "frage": "China's biggest air show is under way in Zhuhai. How many exhibitors are taking part?",
+          "einheit": "exhibitors",
+          "info": "According to state media, more than 1100. The show takes place every two years."
+        }
+      },
+      {
+        "frage": "UNO-Wasserkonferenz in Abu Dhabi: Wie vill Mänsche lided under akuter Wasserknappheit?",
+        "antwort": 900,
+        "einheit": "Millione Mänsche",
+        "info": "Laut ere neue UNO-Studie sinds meh als 900 Millione.",
+        "quelle": "https://www.srf.ch/news/international/kampf-gegen-die-duerre-uno-wasserkonferenz-beraet-in-abu-dhabi",
+        "medium": "SRF",
+        "de": {
+          "frage": "UNO-Wasserkonferenz in Abu Dhabi: Wie viele Menschen leiden unter akuter Wasserknappheit?",
+          "einheit": "Millionen Menschen",
+          "info": "Laut einer neuen UNO-Studie sind es mehr als 900 Millionen."
+        },
+        "en": {
+          "frage": "UN water conference in Abu Dhabi: how many people suffer from acute water scarcity?",
+          "einheit": "million people",
+          "info": "According to a new UN study, more than 900 million."
+        }
+      },
+      {
+        "frage": "Bi Deezer: Wie vill Prozent vo de neu uueglade Songs sind zletscht vo KI gsi?",
+        "antwort": 40,
+        "einheit": "Prozent",
+        "info": "Fast 40 Prozent. Youtube gaht jetzt gäge KI-Klonstimme und Musik-Spam vor.",
+        "quelle": "https://www.srf.ch/news/international/kuenstliche-intelligenz-youtube-geht-gegen-ki-klonstimmen-und-musik-spam-vor",
+        "medium": "SRF",
+        "de": {
+          "frage": "Bei Deezer: Wie viel Prozent der neu hochgeladenen Titel stammten zuletzt von KI?",
+          "einheit": "Prozent",
+          "info": "Fast 40 Prozent. Youtube geht nun gegen KI-Klonstimmen und Musik-Spam vor."
+        },
+        "en": {
+          "frage": "At Deezer: what percentage of newly uploaded tracks were recently AI-generated?",
+          "einheit": "percent",
+          "info": "Almost 40 percent. YouTube is now cracking down on AI voice clones and music spam."
+        }
+      },
+      {
+        "frage": "Grossbritannie plant es Social-Media-Verbot under 16. Wie vill Plattforme wäred tabu?",
+        "antwort": 200,
+        "einheit": "Plattforme",
+        "info": "Rund 200 Plattforme. S Gsetz söll am 26. Mai 2027 in Chraft träte.",
+        "quelle": "https://www.srf.ch/news/international/vorbild-australien-grossbritannien-treibt-social-media-verbot-fuer-jugendliche-voran",
+        "medium": "SRF",
+        "de": {
+          "frage": "Grossbritannien plant ein Social-Media-Verbot unter 16. Wie viele Plattformen wären tabu?",
+          "einheit": "Plattformen",
+          "info": "Etwa 200 Plattformen. Das Gesetz soll am 26. Mai 2027 in Kraft treten."
+        },
+        "en": {
+          "frage": "Britain plans a social media ban for under-16s. How many platforms would be off-limits?",
+          "einheit": "platforms",
+          "info": "About 200 platforms. The law is due to take effect on 26 May 2027."
+        }
+      },
+      {
+        "frage": "Verstappen hät in Abu Dhabi gwunne. De wievilt Formel-1-Sieg i sinere Karriere isch das gsi?",
+        "antwort": 76,
+        "einheit": "Siege",
+        "info": "Es isch sin 5. Sieg vom Jahr und de 6. in Abu Dhabi i de letschte 7 Jahr gsi.",
+        "quelle": "https://www.srf.ch/sport/motorsport/formel-1/saisonabschluss-der-formel-1-verstappens-6-streich-in-abu-dhabi-audi-bleibt-hinter-haas",
+        "medium": "SRF",
+        "de": {
+          "frage": "Verstappen hat in Abu Dhabi gewonnen. Der wievielte Formel-1-Sieg seiner Karriere war das?",
+          "einheit": "Siege",
+          "info": "Es war sein 5. Sieg des Jahres und der 6. in Abu Dhabi in den letzten 7 Jahren."
+        },
+        "en": {
+          "frage": "Verstappen won in Abu Dhabi. Which career Formula 1 win was that?",
+          "einheit": "wins",
+          "info": "It was his 5th win of the year and his 6th in Abu Dhabi in the last 7 years."
+        }
+      },
+      {
+        "frage": "Wie vill Prozent vom interkontinentale Dateverchehr lauft über Unterseechabel?",
+        "antwort": 90,
+        "einheit": "Prozent",
+        "info": "Meh als 90 Prozent. Finnland rüschtet sich gäge Sabotage i de Ostsee.",
+        "quelle": "https://www.srf.ch/news/international/kabelkrieg-in-der-ostsee-bedroht-durch-russische-sabotageakte-finnland-ruestet-auf",
+        "medium": "SRF",
+        "de": {
+          "frage": "Wie viel Prozent des interkontinentalen Datenverkehrs laufen über Unterseekabel?",
+          "einheit": "Prozent",
+          "info": "Mehr als 90 Prozent. Finnland rüstet sich gegen Sabotage in der Ostsee."
+        },
+        "en": {
+          "frage": "What percentage of intercontinental data traffic runs through subsea cables?",
+          "einheit": "percent",
+          "info": "More than 90 percent. Finland is arming itself against sabotage in the Baltic Sea."
+        }
+      },
+      {
+        "frage": "Odermatt hät de Riesenslalom in Beaver Creek gwunne. De wievilt Weltcupsieg isch das gsi?",
+        "antwort": 56,
+        "einheit": "Weltcupsiege",
+        "info": "Demit hät er d Marke vo de Vreni Schneider überholt.",
+        "quelle": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-beaver-creek-odermatt-schlaegt-im-riesen-zurueck-und-holt-den-56-weltcupsieg",
+        "medium": "SRF",
+        "de": {
+          "frage": "Odermatt hat den Riesenslalom in Beaver Creek gewonnen. Der wievielte Weltcupsieg war das?",
+          "einheit": "Weltcupsiege",
+          "info": "Damit hat er die Marke von Vreni Schneider übertroffen."
+        },
+        "en": {
+          "frage": "Odermatt won the giant slalom in Beaver Creek. Which World Cup win was that?",
+          "einheit": "World Cup wins",
+          "info": "With it he surpassed Vreni Schneider's mark."
+        }
       }
     ]
   }
