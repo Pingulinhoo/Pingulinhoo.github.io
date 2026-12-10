@@ -257,6 +257,134 @@
           "info": "With it he surpassed Vreni Schneider's mark."
         }
       }
+    ],
+    "2026-12-10": [
+      {
+        "frage": "KI hät en Zwergplanet-Kandidat gfunde. Wie vill Bewegigspfäd hät si pro Himmelsusschnitt maximal prüeft?",
+        "antwort": 25000,
+        "einheit": "Bewegigspfäd",
+        "info": "D KI hät knapp föif Stunde bruucht. De Kandidat isch gschätzt 700 bis 900 Kilometer gross.",
+        "quelle": "https://www.watson.ch/international/astronomie/991699595-toronto-doktorand-nutzt-claude-fable-und-findet-moeglichen-zwergplaneten",
+        "medium": "Watson",
+        "de": {
+          "frage": "Eine KI hat einen Zwergplaneten-Kandidaten gefunden. Wie viele Bewegungspfade hat sie pro Himmelsausschnitt maximal geprüft?",
+          "einheit": "Bewegungspfade",
+          "info": "Die KI brauchte knapp fünf Stunden. Der Kandidat ist auf 700 bis 900 Kilometer Durchmesser geschätzt."
+        },
+        "en": {
+          "frage": "An AI found a dwarf planet candidate. How many motion paths did it test per patch of sky at most?",
+          "einheit": "motion paths",
+          "info": "The AI needed almost five hours. The candidate is estimated at 700 to 900 kilometres across."
+        }
+      },
+      {
+        "frage": "VW lockt Mitarbeitendi mit Extra-Gäld für en schnelle Abgang. Bis zu wie vill Euro extra?",
+        "antwort": 50000,
+        "einheit": "Euro",
+        "info": "Das gilt für Verträg, wo bis 28. Februar 2027 underschriebe werded. Nachher git's no bis zu 25'000 Euro.",
+        "quelle": "https://www.watson.ch/wirtschaft/auto/273184993-vw-zahlt-bis-zu-50-000-euro-extra-fuer-schnellen-abgang",
+        "medium": "Watson",
+        "de": {
+          "frage": "VW lockt Mitarbeitende mit Extra-Geld für einen schnellen Abgang. Bis zu wie viel Euro extra?",
+          "einheit": "Euro",
+          "info": "Das gilt für Verträge, die bis 28. Februar 2027 unterschrieben werden. Danach gibt es noch bis zu 25'000 Euro."
+        },
+        "en": {
+          "frage": "VW is tempting staff with extra money for a quick exit. Up to how many euros extra?",
+          "einheit": "euros",
+          "info": "This applies to contracts signed by 28 February 2027. After that, up to 25,000 euros are offered."
+        }
+      },
+      {
+        "frage": "China hät mit Tianwen 2 Proben vomene Asteroid gno. Wie lang isch de Asteroid i de längschte Richtig?",
+        "antwort": 68,
+        "einheit": "Meter",
+        "info": "Gmässe wird er mit 68 mal 46 mal 39 Meter. Die Proben chömed in öppe eim Jahr uf d Ärde.",
+        "quelle": "https://www.watson.ch/wissen/international/263195413-tianwen-2-china-gelingt-erstmals-probenentnahme-von-asteroide",
+        "medium": "Watson",
+        "de": {
+          "frage": "China hat mit Tianwen 2 Proben von einem Asteroiden genommen. Wie lang ist der Asteroid in seiner längsten Richtung?",
+          "einheit": "Meter",
+          "info": "Er misst 68 mal 46 mal 39 Meter. Die Proben sollen in etwa einem Jahr zur Erde kommen."
+        },
+        "en": {
+          "frage": "China took samples from an asteroid with Tianwen 2. How long is the asteroid in its longest direction?",
+          "einheit": "metres",
+          "info": "It measures 68 by 46 by 39 metres. The samples are due back on Earth in about a year."
+        }
+      },
+      {
+        "frage": "D EU-Kommission wott d Käfighaltig verbiete. Wie vill Legehenne läbed i de EU i Käfig?",
+        "antwort": 150,
+        "einheit": "Millione Legehenne",
+        "info": "Zudem söll s Töte vo männliche Küken verbote werde: Das beträfft jedes Jahr öppe 240 Millione Tier.",
+        "quelle": "https://www.srf.ch/news/international/eierproduktion-in-der-eu-eu-kommission-will-kaefighaltung-und-das-kuekentoeten-verbieten",
+        "medium": "SRF",
+        "de": {
+          "frage": "Die EU-Kommission will die Käfighaltung verbieten. Wie viele Legehennen leben in der EU in Käfigen?",
+          "einheit": "Millionen Legehennen",
+          "info": "Zudem soll das Töten männlicher Küken verboten werden: Das betrifft jedes Jahr rund 240 Millionen Tiere."
+        },
+        "en": {
+          "frage": "The EU Commission wants to ban cage farming. How many laying hens live in cages in the EU?",
+          "einheit": "million laying hens",
+          "info": "It also wants to ban the killing of male chicks, which affects around 240 million animals a year."
+        }
+      },
+      {
+        "frage": "Spotify baut Stelle ab. Wie vill aktivi Nutzer hät de Streamingdienst Ändi September weltwiit zellt?",
+        "antwort": 788,
+        "einheit": "Millione Nutzer",
+        "info": "Spotify streicht rund 400 Stelle, trotz Gwünn im dritte Quartal.",
+        "quelle": "https://www.srf.ch/news/wirtschaft/umstrukturierung-und-kuerzungen-der-streamingdienst-spotify-baut-rund-400-stellen-ab",
+        "medium": "SRF",
+        "de": {
+          "frage": "Spotify baut Stellen ab. Wie viele aktive Nutzer zählte der Streamingdienst Ende September weltweit?",
+          "einheit": "Millionen Nutzer",
+          "info": "Spotify streicht rund 400 Stellen, trotz Gewinn im dritten Quartal."
+        },
+        "en": {
+          "frage": "Spotify is cutting jobs. How many active users did the streaming service have worldwide at the end of September?",
+          "einheit": "million users",
+          "info": "Spotify is cutting around 400 jobs despite a profit in the third quarter."
+        }
+      },
+      {
+        "frage": "Z Holland isch privats Füürwärk verbote. Wie vill Tonne verbotni Füürwärkskörper hät d Polizei gfunde?",
+        "antwort": 61,
+        "einheit": "Tonne",
+        "info": "Zusätzlich händ Lüüt knapp 14 Tonne Füürwärk bi de Behörde abgäh.",
+        "quelle": "https://www.srf.ch/news/international/verbot-von-privatem-feuerwerk-trotz-verbot-61-tonnen-raketen-in-den-niederlanden-beschlagnahmt",
+        "medium": "SRF",
+        "de": {
+          "frage": "In den Niederlanden ist privates Feuerwerk verboten. Wie viele Tonnen verbotene Feuerwerkskörper hat die Polizei gefunden?",
+          "einheit": "Tonnen",
+          "info": "Zusätzlich gaben Menschen knapp 14 Tonnen Feuerwerk bei den Behörden ab."
+        },
+        "en": {
+          "frage": "Private fireworks are banned in the Netherlands. How many tonnes of banned fireworks did the police find?",
+          "einheit": "tonnes",
+          "info": "In addition, people handed in almost 14 tonnes of fireworks to the authorities."
+        }
+      },
+      {
+        "frage": "Real Madrid hät Arsenal 4:2 gschlage. Wie oft hät Real scho d Champions League gwunne?",
+        "antwort": 15,
+        "einheit": "Titel",
+        "info": "Es isch de 6. Sieg im 6. Spiel gsi: Alli 6 Tor sind i de erschte Hälfti gfalle.",
+        "quelle": "https://www.srf.ch/sport/fussball/champions-league/champions-league-6-runde-spektakel-pur-in-london-real-bezwingt-arsenal-mit-4-2",
+        "medium": "SRF",
+        "de": {
+          "frage": "Real Madrid hat Arsenal 4:2 geschlagen. Wie oft hat Real schon die Champions League gewonnen?",
+          "einheit": "Titel",
+          "info": "Es war der 6. Sieg im 6. Spiel: Alle 6 Tore fielen in der ersten Halbzeit."
+        },
+        "en": {
+          "frage": "Real Madrid beat Arsenal 4-2. How many times has Real already won the Champions League?",
+          "einheit": "titles",
+          "info": "It was their 6th win in 6 games: all 6 goals came in the first half."
+        }
+      }
     ]
   }
 }
