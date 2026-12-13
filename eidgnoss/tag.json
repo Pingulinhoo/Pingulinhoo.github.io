@@ -385,6 +385,996 @@
           "info": "It was their 6th win in 6 games: all 6 goals came in the first half."
         }
       }
+    ],
+    "2026-12-14": [
+      {
+        "frage": "Geschter isch de 50. Zürcher Silvesterlauf gsi. Wie vill Lüüt händ sich aagmäldet? (10’000 bis 35’000)",
+        "antwort": 27000,
+        "einheit": "Lüüt",
+        "info": "Das isch Rekord, meh als 2025.",
+        "quelle": "https://www.silvesterlauf.ch/",
+        "medium": "Zürcher Silvesterlauf",
+        "de": {
+          "frage": "Gestern war der 50. Zürcher Silvesterlauf. Wie viele Leute haben sich angemeldet? (10’000 bis 35’000)",
+          "einheit": "Personen",
+          "info": "Das ist Rekord, mehr als 2025."
+        },
+        "en": {
+          "frage": "Yesterday was the 50th Zurich New Year’s Eve Run. How many people signed up? (10’000 to 35’000)",
+          "einheit": "people",
+          "info": "That is a record, more than in 2025."
+        }
+      },
+      {
+        "frage": "In Indie isch en Tiger abghaue. Nach wie vill Täg händ s en wider gfange? (3 bis 15)",
+        "antwort": 8,
+        "einheit": "Täg",
+        "info": "De Tiger isch zwölf Jahr alt und es gaht em guet.",
+        "quelle": "https://www.srf.ch/news/international/ausbruch-aus-rettungszentrum-entlaufener-tiger-in-suedindien-nach-acht-tagen-eingefangen",
+        "medium": "SRF",
+        "de": {
+          "frage": "In Indien ist ein Tiger ausgebüxt. Nach wie vielen Tagen wurde er wieder eingefangen? (3 bis 15)",
+          "einheit": "Tage",
+          "info": "Der Tiger ist zwölf Jahre alt, und es geht ihm gut."
+        },
+        "en": {
+          "frage": "A tiger escaped in India. After how many days was it caught again? (3 to 15)",
+          "einheit": "days",
+          "info": "The tiger is twelve years old and doing well."
+        }
+      },
+      {
+        "frage": "De Braathen hät z Val d’Isère beidi Renne gwunne. Wie alt isch de Skistar vo Brasilie? (25 bis 40)",
+        "antwort": 26,
+        "einheit": "Jahr",
+        "info": "Gebore isch er 2000 z Oslo. Er fahrt für Brasilie, d Heimat vo sinere Mueter.",
+        "quelle": "https://de.wikipedia.org/wiki/Lucas_Pinheiro_Braathen",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Braathen hat in Val d’Isère beide Rennen gewonnen. Wie alt ist der Skistar aus Brasilien? (25 bis 40)",
+          "einheit": "Jahre",
+          "info": "Geboren ist er 2000 in Oslo. Er fährt für Brasilien, die Heimat seiner Mutter."
+        },
+        "en": {
+          "frage": "Braathen won both races in Val d’Isère. How old is Brazil’s ski star? (25 to 40)",
+          "einheit": "years",
+          "info": "He was born in Oslo in 2000 and races for Brazil, his mother’s home country."
+        }
+      },
+      {
+        "frage": "D Pöschtler händ grad vill z tue. Wie vill Päckli bringt d Poscht amene normale Tag? (200’000 bis 900’000)",
+        "antwort": 650000,
+        "einheit": "Päckli",
+        "info": "Vor Wiehnachte sind s a Spitzetäg über e Million.",
+        "quelle": "https://www.watson.ch/schweiz/post/824545271-post-stellte-rund-um-den-black-friday-einen-neuen-paeckli-rekord-auf",
+        "medium": "Watson",
+        "de": {
+          "frage": "Die Pöstler haben gerade viel zu tun. Wie viele Pakete bringt die Post an einem normalen Tag? (200’000 bis 900’000)",
+          "einheit": "Pakete",
+          "info": "Vor Weihnachten sind es an Spitzentagen über eine Million."
+        },
+        "en": {
+          "frage": "Swiss Post is busy right now. How many parcels does it deliver on a normal day? (200’000 to 900’000)",
+          "einheit": "parcels",
+          "info": "Before Christmas it is over a million on peak days."
+        }
+      },
+      {
+        "frage": "Am Mittwuch chunnt de neu «Avengers» is Kino. I welem Jahr isch de erscht «Avengers»-Film cho? (1995 bis 2015)",
+        "antwort": 2012,
+        "einheit": "",
+        "jahr": true,
+        "info": "De neu heisst «Avengers: Doomsday».",
+        "quelle": "https://de.wikipedia.org/wiki/Marvel%E2%80%99s_The_Avengers",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Am Mittwoch kommt der neue «Avengers» ins Kino. In welchem Jahr kam der erste «Avengers»-Film? (1995 bis 2015)",
+          "einheit": "",
+          "info": "Der neue heisst «Avengers: Doomsday»."
+        },
+        "en": {
+          "frage": "The new “Avengers” hits cinemas on Wednesday. In which year did the first “Avengers” film come out? (1995 to 2015)",
+          "einheit": "",
+          "info": "The new one is called “Avengers: Doomsday”."
+        }
+      },
+      {
+        "frage": "Es Ehepaar in Öschtriich hät de Wältrekord. Wie vill Wiehnachtsliechtli lüüchted bi ine dihei? (300’000 bis 1’500’000)",
+        "antwort": 901485,
+        "einheit": "Liechtli",
+        "info": "Vorhär hät e Familie us New York de Rekord gha, mit 745’994 Liechtli.",
+        "quelle": "https://www.t-online.de/nachrichten/panorama/buntes-kurioses/id_101552478/weltrekord-in-oesterreich-ehepaar-dekoriert-mit-901485-weihnachtslichtern.html",
+        "medium": "t-online",
+        "de": {
+          "frage": "Ein Ehepaar in Österreich hat den Weltrekord. Wie viele Weihnachtslichter leuchten bei ihnen daheim? (300’000 bis 1’500’000)",
+          "einheit": "Lichter",
+          "info": "Vorher hatte eine Familie aus New York den Rekord, mit 745’994 Lichtern."
+        },
+        "en": {
+          "frage": "A couple in Austria holds the world record. How many Christmas lights shine at their home? (300’000 to 1’500’000)",
+          "einheit": "lights",
+          "info": "A family from New York held the old record with 745’994 lights."
+        }
+      },
+      {
+        "frage": "Hüt isch Jahrestag: Am 14. Dezämber isch zum erschte Mal öpper am Südpol aacho. I welem Jahr? (1900 bis 1930)",
+        "antwort": 1911,
+        "einheit": "",
+        "jahr": true,
+        "info": "De Norweger Roald Amundsen isch schnäller gsi als de Brit Robert Scott.",
+        "quelle": "https://de.wikipedia.org/wiki/Roald_Amundsen",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Heute ist Jahrestag: Am 14. Dezember kam zum ersten Mal jemand am Südpol an. In welchem Jahr? (1900 bis 1930)",
+          "einheit": "",
+          "info": "Der Norweger Roald Amundsen war schneller als der Brite Robert Scott."
+        },
+        "en": {
+          "frage": "It’s an anniversary: on 14 December, people reached the South Pole for the first time. In which year? (1900 to 1930)",
+          "einheit": "",
+          "info": "Norway’s Roald Amundsen got there before Britain’s Robert Scott."
+        }
+      }
+    ],
+    "2026-12-15": [
+      {
+        "frage": "Sit Sunntig gilt de neu Fahrplan. Wie lang brucht de schnällscht Zug zwüsched Züri und Bern? (30 bis 80)",
+        "antwort": 56,
+        "einheit": "Minute",
+        "quelle": "https://www.thetrainline.com/en/train-times/bern-hbf-to-zurich",
+        "medium": "Trainline",
+        "de": {
+          "frage": "Seit Sonntag gilt der neue Fahrplan. Wie lange braucht der schnellste Zug zwischen Zürich und Bern? (30 bis 80)",
+          "einheit": "Minuten"
+        },
+        "en": {
+          "frage": "The new timetable started on Sunday. How long does the fastest train between Zurich and Bern take? (30 to 80)",
+          "einheit": "minutes"
+        }
+      },
+      {
+        "frage": "De Ronaldo spillt nüme für Portugal. Wie vill Länderspiel hät er gmacht? (150 bis 600)",
+        "antwort": 234,
+        "einheit": "Länderspiel",
+        "info": "Debii hät er 146 Goal gschosse.",
+        "quelle": "https://www.ad-hoc-news.de/politik/cristiano-ronaldo-beendet-karriere-nach-234-laenderspielen/70462905",
+        "medium": "dpa / ad-hoc-news",
+        "de": {
+          "frage": "Ronaldo spielt nicht mehr für Portugal. Wie viele Länderspiele hat er gemacht? (150 bis 600)",
+          "einheit": "Länderspiele",
+          "info": "Dabei schoss er 146 Tore."
+        },
+        "en": {
+          "frage": "Ronaldo no longer plays for Portugal. How many international matches did he play? (150 to 600)",
+          "einheit": "matches",
+          "info": "He scored 146 goals in them."
+        }
+      },
+      {
+        "frage": "Lauft jede Dezämber: I welem Jahr isch «Kevin – Allein zu Haus» usecho? (1985 bis 2015)",
+        "antwort": 1990,
+        "einheit": "",
+        "jahr": true,
+        "quelle": "https://de.wikipedia.org/wiki/Kevin_%E2%80%93_Allein_zu_Haus",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Läuft jeden Dezember: In welchem Jahr kam «Kevin – Allein zu Haus» heraus? (1985 bis 2015)",
+          "einheit": ""
+        },
+        "en": {
+          "frage": "On TV every December: in which year did “Home Alone” come out? (1985 to 2015)",
+          "einheit": ""
+        }
+      },
+      {
+        "frage": "Wie vill Schoggi isst en Mänsch i de Schwiiz im Jahr? (3 bis 15)",
+        "antwort": 10.3,
+        "einheit": "Kilo",
+        "info": "So vill isch es 2025 gsi, öppe hundert Tafle.",
+        "quelle": "https://www.moneycab.com/schweiz/weniger-schweizer-schokolade-verkauft-umsatz-steigt-2025-trotzdem/amp/",
+        "medium": "Moneycab",
+        "de": {
+          "frage": "Wie viel Schokolade isst ein Mensch in der Schweiz pro Jahr? (3 bis 15)",
+          "einheit": "Kilo",
+          "info": "So viel war es 2025, rund hundert Tafeln."
+        },
+        "en": {
+          "frage": "How much chocolate does a person in Switzerland eat per year? (3 to 15)",
+          "einheit": "kilos",
+          "info": "That was the figure for 2025, about a hundred bars."
+        }
+      },
+      {
+        "frage": "Am 15. Dezämber 2001 hät mer de schief Turm vo Pisa wider uufgmacht. Wie höch isch er öppe? (20 bis 70)",
+        "antwort": 56,
+        "einheit": "Meter",
+        "info": "Er isch sit 1990 zue gsi, will er z schief worde isch.",
+        "quelle": "https://de.wikipedia.org/wiki/Schiefer_Turm_von_Pisa",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Am 15. Dezember 2001 wurde der Schiefe Turm von Pisa wieder geöffnet. Wie hoch ist er ungefähr? (20 bis 70)",
+          "einheit": "Meter",
+          "info": "Er war seit 1990 zu, weil er zu schief wurde."
+        },
+        "en": {
+          "frage": "On 15 December 2001 the Leaning Tower of Pisa reopened. About how tall is it? (20 to 70)",
+          "einheit": "metres",
+          "info": "It had been closed since 1990 because it leaned too much."
+        }
+      },
+      {
+        "frage": "Wie vill Zäh hät e uusgwachsni Chatz? (25 bis 80)",
+        "antwort": 30,
+        "einheit": "Zäh",
+        "quelle": "https://de.wikipedia.org/wiki/Hauskatze",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie viele Zähne hat eine ausgewachsene Katze? (25 bis 80)",
+          "einheit": "Zähne"
+        },
+        "en": {
+          "frage": "How many teeth does an adult cat have? (25 to 80)",
+          "einheit": "teeth"
+        }
+      },
+      {
+        "frage": "Z Genf gits im Dezämber Schoggi-Chessel für d Escalade. I welem Jahr händ d Savoyer d Stadt aagriffe? (1590 bis 1640)",
+        "antwort": 1602,
+        "einheit": "",
+        "jahr": true,
+        "info": "D Aagriifer händ i de Nacht mit Leitere über d Stadtmuur welle.",
+        "quelle": "https://de.wikipedia.org/wiki/Escalade_de_Gen%C3%A8ve",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "In Genf gibt es im Dezember Schokoladenkessel zur Escalade. In welchem Jahr griffen die Savoyer an? (1590 bis 1640)",
+          "einheit": "",
+          "info": "Die Angreifer wollten in der Nacht mit Leitern über die Stadtmauer."
+        },
+        "en": {
+          "frage": "Geneva celebrates the Escalade with chocolate cauldrons. In which year did Savoy attack the city? (1590 to 1640)",
+          "einheit": "",
+          "info": "The attackers tried to climb the city walls with ladders at night."
+        }
+      }
+    ],
+    "2026-12-16": [
+      {
+        "frage": "Hüt startet «Avengers: Doomsday» im Kino. Wie lang isch de Vorgänger «Endgame» gange? (100 bis 200)",
+        "antwort": 181,
+        "einheit": "Minute",
+        "quelle": "https://de.wikipedia.org/wiki/Avengers:_Endgame",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Heute startet «Avengers: Doomsday» im Kino. Wie lang dauerte der Vorgänger «Endgame»? (100 bis 200)",
+          "einheit": "Minuten"
+        },
+        "en": {
+          "frage": "“Avengers: Doomsday” opens today. How long was the previous one, “Endgame”? (100 to 200)",
+          "einheit": "minutes"
+        }
+      },
+      {
+        "frage": "De Robert Downey Jr. isch zrugg bi Marvel. I welem Jahr isch sin erschte «Iron Man» cho? (2000 bis 2020)",
+        "antwort": 2008,
+        "einheit": "",
+        "jahr": true,
+        "info": "Im neue Film spillt er de Bösewicht Doctor Doom.",
+        "quelle": "https://de.wikipedia.org/wiki/Iron_Man_(2008)",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Robert Downey Jr. ist zurück bei Marvel. In welchem Jahr kam sein erster «Iron Man»? (2000 bis 2020)",
+          "einheit": "",
+          "info": "Im neuen Film spielt er den Bösewicht Doctor Doom."
+        },
+        "en": {
+          "frage": "Robert Downey Jr. is back at Marvel. In which year did his first “Iron Man” come out? (2000 to 2020)",
+          "einheit": "",
+          "info": "In the new film he plays the villain Doctor Doom."
+        }
+      },
+      {
+        "frage": "D Autobahn-Vignette 2027 isch da. Wie vill choschtet si? (20 bis 60)",
+        "antwort": 40,
+        "einheit": "Franke",
+        "info": "Si gilt bis am 31. Januar 2028.",
+        "quelle": "https://www.ch.ch/de/reisen-und-auswandern/ferien-in-der-schweiz/autobahnvignette/",
+        "medium": "ch.ch",
+        "de": {
+          "frage": "Die Autobahn-Vignette 2027 ist da. Wie viel kostet sie? (20 bis 60)",
+          "einheit": "Franken",
+          "info": "Sie gilt bis am 31. Januar 2028."
+        },
+        "en": {
+          "frage": "The Swiss motorway sticker for 2027 is out. How much does it cost? (20 to 60)",
+          "einheit": "francs",
+          "info": "It is valid until 31 January 2028."
+        }
+      },
+      {
+        "frage": "Lauft grad überall: I welem Jahr isch «Last Christmas» vo Wham! usecho? (1980 bis 2010)",
+        "antwort": 1984,
+        "einheit": "",
+        "jahr": true,
+        "quelle": "https://de.wikipedia.org/wiki/Last_Christmas",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Läuft gerade überall: In welchem Jahr kam «Last Christmas» von Wham! heraus? (1980 bis 2010)",
+          "einheit": ""
+        },
+        "en": {
+          "frage": "You hear it everywhere right now: in which year did Wham!’s “Last Christmas” come out? (1980 to 2010)",
+          "einheit": ""
+        }
+      },
+      {
+        "frage": "Chälterekord vo de Schwiiz: Wie vill Grad under null sind s 1987 z La Brévine gsi? (15 bis 50)",
+        "antwort": 41.8,
+        "einheit": "Grad under null",
+        "info": "Drum seit mer em Ort au «Sibirie vo de Schwiiz».",
+        "quelle": "https://de.wikipedia.org/wiki/La_Br%C3%A9vine",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Kälterekord der Schweiz: Wie viele Grad unter null waren es 1987 in La Brévine? (15 bis 50)",
+          "einheit": "Grad unter null",
+          "info": "Darum nennt man den Ort auch «Sibirien der Schweiz»."
+        },
+        "en": {
+          "frage": "Switzerland’s cold record: how many degrees below zero was it in La Brévine in 1987? (15 to 50)",
+          "einheit": "degrees below zero",
+          "info": "That’s why people call the village the “Siberia of Switzerland”."
+        }
+      },
+      {
+        "frage": "Wie vill Mönet treit en Elefant sis Baby im Buuch? (10 bis 30)",
+        "antwort": 22,
+        "einheit": "Mönet",
+        "info": "So lang wie keis anders Landtier.",
+        "quelle": "https://de.wikipedia.org/wiki/Elefanten",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie viele Monate trägt ein Elefant sein Baby im Bauch? (10 bis 30)",
+          "einheit": "Monate",
+          "info": "So lange wie kein anderes Säugetier an Land."
+        },
+        "en": {
+          "frage": "For how many months is an elephant pregnant? (10 to 30)",
+          "einheit": "months",
+          "info": "Longer than any other land mammal."
+        }
+      },
+      {
+        "frage": "Im Januar isch wider Lauberhorn. Wie lang isch d Abfahrt? (2 bis 6)",
+        "antwort": 4.5,
+        "einheit": "Kilometer",
+        "info": "Es isch di lengscht Abfahrt im Wältcup.",
+        "quelle": "https://de.wikipedia.org/wiki/Lauberhornrennen",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Im Januar ist wieder Lauberhorn. Wie lang ist die Abfahrt? (2 bis 6)",
+          "einheit": "Kilometer",
+          "info": "Es ist die längste Abfahrt im Weltcup."
+        },
+        "en": {
+          "frage": "The Lauberhorn race is back in January. How long is the downhill? (2 to 6)",
+          "einheit": "kilometres",
+          "info": "It is the longest downhill in the World Cup."
+        }
+      }
+    ],
+    "2026-12-17": [
+      {
+        "frage": "Hüt vor 123 Jahr isch s erscht Motorflugzüüg gfloge. Wie vill Sekunde hät de erscht Flug duuret? (5 bis 25)",
+        "antwort": 12,
+        "einheit": "Sekunde",
+        "info": "De Orville Wright isch gfloge, sin Brüeder Wilbur hät zuegluegt.",
+        "quelle": "https://de.wikipedia.org/wiki/Br%C3%BCder_Wright",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Heute vor 123 Jahren flog das erste Motorflugzeug. Wie viele Sekunden dauerte der erste Flug? (5 bis 25)",
+          "einheit": "Sekunden",
+          "info": "Orville Wright flog, sein Bruder Wilbur schaute zu."
+        },
+        "en": {
+          "frage": "123 years ago today the first powered plane flew. How many seconds did the first flight last? (5 to 25)",
+          "einheit": "seconds",
+          "info": "Orville Wright flew while his brother Wilbur watched."
+        }
+      },
+      {
+        "frage": "Hüt händ «D Simpsons» Geburtstag. I welem Jahr isch di erscht Folg vo de Serie cho? (1985 bis 2010)",
+        "antwort": 1989,
+        "einheit": "",
+        "jahr": true,
+        "info": "Es isch e Wiehnachtsfolg gsi.",
+        "quelle": "https://de.wikipedia.org/wiki/Die_Simpsons",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Heute haben «Die Simpsons» Geburtstag. In welchem Jahr kam die erste Folge der Serie? (1985 bis 2010)",
+          "einheit": "",
+          "info": "Es war eine Weihnachtsfolge."
+        },
+        "en": {
+          "frage": "It’s the birthday of “The Simpsons”. In which year did the first episode of the series air? (1985 to 2010)",
+          "einheit": "",
+          "info": "It was a Christmas episode."
+        }
+      },
+      {
+        "frage": "Wie alt isch de Marco Odermatt? (25 bis 45)",
+        "antwort": 29,
+        "einheit": "Jahr",
+        "info": "Er isch am 8. Oktober 1997 z Stans gebore.",
+        "quelle": "https://de.wikipedia.org/wiki/Marco_Odermatt",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie alt ist Marco Odermatt? (25 bis 45)",
+          "einheit": "Jahre",
+          "info": "Er ist am 8. Oktober 1997 in Stans geboren."
+        },
+        "en": {
+          "frage": "How old is Swiss ski star Marco Odermatt? (25 to 45)",
+          "einheit": "years",
+          "info": "He was born in Stans on 8 October 1997."
+        }
+      },
+      {
+        "frage": "Wiehnachtsklassiker: I welem Jahr isch «Drei Haselnüsse für Aschenbrödel» usecho? (1960 bis 1980)",
+        "antwort": 1973,
+        "einheit": "",
+        "jahr": true,
+        "quelle": "https://de.wikipedia.org/wiki/Drei_Haseln%C3%BCsse_f%C3%BCr_Aschenbr%C3%B6del",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Weihnachtsklassiker: In welchem Jahr kam «Drei Haselnüsse für Aschenbrödel» heraus? (1960 bis 1980)",
+          "einheit": ""
+        },
+        "en": {
+          "frage": "Christmas classic: in which year was “Three Wishes for Cinderella” released? (1960 to 1980)",
+          "einheit": ""
+        }
+      },
+      {
+        "frage": "Wie schnäll cha en Struuss renne? (30 bis 90)",
+        "antwort": 70,
+        "einheit": "km/h",
+        "info": "Schnäller, als mer innerorts darf fahre.",
+        "quelle": "https://de.wikipedia.org/wiki/Afrikanischer_Strau%C3%9F",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie schnell kann ein Strauss rennen? (30 bis 90)",
+          "einheit": "km/h",
+          "info": "Schneller, als man innerorts fahren darf."
+        },
+        "en": {
+          "frage": "How fast can an ostrich run? (30 to 90)",
+          "einheit": "km/h",
+          "info": "Faster than the speed limit in town."
+        }
+      },
+      {
+        "frage": "Schwiizer Erfindig: I welem Jahr isch z Davos de erscht modern Bügellift gfahre? (1930 bis 1960)",
+        "antwort": 1934,
+        "einheit": "",
+        "jahr": true,
+        "quelle": "https://de.wikipedia.org/wiki/Skilift",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Schweizer Erfindung: In welchem Jahr fuhr in Davos der erste moderne Bügellift? (1930 bis 1960)",
+          "einheit": ""
+        },
+        "en": {
+          "frage": "A Swiss invention: in which year did the first modern T-bar ski lift start in Davos? (1930 to 1960)",
+          "einheit": ""
+        }
+      },
+      {
+        "frage": "Wie vill Taschte hät es Klavier? (60 bis 200)",
+        "antwort": 88,
+        "einheit": "Taschte",
+        "info": "52 wiissi und 36 schwarzi.",
+        "quelle": "https://de.wikipedia.org/wiki/Klavier",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie viele Tasten hat ein Klavier? (60 bis 200)",
+          "einheit": "Tasten",
+          "info": "52 weisse und 36 schwarze."
+        },
+        "en": {
+          "frage": "How many keys does a piano have? (60 to 200)",
+          "einheit": "keys",
+          "info": "52 white ones and 36 black ones."
+        }
+      }
+    ],
+    "2026-12-18": [
+      {
+        "frage": "Hüt vor 4 Jahr: WM-Final Argentinie gäge Frankriich. Wie vill Goal sind bis nach de Verlängerig gfalle? (2 bis 8)",
+        "antwort": 6,
+        "einheit": "Goal",
+        "info": "3:3. Im Penaltyschüüsse hät Argentinie 4:2 gwunne.",
+        "quelle": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Heute vor 4 Jahren: WM-Final Argentinien gegen Frankreich. Wie viele Tore fielen bis nach der Verlängerung? (2 bis 8)",
+          "einheit": "Tore",
+          "info": "3:3. Im Penaltyschiessen gewann Argentinien 4:2."
+        },
+        "en": {
+          "frage": "4 years ago today: World Cup final, Argentina v France. How many goals were scored up to the end of extra time? (2 to 8)",
+          "einheit": "goals",
+          "info": "3–3. Argentina won the penalty shoot-out 4–2."
+        }
+      },
+      {
+        "frage": "Im Dezämber isch de erscht «Avatar» is Kino cho. I welem Jahr? (2000 bis 2015)",
+        "antwort": 2009,
+        "einheit": "",
+        "jahr": true,
+        "quelle": "https://de.wikipedia.org/wiki/Avatar_%E2%80%93_Aufbruch_nach_Pandora",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Im Dezember kam der erste «Avatar» ins Kino. In welchem Jahr? (2000 bis 2015)",
+          "einheit": ""
+        },
+        "en": {
+          "frage": "The first “Avatar” hit cinemas in December. In which year? (2000 to 2015)",
+          "einheit": ""
+        }
+      },
+      {
+        "frage": "Wie vill Liechtli hanged am berüehmte Wiehnachtsbaum bim Rockefeller Center z New York? (10’000 bis 60’000)",
+        "antwort": 50000,
+        "einheit": "Liechtli",
+        "info": "Es sind sogar es paar meh als 50’000.",
+        "quelle": "https://en.wikipedia.org/wiki/Rockefeller_Center_Christmas_Tree",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie viele Lichter hängen am berühmten Weihnachtsbaum beim Rockefeller Center in New York? (10’000 bis 60’000)",
+          "einheit": "Lichter",
+          "info": "Es sind sogar ein paar mehr als 50’000."
+        },
+        "en": {
+          "frage": "How many lights are on the famous Rockefeller Center Christmas tree in New York? (10’000 to 60’000)",
+          "einheit": "lights",
+          "info": "It is even slightly more than 50’000."
+        }
+      },
+      {
+        "frage": "I welem Jahr hät mer s erscht Mal «Stille Nacht» gsunge? (1810 bis 1860)",
+        "antwort": 1818,
+        "einheit": "",
+        "jahr": true,
+        "info": "A Heiligabig, inere Chile z Oberndorf bi Salzburg.",
+        "quelle": "https://de.wikipedia.org/wiki/Stille_Nacht,_heilige_Nacht",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "In welchem Jahr wurde zum ersten Mal «Stille Nacht» gesungen? (1810 bis 1860)",
+          "einheit": "",
+          "info": "An Heiligabend, in einer Kirche in Oberndorf bei Salzburg."
+        },
+        "en": {
+          "frage": "In which year was “Silent Night” sung for the first time? (1810 to 1860)",
+          "einheit": "",
+          "info": "On Christmas Eve, in a church in Oberndorf near Salzburg."
+        }
+      },
+      {
+        "frage": "Wie vill Cervelats macht mer i de Schwiiz pro Jahr? (80 bis 400)",
+        "antwort": 160,
+        "einheit": "Millione",
+        "info": "Das sind öppe 5 pro Sekunde.",
+        "quelle": "https://de.wikipedia.org/wiki/Cervelat",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie viele Cervelats werden in der Schweiz pro Jahr hergestellt? (80 bis 400)",
+          "einheit": "Millionen",
+          "info": "Das sind rund 5 pro Sekunde."
+        },
+        "en": {
+          "frage": "How many cervelat sausages does Switzerland make per year? (80 to 400)",
+          "einheit": "million",
+          "info": "That’s about 5 per second."
+        }
+      },
+      {
+        "frage": "Wie schnäll isch de schnällscht Skifahrer am Lauberhorn gsi? (100 bis 180)",
+        "antwort": 161.9,
+        "einheit": "km/h",
+        "info": "De Johan Clarey isch 2013 im Haneggschuss so schnäll gsi.",
+        "quelle": "https://de.wikipedia.org/wiki/Johan_Clarey",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie schnell war der schnellste Skifahrer am Lauberhorn? (100 bis 180)",
+          "einheit": "km/h",
+          "info": "Johan Clarey war 2013 im Haneggschuss so schnell."
+        },
+        "en": {
+          "frage": "How fast was the fastest skier ever on the Lauberhorn? (100 to 180)",
+          "einheit": "km/h",
+          "info": "Johan Clarey hit that speed on the Haneggschuss in 2013."
+        }
+      },
+      {
+        "frage": "I welem Jahr isch de Zauberwürfel erfunde worde? (1970 bis 1990)",
+        "antwort": 1974,
+        "einheit": "",
+        "jahr": true,
+        "info": "Vom Ungar Ernő Rubik.",
+        "quelle": "https://de.wikipedia.org/wiki/Zauberw%C3%BCrfel",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "In welchem Jahr wurde der Zauberwürfel erfunden? (1970 bis 1990)",
+          "einheit": "",
+          "info": "Vom Ungarn Ernő Rubik."
+        },
+        "en": {
+          "frage": "In which year was the Rubik’s Cube invented? (1970 to 1990)",
+          "einheit": "",
+          "info": "By the Hungarian Ernő Rubik."
+        }
+      }
+    ],
+    "2026-12-19": [
+      {
+        "frage": "Am 19. Dezämber isch de Film «Titanic» z Amerika is Kino cho. I welem Jahr? (1980 bis 2000)",
+        "antwort": 1997,
+        "einheit": "",
+        "jahr": true,
+        "quelle": "https://de.wikipedia.org/wiki/Titanic_(1997)",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Am 19. Dezember kam der Film «Titanic» in den USA ins Kino. In welchem Jahr? (1980 bis 2000)",
+          "einheit": ""
+        },
+        "en": {
+          "frage": "On 19 December the film “Titanic” opened in US cinemas. In which year? (1980 to 2000)",
+          "einheit": ""
+        }
+      },
+      {
+        "frage": "Und s ächte Schiff: Wie lang isch d Titanic gsi? (100 bis 300)",
+        "antwort": 269,
+        "einheit": "Meter",
+        "info": "Das sind öppe zweiehalb Fuessballfälder.",
+        "quelle": "https://de.wikipedia.org/wiki/Titanic_(Schiff)",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Und das echte Schiff: Wie lang war die Titanic? (100 bis 300)",
+          "einheit": "Meter",
+          "info": "Das sind rund zweieinhalb Fussballfelder."
+        },
+        "en": {
+          "frage": "And the real ship: how long was the Titanic? (100 to 300)",
+          "einheit": "metres",
+          "info": "That’s about two and a half football pitches."
+        }
+      },
+      {
+        "frage": "D Murmeli i de Alpe schlafed jetz. Wie vill Mönet duuret ire Winterschlaf öppe? (2 bis 10)",
+        "antwort": 6,
+        "einheit": "Mönet",
+        "info": "Es sind sächs bis sibe Mönet.",
+        "quelle": "https://de.wikipedia.org/wiki/Alpenmurmeltier",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Die Murmeltiere in den Alpen schlafen jetzt. Wie viele Monate dauert ihr Winterschlaf ungefähr? (2 bis 10)",
+          "einheit": "Monate",
+          "info": "Es sind sechs bis sieben Monate."
+        },
+        "en": {
+          "frage": "Marmots in the Alps are asleep right now. About how many months do they hibernate? (2 to 10)",
+          "einheit": "months",
+          "info": "It is six to seven months."
+        }
+      },
+      {
+        "frage": "Wie vill Chnoche hät en erwachsene Mänsch? (100 bis 300)",
+        "antwort": 206,
+        "einheit": "Chnoche",
+        "quelle": "https://de.wikipedia.org/wiki/Skelett_des_Menschen",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie viele Knochen hat ein erwachsener Mensch? (100 bis 300)",
+          "einheit": "Knochen"
+        },
+        "en": {
+          "frage": "How many bones does an adult human have? (100 to 300)",
+          "einheit": "bones"
+        }
+      },
+      {
+        "frage": "Wie vill Täg brüetet es Huehn, bis s Bibeli schlüpft? (7 bis 25)",
+        "antwort": 21,
+        "einheit": "Täg",
+        "quelle": "https://de.wikipedia.org/wiki/Haushuhn",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie viele Tage brütet ein Huhn, bis das Küken schlüpft? (7 bis 25)",
+          "einheit": "Tage"
+        },
+        "en": {
+          "frage": "How many days does a hen sit on an egg until the chick hatches? (7 to 25)",
+          "einheit": "days"
+        }
+      },
+      {
+        "frage": "I welem Jahr isch «All I Want for Christmas Is You» vo de Mariah Carey usecho? (1990 bis 2010)",
+        "antwort": 1994,
+        "einheit": "",
+        "jahr": true,
+        "quelle": "https://de.wikipedia.org/wiki/All_I_Want_for_Christmas_Is_You",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "In welchem Jahr kam «All I Want for Christmas Is You» von Mariah Carey heraus? (1990 bis 2010)",
+          "einheit": ""
+        },
+        "en": {
+          "frage": "In which year did Mariah Carey’s “All I Want for Christmas Is You” come out? (1990 to 2010)",
+          "einheit": ""
+        }
+      },
+      {
+        "frage": "Wie lang isch de Gotthard-Basistunnel? (40 bis 120)",
+        "antwort": 57,
+        "einheit": "Kilometer",
+        "info": "Es isch de lengscht Iisebahntunnel vo de Wält.",
+        "quelle": "https://de.wikipedia.org/wiki/Gotthard-Basistunnel",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie lang ist der Gotthard-Basistunnel? (40 bis 120)",
+          "einheit": "Kilometer",
+          "info": "Es ist der längste Eisenbahntunnel der Welt."
+        },
+        "en": {
+          "frage": "How long is the Gotthard Base Tunnel? (40 to 120)",
+          "einheit": "kilometres",
+          "info": "It is the longest railway tunnel in the world."
+        }
+      }
+    ],
+    "2026-12-20": [
+      {
+        "frage": "Es Ehepaar in Dütschland hät de Rekord: Wie vill gschmückti Wiehnachtsbäum stönd bi ine dihei? (200 bis 800)",
+        "antwort": 650,
+        "einheit": "Bäum",
+        "quelle": "https://www.presseportal.de/pm/113451/6404160",
+        "medium": "Presseportal",
+        "de": {
+          "frage": "Ein Ehepaar in Deutschland hat den Rekord: Wie viele geschmückte Weihnachtsbäume stehen bei ihnen daheim? (200 bis 800)",
+          "einheit": "Bäume"
+        },
+        "en": {
+          "frage": "A couple in Germany holds the record: how many decorated Christmas trees are in their home? (200 to 800)",
+          "einheit": "trees"
+        }
+      },
+      {
+        "frage": "De rot Wiehnachtsmaa vo Coca-Cola: I welem Jahr hät en de Zeichner Haddon Sundblom zum erschte Mal gmalt? (1925 bis 1960)",
+        "antwort": 1931,
+        "einheit": "",
+        "jahr": true,
+        "quelle": "https://de.wikipedia.org/wiki/Haddon_Sundblom",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Der rote Weihnachtsmann von Coca-Cola: In welchem Jahr malte ihn der Zeichner Haddon Sundblom zum ersten Mal? (1925 bis 1960)",
+          "einheit": ""
+        },
+        "en": {
+          "frage": "The red Santa from the Coca-Cola ads: in which year did illustrator Haddon Sundblom first paint him? (1925 to 1960)",
+          "einheit": ""
+        }
+      },
+      {
+        "frage": "Wie höch isch s Matterhorn? (2’000 bis 5’000)",
+        "antwort": 4478,
+        "einheit": "Meter",
+        "quelle": "https://de.wikipedia.org/wiki/Matterhorn",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie hoch ist das Matterhorn? (2’000 bis 5’000)",
+          "einheit": "Meter"
+        },
+        "en": {
+          "frage": "How high is the Matterhorn? (2’000 to 5’000)",
+          "einheit": "metres"
+        }
+      },
+      {
+        "frage": "Nach Wiehnachte isch wider Spengler Cup. I welem Jahr hät mer en s erscht Mal gspillt? (1900 bis 1930)",
+        "antwort": 1923,
+        "einheit": "",
+        "jahr": true,
+        "quelle": "https://de.wikipedia.org/wiki/Spengler_Cup",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Nach Weihnachten ist wieder Spengler Cup. In welchem Jahr wurde er zum ersten Mal gespielt? (1900 bis 1930)",
+          "einheit": ""
+        },
+        "en": {
+          "frage": "The Spengler Cup is back after Christmas. In which year was it first played? (1900 to 1930)",
+          "einheit": ""
+        }
+      },
+      {
+        "frage": "Wältrekord: I wie vill Sekunde isch de Usain Bolt 100 Meter gsprunge? (8 bis 12)",
+        "antwort": 9.58,
+        "einheit": "Sekunde",
+        "info": "2009 z Berlin.",
+        "quelle": "https://de.wikipedia.org/wiki/Usain_Bolt",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Weltrekord: In wie vielen Sekunden lief Usain Bolt 100 Meter? (8 bis 12)",
+          "einheit": "Sekunden",
+          "info": "2009 in Berlin."
+        },
+        "en": {
+          "frage": "World record: in how many seconds did Usain Bolt run 100 metres? (8 to 12)",
+          "einheit": "seconds",
+          "info": "In Berlin in 2009."
+        }
+      },
+      {
+        "frage": "I welem Jahr isch «Der Grinch» mit em Jim Carrey usecho? (1990 bis 2010)",
+        "antwort": 2000,
+        "einheit": "",
+        "jahr": true,
+        "quelle": "https://de.wikipedia.org/wiki/Der_Grinch_(2000)",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "In welchem Jahr kam «Der Grinch» mit Jim Carrey heraus? (1990 bis 2010)",
+          "einheit": ""
+        },
+        "en": {
+          "frage": "In which year did “The Grinch” with Jim Carrey come out? (1990 to 2010)",
+          "einheit": ""
+        }
+      },
+      {
+        "frage": "Wie vill Halswirbel hät e Giraff? (5 bis 20)",
+        "antwort": 7,
+        "einheit": "Halswirbel",
+        "info": "Gliich vill wie mir Mänsche.",
+        "quelle": "https://de.wikipedia.org/wiki/Giraffen",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie viele Halswirbel hat eine Giraffe? (5 bis 20)",
+          "einheit": "Halswirbel",
+          "info": "Gleich viele wie wir Menschen."
+        },
+        "en": {
+          "frage": "How many neck vertebrae does a giraffe have? (5 to 20)",
+          "einheit": "vertebrae",
+          "info": "The same number as we humans have."
+        }
+      }
+    ],
+    "2026-12-21": [
+      {
+        "frage": "Am 21. Dezämber isch s erscht Chrüüzworträtsel inere Ziitig gsi. I welem Jahr? (1900 bis 1920)",
+        "antwort": 1913,
+        "einheit": "",
+        "jahr": true,
+        "info": "I de «New York World», mit 31 Wörter.",
+        "quelle": "https://de.wikipedia.org/wiki/Kreuzwortr%C3%A4tsel",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Am 21. Dezember stand das erste Kreuzworträtsel in einer Zeitung. In welchem Jahr? (1900 bis 1920)",
+          "einheit": "",
+          "info": "In der «New York World», mit 31 Wörtern."
+        },
+        "en": {
+          "frage": "On 21 December the first crossword appeared in a newspaper. In which year? (1900 to 1920)",
+          "einheit": "",
+          "info": "In the “New York World”, with 31 words."
+        }
+      },
+      {
+        "frage": "Am 21. Dezämber isch au s «Schneewittchen» vo Disney zum erschte Mal glaufe. I welem Jahr? (1930 bis 1960)",
+        "antwort": 1937,
+        "einheit": "",
+        "jahr": true,
+        "quelle": "https://de.wikipedia.org/wiki/Schneewittchen_und_die_sieben_Zwerge_(1937)",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Am 21. Dezember lief auch Disneys «Schneewittchen» zum ersten Mal. In welchem Jahr? (1930 bis 1960)",
+          "einheit": ""
+        },
+        "en": {
+          "frage": "Disney’s “Snow White” also premiered on 21 December. In which year? (1930 to 1960)",
+          "einheit": ""
+        }
+      },
+      {
+        "frage": "Hüt isch de chürzischt Tag. Um wie vill Grad staht d Erdachs schräg? (10 bis 30)",
+        "antwort": 23.4,
+        "einheit": "Grad",
+        "info": "Wäge dem gits Jahresziite.",
+        "quelle": "https://de.wikipedia.org/wiki/Erdachse",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Heute ist der kürzeste Tag. Um wie viele Grad steht die Erdachse schräg? (10 bis 30)",
+          "einheit": "Grad",
+          "info": "Darum gibt es Jahreszeiten."
+        },
+        "en": {
+          "frage": "Today is the shortest day. By how many degrees is the Earth’s axis tilted? (10 to 30)",
+          "einheit": "degrees",
+          "info": "That is why we have seasons."
+        }
+      },
+      {
+        "frage": "Wie höch hanget en Basketballchorb? (2 bis 5)",
+        "antwort": 3.05,
+        "einheit": "Meter",
+        "quelle": "https://de.wikipedia.org/wiki/Basketball",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie hoch hängt ein Basketballkorb? (2 bis 5)",
+          "einheit": "Meter"
+        },
+        "en": {
+          "frage": "How high is a basketball hoop? (2 to 5)",
+          "einheit": "metres"
+        }
+      },
+      {
+        "frage": "Beliebts Gschänkli: I welem Jahr isch d Toblerone uf de Märt cho? (1890 bis 1930)",
+        "antwort": 1908,
+        "einheit": "",
+        "jahr": true,
+        "quelle": "https://de.wikipedia.org/wiki/Toblerone",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Beliebtes Geschenk: In welchem Jahr kam die Toblerone auf den Markt? (1890 bis 1930)",
+          "einheit": ""
+        },
+        "en": {
+          "frage": "A popular gift: in which year was Toblerone launched? (1890 to 1930)",
+          "einheit": ""
+        }
+      },
+      {
+        "frage": "Wie wiit isch de Mond im Schnitt ewäg? (100’000 bis 500’000)",
+        "antwort": 384400,
+        "einheit": "Kilometer",
+        "quelle": "https://de.wikipedia.org/wiki/Mond",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie weit ist der Mond im Schnitt weg? (100’000 bis 500’000)",
+          "einheit": "Kilometer"
+        },
+        "en": {
+          "frage": "How far away is the Moon on average? (100’000 to 500’000)",
+          "einheit": "kilometres"
+        }
+      },
+      {
+        "frage": "Wie vill Herze hät en Oktopus? (1 bis 5)",
+        "antwort": 3,
+        "einheit": "Herze",
+        "info": "Zwei für d Chiemene und eis für de Räscht.",
+        "quelle": "https://en.wikipedia.org/wiki/Octopus",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie viele Herzen hat ein Oktopus? (1 bis 5)",
+          "einheit": "Herzen",
+          "info": "Zwei für die Kiemen und eines für den Rest."
+        },
+        "en": {
+          "frage": "How many hearts does an octopus have? (1 to 5)",
+          "einheit": "hearts",
+          "info": "Two for the gills and one for the rest."
+        }
+      }
     ]
-  }
+  },
+  "reserve": [
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21"
+  ]
 }
