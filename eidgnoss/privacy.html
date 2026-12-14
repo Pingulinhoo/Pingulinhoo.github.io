@@ -68,8 +68,8 @@
       <ul>
         <li>Für die Spiele auf dem Handy brauchst du kein Konto.</li>
         <li>
-          Für «Di 7 vom Tag» und das Online-Duell erstellst du ein Konto mit Benutzername, E-Mail-Adresse und Passwort.
-          Die E-Mail-Adresse sehen andere nicht. Dann speichert die App deinen Benutzernamen, deine Freunde, deine Duelle mit Ranglisten-Punkten,
+          Für «Di 7 vom Tag», das Online-Duell und die Ranglisten erstellst du ein Konto mit Benutzername, E-Mail-Adresse und Passwort.
+          Die E-Mail-Adresse sehen andere nicht. Dann speichert die App deinen Benutzernamen, deine Freunde, deine Duelle mit Ranglisten-Punkten, deine Siege gegen die KI mit Punkten,
           Chat-Nachrichten im Duell, deine Tagesresultate (bei den Schätzfragen mit Benutzername in der Tagesrangliste),
           eingereichte Fragen und deine Stimmen dazu, Party-Räume für Stadt Land Fluss mit Namen und Antworten, Jass- und Tschau-Sepp-Tische mit
           Namen und Spielzügen, einen allfälligen Eintrag auf der Warteliste und deine Meldungen bei Google Firebase. Die Datenbank liegt in Zürich,
@@ -103,6 +103,13 @@
         <li>deine Quiz-Einstellungen, zum Beispiel ob du allein oder in der Runde spielst und wie viele Fragen,</li>
         <li>das zuletzt geladene Wuchepack und bis wann ein Bonus-Paket freigeschaltet ist,</li>
         <li>deine Einstellungen: Musik, Töne, Vibration, Farbe, Bild auf dem Start und Sprache,</li>
+        <li>
+          deinen letzten Platz in den Ranglisten, Siege gegen die KI, welche Tagesziele du geschafft hast, welches Level und
+          welche Abzeichen du schon gesehen hast, ob du den Erklärfilm schon geöffnet hast und ob du eine Erinnerung an deinen Platz willst. Die
+          Erinnerung zeigt dein Gerät selbst an, ohne Server, je nach Einstellung auch auf dem Sperrbildschirm. Sie nennt
+          deinen letzten Platz und kommt nur, wenn du sie einschaltest, höchstens 3 Mal, wenn du die App nicht öffnest. Du
+          kannst sie in den Einstellungen der App jederzeit ausschalten,
+        </li>
         <li>
           online: ob du angemeldet bist, wen du blockiert hast (bei der Suche nach einem Zufallsgegner geht diese Liste auch
           auf die Warteliste, siehe Abschnitt Online-Spiele), eine angefangene Runde, das gewählte Spiel mit Stufe,
@@ -151,7 +158,7 @@
         Konto mit Benutzername, E-Mail-Adresse und Passwort. Telefonnummer oder deinen echten Namen brauchst du nicht.
         Die E-Mail-Adresse liegt nur bei der Anmeldung von Firebase (Firebase Authentication), nicht in der Datenbank mit
         den Spielständen. Andere Nutzerinnen und Nutzer sehen sie nicht. Wir verwenden sie für die Anmeldung und, wenn du
-        «Passwort vergessen?» tippst, für eine Mail mit einem Link zum Zurücksetzen. Diese Mail verschickt Google für uns.
+        «Passwort vergessen?» oder im Profil «Passwort ändern» tippst, für eine Mail mit einem Link zum Zurücksetzen. Diese Mail verschickt Google für uns.
         Werbung oder Newsletter schicken wir dir nicht. Wir sehen die E-Mail-Adresse in der Firebase-Konsole, geben sie
         aber nicht weiter. Für die Anmeldung und das Zurücksetzen bearbeitet Google sie auch in den USA (Garantien siehe
         unten). Löschst du dein Konto, ist die Adresse sofort weg. Versuchst du ein Konto mit einer Adresse zu erstellen,
@@ -177,8 +184,17 @@
           jemand aufgegeben oder 48 Stunden nicht gespielt hat, wer das war,
         </li>
         <li>
-          für die Rangliste: deine Punkte (Sieg 3, Unentschieden 1), deine Punkte pro Spiel und welche Duelle schon
-          gezählt sind. Die Ranglisten zeigen Benutzernamen, Level und Punkte, gesamt und pro Spiel,
+          für die Rangliste: deine Punkte (Sieg 3, Unentschieden 1) aus Duellen, Tischen und Party-Räumen, deine Punkte pro
+          Spiel und welche Spiele schon gezählt sind. Die Ranglisten zeigen Benutzernamen, Level, Titel, die drei
+          stärksten Abzeichen und Punkte, gesamt und pro Spiel. In der Überrangliste zählen Online-Punkte doppelt und
+          Punkte gegen die KI einfach, diese Summe steht auch in deinem Profil. Level, Titel und Abzeichen rechnet die App
+          aus deinen Punkten. Deine Gegner sehen sie auch neben deinem Namen, zum Beispiel im Duell. Tippt jemand auf deinen Namen, zeigt die App dein Profil mit Level, Titel, Punkten und
+          Abzeichen. Deine E-Mail-Adresse siehst dort nur du selbst,
+        </li>
+        <li>
+          für die Rangliste gegen die KI: wie oft du welche KI-Stärke geschlagen hast, die Punkte dafür, gesamt und pro
+          Spiel, und wann zuletzt ein Sieg dazukam. Das speichert die App nur online, wenn du mit einem Konto angemeldet bist. Auch diese Rangliste zeigt
+          allen Angemeldeten deinen Benutzernamen, dein Level, deinen Titel, deine stärksten Abzeichen, deine Punkte und deine Siege pro KI-Stärke,
         </li>
         <li>
           Chat-Nachrichten im Duell (Text, Absender-Kennung, Zeitpunkt): Sie werden online gespeichert und nur dein
@@ -203,7 +219,7 @@
           deinen Benutzernamen und deine Punkte (pro Frage und total) online und zeigt sie allen Angemeldeten in der Tagesrangliste,
         </li>
         <li>
-          wenn du einen Zufallsgegner suchst: deinen Namen, das Spiel, die Stufe, den Zeitpunkt und, falls du Personen blockiert
+          wenn du einen Zufallsgegner suchst: deinen Namen, dein Level (damit du zuerst Gegner mit ähnlichem Level bekommst), das Spiel, die Stufe, den Zeitpunkt und, falls du Personen blockiert
           hast, deren Kennungen (damit ihr nicht zusammenkommt) auf der Warteliste, bis ein Gegner gefunden ist, du abbrichst
           oder dich abmeldest. Nach etwa zwei Tagen gilt der Eintrag als veraltet und wird gelöscht, sobald jemand anderes sucht,
         </li>
@@ -249,7 +265,7 @@
       <p>
         Grundlage ist, dass du die Online-Spiele nutzen willst. Meldungen lesen wir, um Missbrauch zu stoppen. Die Daten
         bleiben gespeichert, bis du dein Konto löschst. Das geht selbst in der App: Online-Duell › Konto löschen, zur
-        Bestätigung mit deinem Passwort. Die App löscht dann sofort dein Profil mit Freundesliste, deinen Benutzernamen,
+        Bestätigung mit deinem Passwort. Die App löscht dann sofort dein Profil mit Freundesliste und allen Punkten, deinen Benutzernamen,
         deinen Eintrag auf der Warteliste, deine Tagesresultate (auch die Schätzfragen in der Tagesrangliste), deine
         Duelle mit deinen Chat-Nachrichten (sie verschwinden damit auch beim Gegner), deine eingereichten Fragen (auch
         angenommene, sie fallen dann aus dem Spiel), deine Stimmen und das Konto selbst mit deiner E-Mail-Adresse.
