@@ -66,10 +66,10 @@
 
       <h2>Kurz gesagt</h2>
       <ul>
-        <li>Für die Spiele auf dem Handy brauchst du kein Konto.</li>
+        <li>Für die Spiele auf dem Handy brauchst du kein Konto. Nur dein Platz und die Nutzungszahlen gehen an Firebase (siehe «Eidgnoss-Rang und Nutzungszahlen»).</li>
         <li>
-          Für «Di 7 vom Tag», das Online-Duell und die Ranglisten erstellst du ein Konto mit Benutzername, E-Mail-Adresse und Passwort.
-          Die E-Mail-Adresse sehen andere nicht. Dann speichert die App deinen Benutzernamen, deine Freunde, deine Duelle mit Ranglisten-Punkten, deine Siege gegen die KI mit Punkten,
+          Für «Di 7 vom Tag», das Online-Duell und die Ranglisten erstellst du ein Konto: als Gast nur mit Benutzername und, wenn du willst, deinem Kanton,
+          mit Benutzername, E-Mail-Adresse und Passwort oder mit Apple oder Google. Die E-Mail-Adresse sehen andere nicht. Dann speichert die App deinen Benutzernamen, deine Freunde, deine Duelle mit Ranglisten-Punkten, deine Siege gegen die KI mit Punkten,
           Chat-Nachrichten im Duell, deine Tagesresultate (bei den Schätzfragen mit Benutzername in der Tagesrangliste),
           eingereichte Fragen und deine Stimmen dazu, Party-Räume für Stadt Land Fluss mit Namen und Antworten, Jass- und Tschau-Sepp-Tische mit
           Namen und Spielzügen, einen allfälligen Eintrag auf der Warteliste und deine Meldungen bei Google Firebase. Die Datenbank liegt in Zürich,
@@ -79,6 +79,8 @@
           Spielernamen (ausser beim Online-Duell), eigene Karten, Quiz-Resultate und der Spielstand bleiben auf deinem Gerät, ausser du teilst
           selbst etwas. Steht in einer geteilten Karte ein Spielername, ist er auch im Bild.
         </li>
+        <li>Für deinen Platz in der Schweiz und im Kanton schickt die App deine Eidgnoss-Punkte und, falls angegeben, deinen Kanton unter einer zufälligen Kennung, ohne Namen, an unsere Datenbank (Firebase). Dazu zählt sie, welche Spiele wie oft gespielt werden, ohne Kennung in der Zählung. Beides schaltest du in den Einstellungen aus.</li>
+        <li>Schickst du in den Einstellungen eine Rückmeldung, geht sie auch ohne Konto an unsere Datenbank (Firebase): Text, App-Version und Zeitpunkt.</li>
         <li>Neue Karten für das Wuchepack lädt die App von GitHub Pages. Dabei erhält GitHub deine IP-Adresse.</li>
         <li>Die App zeigt Werbung von Google AdMob. Dabei bearbeitet Google Daten über dein Gerät, wie unten beschrieben.</li>
       </ul>
@@ -87,6 +89,8 @@
       <p>Die App speichert im Speicher der App auf deinem Gerät:</p>
       <ul>
         <li>eingegebene Spielernamen und wer gerade an der Reihe ist,</li>
+        <li>deinen Kanton, wenn du ihn beim ersten Start oder auf der Startseite angibst,</li>
+        <li>deine Eidgnoss-Punkte und dein Eidgnoss-Level aus den Spielen auf dem Handy. Das Level in den Online-Ranglisten ist ein anderes,</li>
         <li>
           selbst geschriebene Karten, zusammen mit dem Namen der Person, die sie geschrieben hat, und wie oft die Runde
           sie als gut bewertet hat,
@@ -119,7 +123,7 @@
       </ul>
       <p>
         Diese Angaben schickt die App weder an uns noch an Dritte, ausser was für die Online-Spiele nötig ist (siehe
-        Abschnitt Online-Spiele).
+        Abschnitt Online-Spiele), für den Eidgnoss-Rang und die Nutzungszahlen (siehe dort) oder wenn du selbst eine Rückmeldung schickst.
       </p>
       <p>
         Je nach Einstellung deines Geräts nimmt das Betriebssystem App-Daten in die Geräte-Sicherung auf (Google-Sicherung
@@ -128,7 +132,7 @@
       <p>
         Löschen kannst du die Angaben jederzeit: Spielernamen und eigene Karten direkt in der App. Alles zusammen löschst
         du auf Android über «Speicher löschen» in den App-Einstellungen, auf iOS, indem du die App löschst. Dein
-        Online-Konto bleibt dabei bestehen. Es löschst du in der App unter Online-Duell › Konto löschen.
+        Online-Konto bleibt dabei bestehen. Das löschst du in der App unter Online-Duell › Konto löschen. Auch der Eintrag für deinen Platz in der Schweiz bleibt, bis du ihn mit dem Schalter in den Einstellungen oder mit dem Konto löschst.
       </p>
 
       <h2>Karte teilen</h2>
@@ -141,7 +145,7 @@
 
       <h2>Tagesquiz, Duell und Blitz</h2>
       <p>
-        Tagesquiz, Duell und Blitz funktionieren ohne Server und ohne Konto. Für ein Duell erstellt die App einen Code aus
+        Tagesquiz, Duell und Blitz funktionieren ohne Konto, Fragen und Code entstehen auf deinem Gerät. Für ein Duell erstellt die App einen Code aus
         acht Zeichen. Er enthält nur, welche Fragen drankommen, und deine Punktzahl, aber keinen Namen. Den Code und dein
         Resultat teilst du selbst über den Teilen-Dialog deines Geräts. Sie gehen nur an die App oder Person, die du
         auswählst.
@@ -155,7 +159,11 @@
       <h2>Online-Spiele: Konto, Online-Duell und «Di 7 vom Tag»</h2>
       <p>
         Die Online-Spiele nutzen Firebase, einen Dienst von Google Ireland Limited und Google LLC. Dafür erstellst du ein
-        Konto mit Benutzername, E-Mail-Adresse und Passwort. Telefonnummer oder deinen echten Namen brauchst du nicht.
+        Konto. Als Gast reicht ein Benutzername: Firebase legt dann ein Konto ohne E-Mail-Adresse und ohne Passwort an,
+        das nur auf diesem Gerät gilt. Löschst du die App oder wechselst du das Handy, kommst du nicht mehr in ein Gastkonto, ausser du
+        sicherst es vorher im Profil mit E-Mail-Adresse und Passwort, mit Apple oder mit Google. Die Daten bleiben gespeichert, bis du sie löschen lässt
+        (siehe unten). Oder du erstellst gleich ein Konto mit Benutzername,
+        E-Mail-Adresse und Passwort. Telefonnummer oder deinen echten Namen brauchst du nicht.
         Die E-Mail-Adresse liegt nur bei der Anmeldung von Firebase (Firebase Authentication), nicht in der Datenbank mit
         den Spielständen. Andere Nutzerinnen und Nutzer sehen sie nicht. Wir verwenden sie für die Anmeldung und, wenn du
         «Passwort vergessen?» oder im Profil «Passwort ändern» tippst, für eine Mail mit einem Link zum Zurücksetzen. Diese Mail verschickt Google für uns.
@@ -163,14 +171,30 @@
         aber nicht weiter. Für die Anmeldung und das Zurücksetzen bearbeitet Google sie auch in den USA (Garantien siehe
         unten). Löschst du dein Konto, ist die Adresse sofort weg. Versuchst du ein Konto mit einer Adresse zu erstellen,
         die schon angemeldet ist, sagt dir die App das. Vom Passwort speichert Google nur einen Hash (Firebase nutzt eine
-        abgewandelte Form von scrypt), wir sehen es nie. Solange du kein Online-Spiel öffnest, schickt die App nichts an
-        Firebase.
+        abgewandelte Form von scrypt), wir sehen es nie. Was die App für den Eidgnoss-Rang, die Nutzungszahlen und Rückmeldungen auch ohne Konto an Firebase schickt, steht
+        weiter unten.
+      </p>
+      <p>
+        Statt mit E-Mail-Adresse und Passwort kannst du dich auch mit Apple (nur auf dem iPhone) oder mit Google anmelden.
+        Dann prüft Apple oder Google, wer du bist. Die App erhält von dort ein Anmelde-Token und gibt es an Firebase weiter.
+        Firebase speichert deine Kennung, deine E-Mail-Adresse und, falls vorhanden, deinen Namen, bei Google auch den Link
+        zu deinem Profilbild. Bei Apple kannst du wählen, die E-Mail-Adresse zu verbergen, dann steht dort eine
+        Weiterleitungsadresse von Apple. Diese Angaben liegen nur bei der Anmeldung (Firebase Authentication), nicht in der
+        Datenbank mit den Spielständen. Andere sehen sie nicht, sie sehen nur deinen Benutzernamen. Wir verwenden sie nur
+        für die Anmeldung, Name und Profilbild zeigt die App nicht an. Für die Anmeldung selbst gelten zusätzlich die
+        Datenschutzbestimmungen von <a href="https://www.apple.com/legal/privacy/">Apple</a> und
+        <a href="https://policies.google.com/privacy">Google</a>. Ein Gastkonto kannst du im Profil auch mit Apple oder
+        Google sichern.
       </p>
       <p>In der Datenbank (Cloud Firestore, Standort Zürich) speichert die App:</p>
       <ul>
         <li>
           deinen Benutzernamen (3 bis 15 Zeichen), eine zufällige Kennung deines Kontos, die Zuordnung des klein
           geschriebenen Benutzernamens zu dieser Kennung und den Zeitpunkt, an dem du das Konto erstellt hast,
+        </li>
+        <li>
+          deinen Kanton (zum Beispiel SG), wenn du ihn angibst. Die Kantons-Rangliste zeigt allen Angemeldeten deinen
+          Benutzernamen mit deinen Punkten unter den Spielerinnen und Spielern aus dem gleichen Kanton. Ändern kannst du ihn im Profil,
         </li>
         <li>deine Freundesliste: Benutzernamen und Kennungen der Personen, die du hinzugefügt hast,</li>
         <li>
@@ -245,11 +269,11 @@
         </li>
       </ul>
       <p>
-        Technisch können alle angemeldeten Nutzerinnen und Nutzer der App Benutzernamen, Freundeslisten, Punkte, den Zeitpunkt «zuletzt online», die
+        Technisch können alle angemeldeten Nutzerinnen und Nutzer der App Benutzernamen, Kantone, Freundeslisten, Punkte, den Zeitpunkt «zuletzt online», die
         Warteliste (mit den Kennungen, die Suchende blockiert haben), die Tagesresultate, die Party-Räume (Code, Namen, Runde), die Jass- und Tschau-Sepp-Tische (Code, Namen, Züge), eingereichte Fragen und bei welchen Fragen
         jemand abgestimmt hat (nicht wie) lesen. Duelle und ihre Chat-Nachrichten können nur die zwei Beteiligten lesen,
         die Antworten in einem Party-Raum nur die Personen in diesem Raum. Wir und Google haben technisch Zugriff auf alle
-        Daten. Es gibt keine Fotos und keinen Standort.
+        Daten. In der Datenbank gibt es keine Fotos und keinen Standort.
       </p>
       <p>
         Blockieren und Melden ist ein Knopf. Die Liste, wen du blockiert hast, liegt auf deinem Gerät. Nur wenn du einen
@@ -265,20 +289,61 @@
       <p>
         Grundlage ist, dass du die Online-Spiele nutzen willst. Meldungen lesen wir, um Missbrauch zu stoppen. Die Daten
         bleiben gespeichert, bis du dein Konto löschst. Das geht selbst in der App: Online-Duell › Konto löschen, zur
-        Bestätigung mit deinem Passwort. Die App löscht dann sofort dein Profil mit Freundesliste und allen Punkten, deinen Benutzernamen,
-        deinen Eintrag auf der Warteliste, deine Tagesresultate (auch die Schätzfragen in der Tagesrangliste), deine
+        Bestätigung mit deinem Passwort oder, bei einem Konto mit Apple oder Google, mit einer erneuten Anmeldung dort.
+        Bei Apple hebt die App dabei auch die Verbindung zwischen deiner Apple-ID und der App auf. Bei Google entfernst du
+        die Verbindung selbst in deinem Google-Konto bei den verbundenen Apps. Ein Gastkonto ohne E-Mail-Adresse löschst du dort ohne Passwort, nach einer Rückfrage. Die App löscht dann sofort dein Profil mit Freundesliste und allen Punkten, deinen Benutzernamen,
+        deinen Eintrag auf der Warteliste, deinen Eintrag für den Eidgnoss-Rang, deine Tagesresultate (auch die Schätzfragen in der Tagesrangliste), deine
         Duelle mit deinen Chat-Nachrichten (sie verschwinden damit auch beim Gegner), deine eingereichten Fragen (auch
-        angenommene, sie fallen dann aus dem Spiel), deine Stimmen und das Konto selbst mit deiner E-Mail-Adresse.
+        angenommene, sie fallen dann aus dem Spiel), deine Stimmen und das Konto selbst mit deiner E-Mail-Adresse. Rückmeldungen aus den Einstellungen hängen an keinem Konto und bleiben, siehe «Fehler oder Idee melden».
         Party-Räume, Jass- und Tschau-Sepp-Tische (mit Namen, Antworten und Zügen) werden ungefähr eine Woche nach dem Erstellen
         automatisch gelöscht, unabhängig von deinem Konto: Die App räumt sie weg, sobald danach jemand die Online-Spiele
         öffnet. Räume aus älteren App-Versionen ohne dieses Ablaufdatum
         löschen wir auf Anfrage an die Adresse unten.
         Die Zahl der Daumen bei Fragen anderer bleibt, ohne Bezug zu dir. In den Freundeslisten anderer bleibt dein Name stehen, bis sie ihn entfernen oder dich
         herausfordern wollen, dann entfernt ihn die App. Hast du das Passwort vergessen, setzt du es mit «Passwort
-        vergessen?» zurück. Kommst du gar nicht mehr in die App, schreib uns von der E-Mail-Adresse deines Kontos mit
+        vergessen?» zurück. Kommst du gar nicht mehr in die App, schreib uns von der E-Mail-Adresse deines Kontos oder mit
         deinem Benutzernamen an
         <a href="mailto:supportbischeneidgenoss@gmail.com">supportbischeneidgenoss@gmail.com</a>, dann löschen wir es.
+        Ein Gastkonto ohne E-Mail-Adresse, in das du nicht mehr kommst, löschen wir auf Anfrage mit deinem Benutzernamen.
         Meldungen bewahren wir so lange auf, wie es zum Schutz vor Missbrauch nötig ist.
+      </p>
+
+      <h2>Eidgnoss-Rang und Nutzungszahlen</h2>
+      <p>
+        Auf der Startseite und nach jedem Spiel zeigt die App, auf welchem Platz du mit deinen Eidgnoss-Punkten in der
+        Schweiz und in deinem Kanton bist. Dafür meldet sie dich beim ersten Öffnen ohne Namen, E-Mail-Adresse oder
+        Passwort bei Firebase an (anonyme Anmeldung mit einer zufälligen Kennung) und speichert in der Datenbank in Zürich
+        unter dieser Kennung deine Eidgnoss-Punkte, deinen Kanton (nur wenn du ihn angibst) und den Tag deines letzten
+        Spiels. In der App siehst du nur deinen eigenen Platz. Technisch können alle Angemeldeten die Einträge lesen
+        (Kennung, Punkte, Kanton, Tag des letzten Spiels). Einen Namen enthalten sie nicht. Spielst du später als Gast
+        online, gilt die gleiche Kennung weiter, und der Eintrag lässt sich deinem Benutzernamen zuordnen. Meldest du dich
+        mit E-Mail-Adresse, Apple oder Google an, löscht die App den Eintrag der anonymen Anmeldung und führt deine Punkte
+        unter dem Konto weiter.
+      </p>
+      <p>
+        Ausserdem zählt die App pro Tag, wie oft welches Spiel gespielt wird, wie viele Geräte die App an diesem Tag
+        geöffnet haben und wie viele zum ersten Mal. Ob ein Gerät neu ist, merkt sich die App auf dem Gerät selbst.
+        Gespeichert wird nur die Zahl pro Tag und Spiel, ohne Kennung in der Zählung. Lesen können diese Zahlen nur wir, in
+        der Firebase-Konsole. Wir nutzen sie, um zu sehen, welche Spiele ankommen. Wie bei jeder Verbindung zu Firebase
+        erhält Google dabei deine IP-Adresse und bearbeitet die Anmeldung auch in den USA (siehe Online-Spiele).
+      </p>
+      <p>
+        Grundlage ist unser berechtigtes Interesse, dir deinen Platz zu zeigen und zu sehen, welche Spiele ankommen. Du
+        kannst jederzeit widersprechen: Schalte in den Einstellungen «Platz i de Schwiiz» (auf Hochdeutsch «Platz in der
+        Schweiz») aus. Die App löscht dann deinen Eintrag, schickt keine Punkte mehr und zählt dich nicht mehr mit. Den
+        Eintrag löscht die App auch mit deinem Online-Konto und beim Abmelden. Löschst du die App, ohne den Schalter
+        auszuschalten, bleibt der Eintrag ohne Namen stehen, bis wir alte Einträge von Hand löschen.
+      </p>
+
+      <h2>Fehler oder Idee melden</h2>
+      <p>
+        Schickst du in den Einstellungen unter «Fähler oder Idee mälde» eine Nachricht, speichert die App deinen Text, die
+        Version der App und den Zeitpunkt in der Datenbank in Zürich (Firebase, siehe oben). Benutzername, Konto oder
+        Kennung speichert sie dazu nicht. Lesen können die Nachrichten nur wir, in der Firebase-Konsole. Schreib bitte keine
+        Namen, Adressen oder Telefonnummern hinein. Wir bewahren die Nachrichten auf, solange wir sie für die Verbesserung
+        der App brauchen. Einer Person können wir eine Nachricht nicht zuordnen: Willst du sie gelöscht haben, schreib uns
+        ihren Wortlaut, dann löschen wir sie. Wie bei jeder Verbindung zu Firebase erhält Google dabei deine IP-Adresse
+        (siehe Online-Spiele). Lieber per E-Mail? Der Link dafür steht gleich unter dem Formular.
       </p>
 
       <h2>Neue Karten (Wuchepack)</h2>
@@ -370,7 +435,7 @@
         Deine Einwilligung zu personalisierter Werbung kannst du jederzeit widerrufen, wie oben beschrieben.
       </p>
       <p>
-        Wir selbst speichern keine Daten über dich, ausser du nutzt die Online-Spiele (siehe oben) oder schreibst uns.
+        Wir selbst speichern keine Daten über dich, ausser du nutzt die Online-Spiele, schickst eine Rückmeldung aus der App (siehe oben) oder schreibst uns.
         Dann verwenden wir deine E-Mail-Adresse und deine Nachricht nur, um dir zu antworten. Für Daten, die Google für
         die Werbung oder GitHub bearbeiten, wendest du dich am einfachsten direkt an diese Unternehmen. Anfragen zu den
         Daten der Online-Spiele beantworten wir selbst. Bei Fragen erreichst du uns über die Kontaktangabe am Ende dieser Seite.
