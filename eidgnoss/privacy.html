@@ -66,13 +66,13 @@
 
       <h2>Kurz gesagt</h2>
       <ul>
-        <li>Für die Spiele auf dem Handy brauchst du kein Konto. Nur dein Platz und die Nutzungszahlen gehen an Firebase (siehe «Eidgnoss-Rang und Nutzungszahlen»).</li>
+        <li>Für die Spiele auf dem Handy brauchst du kein Konto. Nur dein Platz, dein Beitrag zum Total deines Kantons und die Nutzungszahlen gehen an Firebase (siehe «Eidgnoss-Rang und Nutzungszahlen»).</li>
         <li>
           Für «Di 7 vom Tag», das Online-Duell und die Ranglisten erstellst du ein Konto: als Gast nur mit Benutzername und, wenn du willst, deinem Kanton,
           mit Benutzername, E-Mail-Adresse und Passwort oder mit Apple oder Google. Die E-Mail-Adresse sehen andere nicht. Dann speichert die App deinen Benutzernamen, deine Freunde, deine Duelle mit Ranglisten-Punkten, deine Siege gegen die KI mit Punkten,
           Chat-Nachrichten im Duell, deine Tagesresultate (bei den Schätzfragen mit Benutzername in der Tagesrangliste),
-          eingereichte Fragen und deine Stimmen dazu, Party-Räume für Stadt Land Fluss mit Namen und Antworten, Jass- und Tschau-Sepp-Tische mit
-          Namen und Spielzügen, einen allfälligen Eintrag auf der Warteliste und deine Meldungen bei Google Firebase. Die Datenbank liegt in Zürich,
+          eingereichte Fragen und deine Stimmen dazu, Party-Räume für Stadt Land Fluss mit Namen und Antworten, Jass-, Tschau-Sepp- und Eile-mit-Weile-Tische sowie Live-Schachpartien mit
+          Namen und Spielzügen, deine Schach-Wertung, einen allfälligen Eintrag auf der Warteliste und deine Meldungen bei Google Firebase. Die Datenbank liegt in Zürich,
           die Anmeldung bearbeitet Google auch in den USA. Löschen kannst du das Konto selbst in der App.
         </li>
         <li>
@@ -83,6 +83,7 @@
         <li>Schickst du in den Einstellungen eine Rückmeldung, geht sie auch ohne Konto an unsere Datenbank (Firebase): Text, App-Version und Zeitpunkt.</li>
         <li>Neue Karten für das Wuchepack lädt die App von GitHub Pages. Dabei erhält GitHub deine IP-Adresse.</li>
         <li>Die App zeigt Werbung von Google AdMob. Dabei bearbeitet Google Daten über dein Gerät, wie unten beschrieben.</li>
+        <li>Du kannst die Werbung mit einem einmaligen Kauf entfernen. Die Zahlung läuft über Apple oder Google, deine Zahlungsdaten sehen wir nicht (siehe «Werbung entfernen»).</li>
       </ul>
 
       <h2>Daten auf deinem Gerät</h2>
@@ -106,6 +107,8 @@
         </li>
         <li>deine Quiz-Einstellungen, zum Beispiel ob du allein oder in der Runde spielst und wie viele Fragen,</li>
         <li>das zuletzt geladene Wuchepack und bis wann ein Bonus-Paket freigeschaltet ist,</li>
+        <li>ob du die Werbung mit einem Kauf entfernt hast und wann du den Hinweis darauf zuletzt gesehen hast,</li>
+        <li>deine Schach-Wertung, welche Schachpartien schon gezählt sind und deine Wertung und Resultate bei der Schachaufgabe des Tages,</li>
         <li>deine Einstellungen: Musik, Töne, Vibration, Farbe, Bild auf dem Start und Sprache,</li>
         <li>
           deinen letzten Platz in den Ranglisten, Siege gegen die KI, welche Tagesziele du geschafft hast, welches Level und
@@ -115,8 +118,7 @@
           kannst sie in den Einstellungen der App jederzeit ausschalten,
         </li>
         <li>
-          online: ob du angemeldet bist, wen du blockiert hast (bei der Suche nach einem Zufallsgegner geht diese Liste auch
-          auf die Warteliste, siehe Abschnitt Online-Spiele), eine angefangene Runde, das gewählte Spiel mit Stufe,
+          online: ob du angemeldet bist, wen du blockiert hast (bei der Suche nach einem Zufallsgegner geht diese Liste auch auf die Warteliste oder ins offene Duell, siehe Abschnitt Online-Spiele), eine angefangene Runde, das gewählte Spiel mit Stufe,
           deine Serie bei «Di 7 vom Tag», welche Fragen du online schon hattest (damit neue zuerst kommen), über welche
           eingereichten Fragen du abgestimmt hast und wie viele Fragen du heute eingereicht hast.
         </li>
@@ -206,6 +208,10 @@
           deine Duelle: wer gegen wen spielt, die Namen beider, das Spiel und die Stufe, die gewählten Kategorien und
           Fragen, welche Fragen ihr richtig beantwortet habt, wer an der Reihe ist, wann zuletzt gespielt wurde und, falls
           jemand aufgegeben oder 48 Stunden nicht gespielt hat, wer das war,
+          Suchst du einen Zufallsgegner, kann dein Duell offen bleiben, bis jemand mitspielt. Solange es offen ist, können es alle
+          Angemeldeten lesen: deinen Benutzernamen, dein Level, deine gespielte Runde und die Kennungen der Personen, die
+          du blockiert hast. Findet sich in 3 Tagen niemand, nimmt die App es aus der Suche. Gespeichert bleibt es, bis du
+          es oder dein Konto löschst,
         </li>
         <li>
           für die Rangliste: deine Punkte (Sieg 3, Unentschieden 1) aus Duellen, Tischen und Party-Räumen, deine Punkte pro
@@ -264,20 +270,37 @@
           Wer nicht mit Fremden spielen will, wählt diese Möglichkeit nicht,
         </li>
         <li>
+          am Eile-mit-Weile-Tisch: den Tisch-Code, die Benutzernamen und Kennungen der Personen am Tisch und alle Züge.
+          Offene Tische sehen alle Angemeldeten, wie bei Tschau Sepp. Freie Plätze beim Jass, bei Tschau Sepp und bei Eile mit Weile kann der Computer übernehmen, das ist dann angeschrieben,
+        </li>
+        <li>
+          für Schach: deine Schach-Wertung, wie viele Partien sie umfasst und wann zuletzt eine dazukam. Die
+          Schach-Rangliste zeigt sie allen Angemeldeten mit deinem Benutzernamen,
+        </li>
+        <li>
+          für Live-Schach: die Namen, Kennungen und Wertungen beider Personen, alle Züge, die Restzeit, das Resultat und
+          die Zeitpunkte. Suchst du einen Gegner, stehst du bis dahin mit Benutzername, Wertung, Bedenkzeit und den
+          Kennungen, die du blockiert hast, auf einer Warteliste, höchstens etwa 10 Minuten. Lädst du jemanden per Code ein, kann jede angemeldete Person mit diesem Code deinen Namen und deine Wertung sehen, bis die Partie beginnt,
+        </li>
+        <li>
+          für das Wochen-Turnier im Schach: deinen Benutzernamen, deinen Kanton, falls angegeben, deine Punkte der Woche
+          und welche Partien dafür gezählt haben. Namen, Kantone und Punkte sehen alle Angemeldeten,
+        </li>
+        <li>
           wenn du jemanden blockierst und meldest oder eine Frage meldest: deine Kennung, die Kennung und den Namen der
           gemeldeten Person, das Duell oder die Frage, den Grund und den Zeitpunkt.
         </li>
       </ul>
       <p>
         Technisch können alle angemeldeten Nutzerinnen und Nutzer der App Benutzernamen, Kantone, Freundeslisten, Punkte, den Zeitpunkt «zuletzt online», die
-        Warteliste (mit den Kennungen, die Suchende blockiert haben), die Tagesresultate, die Party-Räume (Code, Namen, Runde), die Jass- und Tschau-Sepp-Tische (Code, Namen, Züge), eingereichte Fragen und bei welchen Fragen
-        jemand abgestimmt hat (nicht wie) lesen. Duelle und ihre Chat-Nachrichten können nur die zwei Beteiligten lesen,
+        Wartelisten (mit den Kennungen, die Suchende blockiert haben), offene Duelle, Schach-Wertungen, das Wochen-Turnier, die Tagesresultate, die Party-Räume (Code, Namen, Runde), die Jass-, Tschau-Sepp- und Eile-mit-Weile-Tische (Code, Namen, Züge), eingereichte Fragen und bei welchen Fragen
+        jemand abgestimmt hat (nicht wie) lesen. Duelle mit zwei Personen, ihre Chat-Nachrichten und laufende oder fertige Live-Schachpartien können nur die zwei Beteiligten lesen,
         die Antworten in einem Party-Raum nur die Personen in diesem Raum. Wir und Google haben technisch Zugriff auf alle
         Daten. In der Datenbank gibt es keine Fotos und keinen Standort.
       </p>
       <p>
         Blockieren und Melden ist ein Knopf. Die Liste, wen du blockiert hast, liegt auf deinem Gerät. Nur wenn du einen
-        Zufallsgegner suchst, steht sie für die Dauer der Suche auch auf der Warteliste (als Kennungen, ohne Namen). Die
+        Zufallsgegner suchst, steht sie für die Dauer der Suche auch auf einer Warteliste oder im offenen Duell (als Kennungen, ohne Namen). Die
         Meldung geht an uns.
       </p>
       <p>
@@ -293,9 +316,13 @@
         Bei Apple hebt die App dabei auch die Verbindung zwischen deiner Apple-ID und der App auf. Bei Google entfernst du
         die Verbindung selbst in deinem Google-Konto bei den verbundenen Apps. Ein Gastkonto ohne E-Mail-Adresse löschst du dort ohne Passwort, nach einer Rückfrage. Die App löscht dann sofort dein Profil mit Freundesliste und allen Punkten, deinen Benutzernamen,
         deinen Eintrag auf der Warteliste, deinen Eintrag für den Eidgnoss-Rang, deine Tagesresultate (auch die Schätzfragen in der Tagesrangliste), deine
-        Duelle mit deinen Chat-Nachrichten (sie verschwinden damit auch beim Gegner), deine eingereichten Fragen (auch
-        angenommene, sie fallen dann aus dem Spiel), deine Stimmen und das Konto selbst mit deiner E-Mail-Adresse. Rückmeldungen aus den Einstellungen hängen an keinem Konto und bleiben, siehe «Fehler oder Idee melden».
-        Party-Räume, Jass- und Tschau-Sepp-Tische (mit Namen, Antworten und Zügen) werden ungefähr eine Woche nach dem Erstellen
+        Duelle mit deinen Chat-Nachrichten und deine Live-Schachpartien (sie verschwinden damit auch beim Gegner), deine Schach-Wertung, deinen Namen und deine Punkte im Wochen-Turnier dieser und der letzten Woche, deine eingereichten Fragen (auch
+        angenommene, sie fallen dann aus dem Spiel), deine Stimmen und das Konto selbst mit deiner E-Mail-Adresse. Rückmeldungen aus den Einstellungen hängen an keinem Konto und bleiben, siehe «Fehler oder Idee melden». In älteren
+        Wochen-Turnieren bleiben Name, Kanton und Punkte für alle Angemeldeten lesbar, bis wir sie von Hand oder auf Anfrage
+        löschen. Das Gleiche gilt für die Zählung, mit der die App Schummeln verhindert (Kennung, Punktzahl, Zeitpunkt und
+        beim Schach die gezählten Partien), diese ist aber nicht für andere lesbar.
+        Fertige Live-Schachpartien räumt die App frühestens nach einem Tag weg, sobald eine der beiden Personen Live-Schach wieder öffnet.
+        Party-Räume und die Tische für Jass, Tschau Sepp und Eile mit Weile (mit Namen, Antworten und Zügen) werden ungefähr eine Woche nach dem Erstellen
         automatisch gelöscht, unabhängig von deinem Konto: Die App räumt sie weg, sobald danach jemand die Online-Spiele
         öffnet. Räume aus älteren App-Versionen ohne dieses Ablaufdatum
         löschen wir auf Anfrage an die Adresse unten.
@@ -321,10 +348,16 @@
         unter dem Konto weiter.
       </p>
       <p>
+        Für «Kanton gegen Kanton» zählt die App deine Eidgnoss-Punkte der Woche zum Total deines Kantons, wenn du einen
+        Kanton angegeben hast. Angezeigt wird nur das Total pro Kanton. Damit niemand das Total hochtreibt, speichert die
+        App zu deiner Kennung, wie viele Punkte du in dieser Woche beigetragen hast und wann zuletzt. Einen Namen enthält
+        das nicht. Lesen können das nur wir, in der Firebase-Konsole. Diese Zählung bleibt auch, wenn du dein Konto löschst
+        oder «Platz in der Schweiz» ausschaltest, bis wir sie von Hand oder auf Anfrage löschen.
+      </p>
+      <p>
         Ausserdem zählt die App pro Tag, wie oft welches Spiel gespielt wird, wie viele Geräte die App an diesem Tag
         geöffnet haben und wie viele zum ersten Mal. Ob ein Gerät neu ist, merkt sich die App auf dem Gerät selbst.
-        Gespeichert wird nur die Zahl pro Tag und Spiel, ohne Kennung in der Zählung. Lesen können diese Zahlen nur wir, in
-        der Firebase-Konsole. Wir nutzen sie, um zu sehen, welche Spiele ankommen. Wie bei jeder Verbindung zu Firebase
+        Gespeichert wird nur die Zahl pro Tag und Spiel, ohne Kennung in der Zählung. Lesen können diese Zahlen nur wir, in der Firebase-Konsole. Ausnahme: Die Zahl der Online-Duelle pro Tag zeigt die App allen Angemeldeten. Wir nutzen sie, um zu sehen, welche Spiele ankommen. Wie bei jeder Verbindung zu Firebase
         erhält Google dabei deine IP-Adresse und bearbeitet die Anmeldung auch in den USA (siehe Online-Spiele).
       </p>
       <p>
@@ -410,9 +443,23 @@
         <a href="https://policies.google.com/technologies/partner-sites">Wie Google Daten aus Apps von Partnern verwendet</a>.
       </p>
 
+      <h2>Werbung entfernen</h2>
+      <p>
+        Mit einem einmaligen Kauf entfernst du die Werbung, ohne Abo. Den Kauf und die Zahlung wickelt der App Store von
+        Apple oder Google Play ab. Dafür gelten die Datenschutzbestimmungen von
+        <a href="https://www.apple.com/legal/privacy/">Apple</a> und <a href="https://policies.google.com/privacy">Google</a>.
+        Deine Karten- oder Kontodaten erhalten wir nicht. Die App fragt den Store beim Start, ob der Kauf gültig ist, und
+        merkt sich das auf deinem Gerät. In unserer Datenbank speichern wir dazu nichts. Apple und Google zeigen uns
+        Angaben zu den Verkäufen, zum Beispiel Datum, Land, Betrag und bei Google eine Bestellnummer. Wir brauchen sie
+        für die Abrechnung und bei Rückerstattungen.
+      </p>
+      <p>
+        Nach dem Kauf lädt die App keine Werbung von Google AdMob mehr.
+      </p>
+
       <h2>Bonus-Pakete und Serie retten</h2>
       <p>
-        Ein Bonus-Paket schaltest du frei, indem du ein Werbevideo ansiehst. Danach ist es 24 Stunden offen. Hast du
+        Ein Bonus-Paket schaltest du frei, indem du ein Werbevideo ansiehst. Hast du die Werbung entfernt, geht es ohne Video. Danach ist es 24 Stunden offen. Hast du
         einen Tag beim Tagesquiz verpasst, kannst du deine Serie ebenfalls mit einem Werbevideo retten. Gespeichert
         werden nur der Zeitpunkt, bis wann ein Paket offen ist, und der Stand deiner Serie, und zwar auf deinem Gerät.
       </p>
