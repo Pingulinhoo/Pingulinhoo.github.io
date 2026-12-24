@@ -2,262 +2,6 @@
   "format": 1,
   "tage": {},
   "schaetz": {
-    "2026-12-08": [
-      {
-        "frage": "D Nasa hät erschti Bilder vom Roman-Teleskop zeigt. Wie wiit weg isch de Galaxiehuufe Abell 3128?",
-        "antwort": 800,
-        "einheit": "Millionen Liechtjahr",
-        "info": "Das Roman-Teleskop gilt als Nachfolger von Hubble und soll pro Jahr über 500 Terabyte Daten liefern.",
-        "quelle": "https://www.srf.ch/news/international/weltraumforschung-nasa-zeigt-erste-bilder-vom-nancy-grace-roman-space-telescope",
-        "medium": "SRF",
-        "de": {
-          "frage": "Die Nasa zeigt erste Bilder des Roman-Teleskops. Wie weit ist der Galaxienhaufen Abell 3128 entfernt?",
-          "einheit": "Millionen Lichtjahre",
-          "info": "Das Roman-Teleskop gilt als Nachfolger von Hubble und soll pro Jahr über 500 Terabyte Daten liefern."
-        },
-        "en": {
-          "frage": "NASA showed the first images from the Roman telescope. How far away is the galaxy cluster Abell 3128?",
-          "einheit": "million light-years",
-          "info": "The Roman telescope is seen as Hubble's successor and should deliver over 500 terabytes of data per year."
-        }
-      },
-      {
-        "frage": "Frankriich wott acht wiiteri AKW baue. Wie vill AKW sind det hüt scho am Netz?",
-        "antwort": 57,
-        "einheit": "AKW",
-        "info": "Dazu kommen sechs bereits beschlossene neue Kraftwerke, die ab 2038 laufen sollen.",
-        "quelle": "https://www.srf.ch/news/international/fuer-die-klimaziele-frankreich-will-acht-weitere-atomkraftwerke-bauen",
-        "medium": "SRF",
-        "de": {
-          "frage": "Frankreich will acht weitere AKW bauen. Wie viele AKW sind dort heute schon am Netz?",
-          "einheit": "AKW",
-          "info": "Dazu kommen sechs bereits beschlossene neue Kraftwerke, die ab 2038 laufen sollen."
-        },
-        "en": {
-          "frage": "France plans eight more nuclear plants. How many are already connected to the grid today?",
-          "einheit": "nuclear plants",
-          "info": "Six new plants already approved come on top, due to run from 2038."
-        }
-      },
-      {
-        "frage": "Indie vergrösseret sis Parlament. Wie vill Sitz söll s Unterhuus nachher ha? (bis jetzt 543)",
-        "antwort": 850,
-        "einheit": "Sitz",
-        "info": "Heute vertritt eine Abgeordnete oder ein Abgeordneter im Schnitt rund zweieinhalb Millionen Menschen.",
-        "quelle": "https://www.srf.ch/news/international/wahlreform-in-indien-ein-abgeordneter-auf-zweieinhalb-millionen-menschen",
-        "medium": "SRF",
-        "de": {
-          "frage": "Indien vergrössert sein Parlament. Wie viele Sitze soll das Unterhaus danach haben? (bisher 543)",
-          "einheit": "Sitze",
-          "info": "Heute vertritt eine Abgeordnete oder ein Abgeordneter im Schnitt rund zweieinhalb Millionen Menschen."
-        },
-        "en": {
-          "frage": "India is enlarging its parliament. How many seats will the lower house have afterwards? (so far 543)",
-          "einheit": "seats",
-          "info": "Today each member represents about two and a half million people on average."
-        }
-      },
-      {
-        "frage": "Wie vill LED-Liechtli lüüchted i de Wiehnachtsbeleuchtig vo de Oxford Street z London?",
-        "antwort": 300000,
-        "einheit": "LED-Liechtli",
-        "info": "Laut SRF sind es mehr als 300'000 LED-Lichter, eine der bekanntesten Beleuchtungen Europas.",
-        "quelle": "https://www.srf.ch/news/international/festtagszauber-die-spektakulaersten-weihnachtsbeleuchtungen-der-welt",
-        "medium": "SRF",
-        "de": {
-          "frage": "Wie viele LED-Lichter leuchten in der Weihnachtsbeleuchtung der Oxford Street in London?",
-          "einheit": "LED-Lichter",
-          "info": "Laut SRF sind es mehr als 300'000 LED-Lichter, eine der bekanntesten Beleuchtungen Europas."
-        },
-        "en": {
-          "frage": "How many LED lights shine in the Christmas lights of Oxford Street in London?",
-          "einheit": "LED lights",
-          "info": "According to SRF it is more than 300,000 LEDs, one of the best-known displays in Europe."
-        }
-      },
-      {
-        "frage": "Las Vegas: En Tourist hät de Flamingo «Peachy» klaut. Wie alt isch de Vogel gsi?",
-        "antwort": 27,
-        "einheit": "Jahr",
-        "info": "Der Kanadier wurde wegen Tierquälerei verurteilt und muss jährlich 100 Stunden im Tierschutz arbeiten.",
-        "quelle": "https://www.srf.ch/news/international/tierquaelerei-tourist-klaut-flamingo-in-las-vegas-19-monate-auf-bewaehrung",
-        "medium": "SRF",
-        "de": {
-          "frage": "Las Vegas: Ein Tourist hat den Flamingo «Peachy» gestohlen. Wie alt war der Vogel?",
-          "einheit": "Jahre",
-          "info": "Der Kanadier wurde wegen Tierquälerei verurteilt und muss jährlich 100 Stunden im Tierschutz arbeiten."
-        },
-        "en": {
-          "frage": "Las Vegas: a tourist stole the flamingo «Peachy». How old was the bird?",
-          "einheit": "years",
-          "info": "The Canadian was convicted of animal cruelty and must do 100 hours of animal welfare work each year."
-        }
-      },
-      {
-        "frage": "En Künstler in Japan hät mit KI Fake-Datesätz gmacht, zum Cyberkriminelli z narre. Wie vill?",
-        "antwort": 600,
-        "einheit": "Millionen Datesätz",
-        "info": "Das Projekt soll 2027 in einer Ausstellung gezeigt werden.",
-        "quelle": "https://www.watson.ch/digital/japan/221250179-aktivist-erstellt-600-millionen-gefaelschte-datensaetze-aus-gruenden",
-        "medium": "watson",
-        "de": {
-          "frage": "Ein Künstler in Japan hat mit KI Fake-Datensätze erstellt, um Cyberkriminelle zu täuschen. Wie viele?",
-          "einheit": "Millionen Datensätze",
-          "info": "Das Projekt soll 2027 in einer Ausstellung gezeigt werden."
-        },
-        "en": {
-          "frage": "An artist in Japan used AI to create fake data records to trick cybercriminals. How many?",
-          "einheit": "million records",
-          "info": "The project is to be shown in an exhibition in 2027."
-        }
-      },
-      {
-        "frage": "Wie lang isch de Stau vor em Gotthard-Nordportal Richtig Süde am 8. Dezember gsi?",
-        "antwort": 18,
-        "einheit": "Kilometer",
-        "info": "Der Zeitverlust betrug kurz vor 18 Uhr bis zu drei Stunden und 15 Minuten.",
-        "quelle": "https://www.watson.ch/schweiz/auto/774020420-18-kilometer-stau-vor-dem-gotthard-nordportal",
-        "medium": "watson",
-        "de": {
-          "frage": "Wie lang war der Stau vor dem Gotthard-Nordportal Richtung Süden am 8. Dezember?",
-          "einheit": "Kilometer",
-          "info": "Der Zeitverlust betrug kurz vor 18 Uhr bis zu drei Stunden und 15 Minuten."
-        },
-        "en": {
-          "frage": "How long was the traffic jam at the Gotthard north portal heading south on 8 December?",
-          "einheit": "kilometres",
-          "info": "Just before 6 pm, delays reached up to three hours and 15 minutes."
-        }
-      }
-    ],
-    "2026-12-09": [
-      {
-        "frage": "In Zhuhai lauft Chinas grössti Luftfahrtschau. Wie vill Ussteller mached mit?",
-        "antwort": 1100,
-        "einheit": "Ussteller",
-        "info": "Laut Staatsmedie sinds meh als 1100. D Mäss findet alli zwei Jahr statt.",
-        "quelle": "https://www.srf.ch/news/international/airshow-china-2026-chinas-groesste-luftfahrtschau-hat-begonnen",
-        "medium": "SRF",
-        "de": {
-          "frage": "In Zhuhai läuft Chinas grösste Luftfahrtschau. Wie viele Aussteller nehmen teil?",
-          "einheit": "Aussteller",
-          "info": "Laut Staatsmedien sind es mehr als 1100. Die Messe findet alle zwei Jahre statt."
-        },
-        "en": {
-          "frage": "China's biggest air show is under way in Zhuhai. How many exhibitors are taking part?",
-          "einheit": "exhibitors",
-          "info": "According to state media, more than 1100. The show takes place every two years."
-        }
-      },
-      {
-        "frage": "UNO-Wasserkonferenz in Abu Dhabi: Wie vill Mänsche lided under akuter Wasserknappheit?",
-        "antwort": 900,
-        "einheit": "Millione Mänsche",
-        "info": "Laut ere neue UNO-Studie sinds meh als 900 Millione.",
-        "quelle": "https://www.srf.ch/news/international/kampf-gegen-die-duerre-uno-wasserkonferenz-beraet-in-abu-dhabi",
-        "medium": "SRF",
-        "de": {
-          "frage": "UNO-Wasserkonferenz in Abu Dhabi: Wie viele Menschen leiden unter akuter Wasserknappheit?",
-          "einheit": "Millionen Menschen",
-          "info": "Laut einer neuen UNO-Studie sind es mehr als 900 Millionen."
-        },
-        "en": {
-          "frage": "UN water conference in Abu Dhabi: how many people suffer from acute water scarcity?",
-          "einheit": "million people",
-          "info": "According to a new UN study, more than 900 million."
-        }
-      },
-      {
-        "frage": "Bi Deezer: Wie vill Prozent vo de neu uueglade Songs sind zletscht vo KI gsi?",
-        "antwort": 40,
-        "einheit": "Prozent",
-        "info": "Fast 40 Prozent. Youtube gaht jetzt gäge KI-Klonstimme und Musik-Spam vor.",
-        "quelle": "https://www.srf.ch/news/international/kuenstliche-intelligenz-youtube-geht-gegen-ki-klonstimmen-und-musik-spam-vor",
-        "medium": "SRF",
-        "de": {
-          "frage": "Bei Deezer: Wie viel Prozent der neu hochgeladenen Titel stammten zuletzt von KI?",
-          "einheit": "Prozent",
-          "info": "Fast 40 Prozent. Youtube geht nun gegen KI-Klonstimmen und Musik-Spam vor."
-        },
-        "en": {
-          "frage": "At Deezer: what percentage of newly uploaded tracks were recently AI-generated?",
-          "einheit": "percent",
-          "info": "Almost 40 percent. YouTube is now cracking down on AI voice clones and music spam."
-        }
-      },
-      {
-        "frage": "Grossbritannie plant es Social-Media-Verbot under 16. Wie vill Plattforme wäred tabu?",
-        "antwort": 200,
-        "einheit": "Plattforme",
-        "info": "Rund 200 Plattforme. S Gsetz söll am 26. Mai 2027 in Chraft träte.",
-        "quelle": "https://www.srf.ch/news/international/vorbild-australien-grossbritannien-treibt-social-media-verbot-fuer-jugendliche-voran",
-        "medium": "SRF",
-        "de": {
-          "frage": "Grossbritannien plant ein Social-Media-Verbot unter 16. Wie viele Plattformen wären tabu?",
-          "einheit": "Plattformen",
-          "info": "Etwa 200 Plattformen. Das Gesetz soll am 26. Mai 2027 in Kraft treten."
-        },
-        "en": {
-          "frage": "Britain plans a social media ban for under-16s. How many platforms would be off-limits?",
-          "einheit": "platforms",
-          "info": "About 200 platforms. The law is due to take effect on 26 May 2027."
-        }
-      },
-      {
-        "frage": "Verstappen hät in Abu Dhabi gwunne. De wievilt Formel-1-Sieg i sinere Karriere isch das gsi?",
-        "antwort": 76,
-        "einheit": "Siege",
-        "info": "Es isch sin 5. Sieg vom Jahr und de 6. in Abu Dhabi i de letschte 7 Jahr gsi.",
-        "quelle": "https://www.srf.ch/sport/motorsport/formel-1/saisonabschluss-der-formel-1-verstappens-6-streich-in-abu-dhabi-audi-bleibt-hinter-haas",
-        "medium": "SRF",
-        "de": {
-          "frage": "Verstappen hat in Abu Dhabi gewonnen. Der wievielte Formel-1-Sieg seiner Karriere war das?",
-          "einheit": "Siege",
-          "info": "Es war sein 5. Sieg des Jahres und der 6. in Abu Dhabi in den letzten 7 Jahren."
-        },
-        "en": {
-          "frage": "Verstappen won in Abu Dhabi. Which career Formula 1 win was that?",
-          "einheit": "wins",
-          "info": "It was his 5th win of the year and his 6th in Abu Dhabi in the last 7 years."
-        }
-      },
-      {
-        "frage": "Wie vill Prozent vom interkontinentale Dateverchehr lauft über Unterseechabel?",
-        "antwort": 90,
-        "einheit": "Prozent",
-        "info": "Meh als 90 Prozent. Finnland rüschtet sich gäge Sabotage i de Ostsee.",
-        "quelle": "https://www.srf.ch/news/international/kabelkrieg-in-der-ostsee-bedroht-durch-russische-sabotageakte-finnland-ruestet-auf",
-        "medium": "SRF",
-        "de": {
-          "frage": "Wie viel Prozent des interkontinentalen Datenverkehrs laufen über Unterseekabel?",
-          "einheit": "Prozent",
-          "info": "Mehr als 90 Prozent. Finnland rüstet sich gegen Sabotage in der Ostsee."
-        },
-        "en": {
-          "frage": "What percentage of intercontinental data traffic runs through subsea cables?",
-          "einheit": "percent",
-          "info": "More than 90 percent. Finland is arming itself against sabotage in the Baltic Sea."
-        }
-      },
-      {
-        "frage": "Odermatt hät de Riesenslalom in Beaver Creek gwunne. De wievilt Weltcupsieg isch das gsi?",
-        "antwort": 56,
-        "einheit": "Weltcupsiege",
-        "info": "Demit hät er d Marke vo de Vreni Schneider überholt.",
-        "quelle": "https://www.srf.ch/sport/ski-alpin/weltcup-maenner/riesenslalom-in-beaver-creek-odermatt-schlaegt-im-riesen-zurueck-und-holt-den-56-weltcupsieg",
-        "medium": "SRF",
-        "de": {
-          "frage": "Odermatt hat den Riesenslalom in Beaver Creek gewonnen. Der wievielte Weltcupsieg war das?",
-          "einheit": "Weltcupsiege",
-          "info": "Damit hat er die Marke von Vreni Schneider übertroffen."
-        },
-        "en": {
-          "frage": "Odermatt won the giant slalom in Beaver Creek. Which World Cup win was that?",
-          "einheit": "World Cup wins",
-          "info": "With it he surpassed Vreni Schneider's mark."
-        }
-      }
-    ],
     "2026-12-10": [
       {
         "frage": "KI hät en Zwergplanet-Kandidat gfunde. Wie vill Bewegigspfäd hät si pro Himmelsusschnitt maximal prüeft?",
@@ -1366,15 +1110,1171 @@
           "info": "Two for the gills and one for the rest."
         }
       }
+    ],
+    "2026-12-24": [
+      {
+        "frage": "Hüt Nacht isch de Santa unterwägs: Wie vill Rentier ziehnd sin Schlitte, wämmer de Rudolf nöd mitzellt? (4 bis 12)",
+        "antwort": 8,
+        "einheit": "Rentier",
+        "info": "So stahts scho imene Gedicht vo 1823. De Rudolf isch erscht 1939 dezuecho.",
+        "quelle": "https://en.wikipedia.org/wiki/Santa_Claus%27s_reindeer",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Heute Nacht ist Santa unterwegs: Wie viele Rentiere ziehen seinen Schlitten, Rudolf nicht mitgezählt? (4 bis 12)",
+          "einheit": "Rentiere",
+          "info": "So steht es schon in einem Gedicht von 1823. Rudolf kam erst 1939 dazu."
+        },
+        "en": {
+          "frage": "Santa is on his way tonight: how many reindeer pull his sleigh, not counting Rudolph? (4 to 12)",
+          "einheit": "reindeer",
+          "info": "That is how a poem from 1823 tells it. Rudolph only joined in 1939."
+        }
+      },
+      {
+        "frage": "Hüt gits bi vilne Fondue chinoise: Wie vill Gramm Fleisch rächnet mer pro erwachseni Person? (100 bis 400)",
+        "antwort": 200,
+        "einheit": "Gramm",
+        "info": "Für grossi Ässer oder Räschte am nächschte Tag darfs es bitzli meh sii.",
+        "quelle": "https://www.familienleben.ch/freizeit/kochen/fondue-chinoise-mengen-pro-person-saucen-beilagen-10221",
+        "medium": "familienleben.ch",
+        "de": {
+          "frage": "Heute gibt es bei vielen Fondue chinoise: Wie viel Gramm Fleisch rechnet man pro erwachsene Person? (100 bis 400)",
+          "einheit": "Gramm",
+          "info": "Für grosse Esser oder Reste am nächsten Tag darf es etwas mehr sein."
+        },
+        "en": {
+          "frage": "Many Swiss families have fondue chinoise tonight: how many grams of meat do you plan per adult? (100 to 400)",
+          "einheit": "grams",
+          "info": "For big eaters or leftovers the next day, plan a little more."
+        }
+      },
+      {
+        "frage": "Am Heiligabig hät en Astronaut s berüemte Foti gmacht, wo d Ärde überem Mond ufgaht. I welem Jahr? (1950 bis 1980)",
+        "antwort": 1968,
+        "einheit": "",
+        "jahr": true,
+        "info": "De William Anders häts us de Apollo 8 gmacht.",
+        "quelle": "https://de.wikipedia.org/wiki/Earthrise",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "An Heiligabend machte ein Astronaut das berühmte Foto der Erde, die über dem Mond aufgeht. In welchem Jahr? (1950 bis 1980)",
+          "einheit": "",
+          "info": "William Anders machte es aus der Apollo 8."
+        },
+        "en": {
+          "frage": "On Christmas Eve an astronaut took the famous photo of the Earth rising over the Moon. In which year? (1950 to 1980)",
+          "einheit": "",
+          "info": "William Anders took it from Apollo 8."
+        }
+      },
+      {
+        "frage": "Under em Baum: Wie vill Franke händ d Lüüt i de Schwiiz letscht Jahr pro Chopf für Gschänk iiplant? (100 bis 500)",
+        "antwort": 341,
+        "einheit": "Franke",
+        "info": "S Jahr devor sinds laut de gliiche Umfrag nur 282 Franke gsi.",
+        "quelle": "https://www.moneycab.com/schweiz/schweizer-geben-fuer-weihnachtsgeschenke-wieder-deutlich-mehr-aus-kaufen-aber-weniger-us-produkte/amp/",
+        "medium": "Moneycab",
+        "de": {
+          "frage": "Unter dem Baum: Wie viele Franken planten die Leute in der Schweiz letztes Jahr pro Kopf für Geschenke ein? (100 bis 500)",
+          "einheit": "Franken",
+          "info": "Im Jahr davor waren es laut derselben Umfrage nur 282 Franken."
+        },
+        "en": {
+          "frage": "Under the tree: how many francs per person did people in Switzerland plan to spend on gifts last year? (100 to 500)",
+          "einheit": "francs",
+          "info": "The year before it was only 282 francs, says the same survey."
+        }
+      },
+      {
+        "frage": "Z Dortmund staht en riisige Wiehnachtsbaum us rund 1200 Tanne. Wie höch isch er? (20 bis 70)",
+        "antwort": 45,
+        "einheit": "Meter",
+        "info": "Er wiegt öppe 40 Tonne.",
+        "quelle": "https://de.wikipedia.org/wiki/Dortmunder_Weihnachtsmarkt",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "In Dortmund steht ein riesiger Weihnachtsbaum aus rund 1200 Fichten. Wie hoch ist er? (20 bis 70)",
+          "einheit": "Meter",
+          "info": "Er wiegt etwa 40 Tonnen."
+        },
+        "en": {
+          "frage": "Dortmund has a giant Christmas tree built from around 1200 spruces. How tall is it? (20 to 70)",
+          "einheit": "metres",
+          "info": "It weighs about 40 tonnes."
+        }
+      },
+      {
+        "frage": "Nüt mit Schnee: Wie warm isches am Heiligabig 2023 z Biasca im Tessin worde? (8 bis 30)",
+        "antwort": 21.8,
+        "einheit": "Grad",
+        "info": "Schuld isch de warm Nordföhn gsi.",
+        "quelle": "https://www.srf.ch/meteo/meteo-stories/fast-22-grad-an-heiligabend-24-dezember-meist-t-shirt-wetter-statt-winter",
+        "medium": "SRF",
+        "de": {
+          "frage": "Nichts mit Schnee: Wie warm wurde es an Heiligabend 2023 in Biasca im Tessin? (8 bis 30)",
+          "einheit": "Grad",
+          "info": "Schuld war der warme Nordföhn."
+        },
+        "en": {
+          "frage": "No snow at all: how warm did it get in Biasca, Ticino, on Christmas Eve 2023? (8 to 30)",
+          "einheit": "degrees Celsius",
+          "info": "The warm north foehn wind was to blame."
+        }
+      },
+      {
+        "frage": "S US-Militär verfolgt jedes Jahr am Heiligabig de Santa uf em Radar. I welem Jahr hät das aagfange? (1940 bis 1970)",
+        "antwort": 1955,
+        "einheit": "",
+        "jahr": true,
+        "info": "Laut de Legände hät es Chind de Santa aalüüte welle und isch bim Militär glandet.",
+        "quelle": "https://de.wikipedia.org/wiki/NORAD_Tracks_Santa",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Das US-Militär verfolgt jedes Jahr an Heiligabend Santa auf dem Radar. In welchem Jahr begann das? (1940 bis 1970)",
+          "einheit": "",
+          "info": "Der Legende nach wollte ein Kind Santa anrufen und landete beim Militär."
+        },
+        "en": {
+          "frage": "Every Christmas Eve the US military tracks Santa on radar. In which year did this start? (1940 to 1970)",
+          "einheit": "",
+          "info": "Legend has it that a child tried to phone Santa and got the military instead."
+        }
+      }
+    ],
+    "2026-12-25": [
+      {
+        "frage": "Spielnamittag mit de Familie: Wie vill Fälder hät s Monopoly-Brätt? (20 bis 80)",
+        "antwort": 40,
+        "einheit": "Fälder",
+        "info": "22 devo sind Strasse zum Chaufe.",
+        "quelle": "https://en.wikipedia.org/wiki/Monopoly_(game)",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Spielnachmittag mit der Familie: Wie viele Felder hat das Monopoly-Brett? (20 bis 80)",
+          "einheit": "Felder",
+          "info": "22 davon sind Strassen zum Kaufen."
+        },
+        "en": {
+          "frage": "Family games afternoon: how many spaces are there on a Monopoly board? (20 to 80)",
+          "einheit": "spaces",
+          "info": "22 of them are streets you can buy."
+        }
+      },
+      {
+        "frage": "Z Japan isst mer a de Wiehnacht gern Poulet vo KFC. Sit welem Jahr wirbt KFC det im ganze Land defür? (1960 bis 1990)",
+        "antwort": 1974,
+        "einheit": "",
+        "jahr": true,
+        "info": "De Chübel Poulet isch als Ersatz für de amerikanisch Truthahn dänkt gsi.",
+        "quelle": "https://en.wikipedia.org/wiki/KFC_in_Japan",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "In Japan isst man an Weihnachten gern Poulet von KFC. Seit welchem Jahr wirbt KFC dort im ganzen Land dafür? (1960 bis 1990)",
+          "einheit": "",
+          "info": "Der Kübel Poulet war als Ersatz für den amerikanischen Truthahn gedacht."
+        },
+        "en": {
+          "frage": "In Japan, people love KFC chicken at Christmas. Since which year has KFC advertised it nationwide? (1960 to 1990)",
+          "einheit": "",
+          "info": "The chicken bucket was meant to replace the American turkey."
+        }
+      },
+      {
+        "frage": "Müed vom Ässe? Wie vill Stund am Tag cha en Koala schlafe? (8 bis 24)",
+        "antwort": 20,
+        "einheit": "Stund",
+        "info": "Damit schlaft er sogar länger als es Fuultier.",
+        "quelle": "https://de.wikipedia.org/wiki/Koala",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Müde vom Essen? Wie viele Stunden am Tag kann ein Koala schlafen? (8 bis 24)",
+          "einheit": "Stunden",
+          "info": "Damit schläft er sogar länger als ein Faultier."
+        },
+        "en": {
+          "frage": "Sleepy after dinner? How many hours a day can a koala sleep? (8 to 24)",
+          "einheit": "hours",
+          "info": "That is even longer than a sloth."
+        }
+      },
+      {
+        "frage": "Im Schoggi-Museum vo Lindt z Kilchberg staht en riisige Schoggibrunne. Wie höch isch er ungefähr? (4 bis 15)",
+        "antwort": 9,
+        "einheit": "Meter",
+        "info": "Es flüssed 1500 Kilo echti Schoggi drin.",
+        "quelle": "https://www.lindt-home-of-chocolate.com/de",
+        "medium": "Lindt Home of Chocolate",
+        "de": {
+          "frage": "Im Schokoladenmuseum von Lindt in Kilchberg steht ein riesiger Schokoladenbrunnen. Wie hoch ist er ungefähr? (4 bis 15)",
+          "einheit": "Meter",
+          "info": "Darin fliessen 1500 Kilo echte Schokolade."
+        },
+        "en": {
+          "frage": "The Lindt chocolate museum in Kilchberg has a giant chocolate fountain. Roughly how tall is it? (4 to 15)",
+          "einheit": "metres",
+          "info": "It has 1500 kilos of real chocolate flowing through it."
+        }
+      },
+      {
+        "frage": "«White Christmas» vom Bing Crosby isch di meischtverchauft Single vo de Wält. Wie vill Millione Stuck sinds? (20 bis 100)",
+        "antwort": 50,
+        "einheit": "Millione",
+        "info": "Zellt sind nur Platte und CDs, kei Streams.",
+        "quelle": "https://de.wikipedia.org/wiki/White_Christmas",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "«White Christmas» von Bing Crosby ist die meistverkaufte Single der Welt. Wie viele Millionen Stück sind es? (20 bis 100)",
+          "einheit": "Millionen",
+          "info": "Gezählt sind nur Platten und CDs, keine Streams."
+        },
+        "en": {
+          "frage": "“White Christmas” by Bing Crosby is the world’s best-selling single. How many million copies? (20 to 100)",
+          "einheit": "million",
+          "info": "Only records and CDs count, not streams."
+        }
+      },
+      {
+        "frage": "De Glacier Express fahrt vo Zermatt uf St. Moritz. Über wie vill Brugge? (100 bis 500)",
+        "antwort": 291,
+        "einheit": "Brugge",
+        "info": "Dezue chömed 91 Tunnel. D Fahrt gaht ungefähr acht Stund.",
+        "quelle": "https://de.wikipedia.org/wiki/Glacier_Express",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Der Glacier Express fährt von Zermatt nach St. Moritz. Über wie viele Brücken? (100 bis 500)",
+          "einheit": "Brücken",
+          "info": "Dazu kommen 91 Tunnel. Die Fahrt dauert ungefähr acht Stunden."
+        },
+        "en": {
+          "frage": "The Glacier Express runs from Zermatt to St. Moritz. How many bridges does it cross? (100 to 500)",
+          "einheit": "bridges",
+          "info": "Plus 91 tunnels. The trip takes about eight hours."
+        }
+      },
+      {
+        "frage": "Z Gävle i Schwede staht jede Advänt en riisige Geissbock us Stroh. Wie höch isch de erscht gsi? (5 bis 25)",
+        "antwort": 13,
+        "einheit": "Meter",
+        "info": "Er isch scho i de erschte Silvesternacht abbrännt.",
+        "quelle": "https://de.wikipedia.org/wiki/G%C3%A4vlebocken",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "In Gävle in Schweden steht jeden Advent ein riesiger Ziegenbock aus Stroh. Wie hoch war der erste? (5 bis 25)",
+          "einheit": "Meter",
+          "info": "Er brannte schon in der ersten Silvesternacht ab."
+        },
+        "en": {
+          "frage": "Every Advent, a giant straw goat stands in Gävle, Sweden. How tall was the first one? (5 to 25)",
+          "einheit": "metres",
+          "info": "It burned down on its very first New Year’s Eve."
+        }
+      }
+    ],
+    "2026-12-26": [
+      {
+        "frage": "Z Davos gaht de Spengler Cup los. Wie vill Teams spieled mit? (3 bis 12)",
+        "antwort": 6,
+        "einheit": "Teams",
+        "info": "S Team Canada isch sit 1984 immer iiglade.",
+        "quelle": "https://de.wikipedia.org/wiki/Spengler_Cup",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "In Davos beginnt der Spengler Cup. Wie viele Teams spielen mit? (3 bis 12)",
+          "einheit": "Teams",
+          "info": "Das Team Canada ist seit 1984 immer eingeladen."
+        },
+        "en": {
+          "frage": "The Spengler Cup is starting in Davos. How many teams take part? (3 to 12)",
+          "einheit": "teams",
+          "info": "Team Canada has been invited every year since 1984."
+        }
+      },
+      {
+        "frage": "De HC Davos isch Rekordsieger am Spengler Cup. Wie oft hät er bis und mit 2025 gwunne? (8 bis 30)",
+        "antwort": 17,
+        "einheit": "Siege",
+        "info": "S Team Canada chunnt mit 16 Sieg grad dehinter.",
+        "quelle": "https://de.wikipedia.org/wiki/Spengler_Cup",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Der HC Davos ist Rekordsieger am Spengler Cup. Wie oft hat er bis und mit 2025 gewonnen? (8 bis 30)",
+          "einheit": "Siege",
+          "info": "Das Team Canada folgt mit 16 Siegen gleich dahinter."
+        },
+        "en": {
+          "frage": "HC Davos hold the record at the Spengler Cup. How many times had they won it up to and including 2025? (8 to 30)",
+          "einheit": "wins",
+          "info": "Team Canada are right behind with 16 wins."
+        }
+      },
+      {
+        "frage": "I Kanada isch di gröscht Schneeballschlacht vo de Wält gsi. Wie vill Lüüt händ mitgmacht? (3’000 bis 15’000)",
+        "antwort": 7681,
+        "einheit": "Lüüt",
+        "info": "Das isch 2016 z Saskatoon gsi.",
+        "quelle": "https://www.guinnessworldrecords.com/world-records/largest-snowball-fight",
+        "medium": "Guinness World Records",
+        "de": {
+          "frage": "In Kanada gab es die grösste Schneeballschlacht der Welt. Wie viele Leute machten mit? (3’000 bis 15’000)",
+          "einheit": "Leute",
+          "info": "Das war 2016 in Saskatoon."
+        },
+        "en": {
+          "frage": "Canada hosted the biggest snowball fight in the world. How many people took part? (3’000 to 15’000)",
+          "einheit": "people",
+          "info": "That was in Saskatoon in 2016."
+        }
+      },
+      {
+        "frage": "Z vill ggässe? De Charles Osborne hät de längscht Gluggsi vo de Wält gha. Wie vill Jahr lang? (20 bis 100)",
+        "antwort": 68,
+        "einheit": "Jahr",
+        "info": "Vo 1922 bis 1990 ohni Pause.",
+        "quelle": "https://en.wikipedia.org/wiki/Hiccup",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Zu viel gegessen? Charles Osborne hatte den längsten Schluckauf der Welt. Wie viele Jahre lang? (20 bis 100)",
+          "einheit": "Jahre",
+          "info": "Von 1922 bis 1990 ohne Pause."
+        },
+        "en": {
+          "frage": "Eaten too much? Charles Osborne had the longest hiccups in the world. For how many years? (20 to 100)",
+          "einheit": "years",
+          "info": "From 1922 to 1990 without a break."
+        }
+      },
+      {
+        "frage": "Ohni sie gäbs weniger feini Guetzli: I welem Jahr isch d Betty Bossi erfunde worde? (1940 bis 1980)",
+        "antwort": 1956,
+        "einheit": "",
+        "jahr": true,
+        "info": "Si hät nie würkli gläbt, si isch e Kunstfigur.",
+        "quelle": "https://de.wikipedia.org/wiki/Betty_Bossi",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Ohne sie gäbe es weniger feine Guetzli: In welchem Jahr wurde Betty Bossi erfunden? (1940 bis 1980)",
+          "einheit": "",
+          "info": "Sie hat nie wirklich gelebt, sie ist eine Kunstfigur."
+        },
+        "en": {
+          "frage": "Swiss Christmas cookies owe her a lot: in which year was the cooking icon Betty Bossi invented? (1940 to 1980)",
+          "einheit": "",
+          "info": "She never really lived, she is a made-up character."
+        }
+      },
+      {
+        "frage": "Hueschte im Winter? Wie vill verschideni Chrüüter sind imene Ricola-Chrüüterzucker? (5 bis 25)",
+        "antwort": 13,
+        "einheit": "Chrüüter",
+        "info": "S Rezäpt isch vo 1940.",
+        "quelle": "https://de.wikipedia.org/wiki/Ricola",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Husten im Winter? Wie viele verschiedene Kräuter sind in einem Ricola-Kräuterzucker? (5 bis 25)",
+          "einheit": "Kräuter",
+          "info": "Das Rezept stammt von 1940."
+        },
+        "en": {
+          "frage": "Winter cough? How many different herbs are in a Ricola herb sweet? (5 to 25)",
+          "einheit": "herbs",
+          "info": "The recipe dates from 1940."
+        }
+      },
+      {
+        "frage": "Perfekt für de Sofa-Tag: I welem Jahr isch de erscht «Harry Potter»-Film is Kino cho? (1990 bis 2010)",
+        "antwort": 2001,
+        "einheit": "",
+        "jahr": true,
+        "info": "Er gaht 152 Minute.",
+        "quelle": "https://de.wikipedia.org/wiki/Harry_Potter_und_der_Stein_der_Weisen_(Film)",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Perfekt für den Sofa-Tag: In welchem Jahr kam der erste «Harry Potter»-Film ins Kino? (1990 bis 2010)",
+          "einheit": "",
+          "info": "Er dauert 152 Minuten."
+        },
+        "en": {
+          "frage": "Perfect for a day on the sofa: in which year did the first “Harry Potter” film hit cinemas? (1990 to 2010)",
+          "einheit": "",
+          "info": "It runs for 152 minutes."
+        }
+      }
+    ],
+    "2026-12-27": [
+      {
+        "frage": "Wie vill Egge hät en Schneeflocke-Stern? (3 bis 12)",
+        "antwort": 6,
+        "einheit": "Egge",
+        "info": "Das chunnt vo de Form vo de Wassermolekül.",
+        "quelle": "https://de.wikipedia.org/wiki/Schneeflocke",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie viele Ecken hat ein Schneeflocken-Stern? (3 bis 12)",
+          "einheit": "Ecken",
+          "info": "Das kommt von der Form der Wassermoleküle."
+        },
+        "en": {
+          "frage": "How many points does a snowflake star have? (3 to 12)",
+          "einheit": "points",
+          "info": "It comes from the shape of water molecules."
+        }
+      },
+      {
+        "frage": "Schneerekord vo de Schwiiz: Wie vill Zentimeter Schnee sind 1999 am Säntis gläge? (300 bis 1’500)",
+        "antwort": 816,
+        "einheit": "Zentimeter",
+        "info": "Und das ersch no im April.",
+        "quelle": "https://de.wikipedia.org/wiki/S%C3%A4ntis",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Schneerekord der Schweiz: Wie viele Zentimeter Schnee lagen 1999 am Säntis? (300 bis 1’500)",
+          "einheit": "Zentimeter",
+          "info": "Und das erst noch im April."
+        },
+        "en": {
+          "frage": "Swiss snow record: how many centimetres of snow lay on the Säntis in 1999? (300 to 1’500)",
+          "einheit": "centimetres",
+          "info": "And that was in April."
+        }
+      },
+      {
+        "frage": "Am 27. Dezämber isch de «Peter Pan» zum erschte Mal uf de Bühni gflüge. I welem Jahr? (1890 bis 1930)",
+        "antwort": 1904,
+        "einheit": "",
+        "jahr": true,
+        "info": "Das isch z London gsi.",
+        "quelle": "https://de.wikipedia.org/wiki/Peter_Pan",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Am 27. Dezember flog «Peter Pan» zum ersten Mal über die Bühne. In welchem Jahr? (1890 bis 1930)",
+          "einheit": "",
+          "info": "Das war in London."
+        },
+        "en": {
+          "frage": "On 27 December “Peter Pan” flew across the stage for the first time. In which year? (1890 to 1930)",
+          "einheit": "",
+          "info": "That was in London."
+        }
+      },
+      {
+        "frage": "Fondue, Raclette und Co.: Wie vill Kilo Chäs hät mer i de Schwiiz 2025 pro Chopf ggässe? (10 bis 40)",
+        "antwort": 23.7,
+        "einheit": "Kilo",
+        "info": "Das sind 590 Gramm meh als im Jahr devor.",
+        "quelle": "https://www.swissinfo.ch/ger/in-der-schweiz-wurde-pro-kopf-23%2C7-kilogramm-k%C3%A4se-gegessen/91200225",
+        "medium": "SWI swissinfo.ch",
+        "de": {
+          "frage": "Fondue, Raclette und Co.: Wie viele Kilo Käse ass man in der Schweiz 2025 pro Kopf? (10 bis 40)",
+          "einheit": "Kilo",
+          "info": "Das sind 590 Gramm mehr als im Jahr davor."
+        },
+        "en": {
+          "frage": "Fondue, raclette and more: how many kilos of cheese per person did Switzerland eat in 2025? (10 to 40)",
+          "einheit": "kilos",
+          "info": "That is 590 grams more than the year before."
+        }
+      },
+      {
+        "frage": "Wie breit isch en Iishockey-Puck? (3 bis 15)",
+        "antwort": 7.62,
+        "einheit": "Zentimeter",
+        "info": "Das sind gnau 3 Zoll.",
+        "quelle": "https://de.wikipedia.org/wiki/Puck_(Sport)",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie breit ist ein Eishockey-Puck? (3 bis 15)",
+          "einheit": "Zentimeter",
+          "info": "Das sind genau 3 Zoll."
+        },
+        "en": {
+          "frage": "How wide is an ice hockey puck? (3 to 15)",
+          "einheit": "centimetres",
+          "info": "That is exactly 3 inches."
+        }
+      },
+      {
+        "frage": "De Zdeno Chára hät 2012 inere NHL-Show mit em Schläger voll abzoge. Wie schnäll isch de Puck gfloge? (60 bis 250)",
+        "antwort": 175.1,
+        "einheit": "km/h",
+        "info": "De Chára isch 2,06 Meter gross.",
+        "quelle": "https://en.wikipedia.org/wiki/Zdeno_Ch%C3%A1ra",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Zdeno Chára zog 2012 in einer NHL-Show mit dem Schläger voll ab. Wie schnell flog der Puck? (60 bis 250)",
+          "einheit": "km/h",
+          "info": "Chára ist 2,06 Meter gross."
+        },
+        "en": {
+          "frage": "In a 2012 NHL skills show, Zdeno Chára hit a huge slap shot. How fast did the puck fly? (60 to 250)",
+          "einheit": "km/h",
+          "info": "Chára is 2.06 metres tall."
+        }
+      },
+      {
+        "frage": "S Fuultier nimmts gmüetlich: Es muess nur alli wie vill Täg ufs WC? (3 bis 15)",
+        "antwort": 8,
+        "einheit": "Täg",
+        "info": "Mängi Arte chlettered extra defür vom Baum abe.",
+        "quelle": "https://de.wikipedia.org/wiki/Faultiere",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Das Faultier nimmt es gemütlich: Es muss nur alle wie viele Tage aufs WC? (3 bis 15)",
+          "einheit": "Tage",
+          "info": "Manche Arten klettern extra dafür vom Baum herunter."
+        },
+        "en": {
+          "frage": "Sloths take it easy: they only go to the toilet once every how many days? (3 to 15)",
+          "einheit": "days",
+          "info": "Some species climb down from their tree just for that."
+        }
+      }
+    ],
+    "2026-12-28": [
+      {
+        "frage": "Hüt gaht d Vierschanzetournee los. Wie vill Olympia-Gold hät de Simon Ammann gwunne? (2 bis 8)",
+        "antwort": 4,
+        "einheit": "Goldmedaille",
+        "info": "Zwei im 2002 und zwei im 2010.",
+        "quelle": "https://en.wikipedia.org/wiki/Simon_Ammann",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Heute beginnt die Vierschanzentournee. Wie viele Olympia-Goldmedaillen hat Simon Ammann gewonnen? (2 bis 8)",
+          "einheit": "Goldmedaillen",
+          "info": "Zwei im Jahr 2002 und zwei im Jahr 2010."
+        },
+        "en": {
+          "frage": "The Four Hills Tournament starts today. How many Olympic golds has Swiss jumper Simon Ammann won? (2 to 8)",
+          "einheit": "gold medals",
+          "info": "Two in 2002 and two in 2010."
+        }
+      },
+      {
+        "frage": "Wie wiit isch de wiitischt Skisprung vo de Wält? (150 bis 450)",
+        "antwort": 254.5,
+        "einheit": "Meter",
+        "info": "De Domen Prevc isch 2025 z Planica so wiit gfloge.",
+        "quelle": "https://de.wikipedia.org/wiki/Skiflug-Weltrekord",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie weit ist der weiteste Skisprung der Welt? (150 bis 450)",
+          "einheit": "Meter",
+          "info": "Domen Prevc flog 2025 in Planica so weit."
+        },
+        "en": {
+          "frage": "How long is the longest ski jump in the world? (150 to 450)",
+          "einheit": "metres",
+          "info": "Domen Prevc flew that far in Planica in 2025."
+        }
+      },
+      {
+        "frage": "Am 28. Dezämber händ d Brüeder Lumière z Paris zum erschte Mal öffentlich Film zeigt. I welem Jahr? (1880 bis 1920)",
+        "antwort": 1895,
+        "einheit": "",
+        "jahr": true,
+        "info": "Und zwar imene Café.",
+        "quelle": "https://de.wikipedia.org/wiki/Br%C3%BCder_Lumi%C3%A8re",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Am 28. Dezember zeigten die Brüder Lumière in Paris zum ersten Mal öffentlich Filme. In welchem Jahr? (1880 bis 1920)",
+          "einheit": "",
+          "info": "Und zwar in einem Café."
+        },
+        "en": {
+          "frage": "On 28 December the Lumière brothers held their first public film show in Paris. In which year? (1880 to 1920)",
+          "einheit": "",
+          "info": "It took place in a café."
+        }
+      },
+      {
+        "frage": "Im Januar 2025 händ Iishockey-Fans in Amerika Plüschtier für en guete Zwäck ufs Iis gschosse. Wie vill? (40’000 bis 200’000)",
+        "antwort": 102343,
+        "einheit": "Plüschtier",
+        "info": "Das isch bi de Hershey Bears gsi, also bi de «Bäre».",
+        "quelle": "https://en.wikipedia.org/wiki/Teddy_bear_toss",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Im Januar 2025 warfen Eishockey-Fans in Amerika Plüschtiere für einen guten Zweck aufs Eis. Wie viele? (40’000 bis 200’000)",
+          "einheit": "Plüschtiere",
+          "info": "Das war bei den Hershey Bears, also bei den «Bären»."
+        },
+        "en": {
+          "frage": "In January 2025, ice hockey fans in the US threw cuddly toys onto the ice for charity. How many? (40’000 to 200’000)",
+          "einheit": "cuddly toys",
+          "info": "It was at the Hershey Bears, of all teams."
+        }
+      },
+      {
+        "frage": "Vom Faulhorn uf Grindelwald gaht eine vo de längschte Schlittelwäg vo Europa. Wie lang isch er? (5 bis 25)",
+        "antwort": 15,
+        "einheit": "Kilometer",
+        "info": "Ufs Faulhorn chunnsch nur z Fuess.",
+        "quelle": "https://de.wikipedia.org/wiki/Faulhorn",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Vom Faulhorn nach Grindelwald führt einer der längsten Schlittelwege Europas. Wie lang ist er? (5 bis 25)",
+          "einheit": "Kilometer",
+          "info": "Aufs Faulhorn kommst du nur zu Fuss."
+        },
+        "en": {
+          "frage": "One of Europe’s longest sledge runs goes from the Faulhorn to Grindelwald. How long is it? (5 to 25)",
+          "einheit": "kilometres",
+          "info": "You can only reach the Faulhorn on foot."
+        }
+      },
+      {
+        "frage": "Noot noot! I welem Jahr isch de Pingu zum erschte Mal im Schwiizer Fernseh cho? (1970 bis 2010)",
+        "antwort": 1986,
+        "einheit": "",
+        "jahr": true,
+        "info": "Er isch us Chnetti und chunnt us de Schwiiz.",
+        "quelle": "https://de.wikipedia.org/wiki/Pingu",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Noot noot! In welchem Jahr lief Pingu zum ersten Mal im Schweizer Fernsehen? (1970 bis 2010)",
+          "einheit": "",
+          "info": "Er ist aus Knete und kommt aus der Schweiz."
+        },
+        "en": {
+          "frage": "Noot noot! In which year was Pingu first shown on Swiss TV? (1970 to 2010)",
+          "einheit": "",
+          "info": "He is made of clay and comes from Switzerland."
+        }
+      },
+      {
+        "frage": "Wie lang cha d Zunge vomene grosse Ameisebär werde? (20 bis 100)",
+        "antwort": 60,
+        "einheit": "Zentimeter",
+        "info": "Zäh hät er defür kei einzige.",
+        "quelle": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Ameisenb%C3%A4r",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie lang kann die Zunge eines Grossen Ameisenbären werden? (20 bis 100)",
+          "einheit": "Zentimeter",
+          "info": "Zähne hat er dafür keinen einzigen."
+        },
+        "en": {
+          "frage": "How long can a giant anteater’s tongue get? (20 to 100)",
+          "einheit": "centimetres",
+          "info": "It does not have a single tooth, though."
+        }
+      }
+    ],
+    "2026-12-29": [
+      {
+        "frage": "De Spengler Cup lauft: Wie lang gaht es Iishockeymatch, wämmer d Pause und d Unterbrüch nöd zellt? (30 bis 120)",
+        "antwort": 60,
+        "einheit": "Minute",
+        "info": "Mit allne Unterbrüch gahts zwei bis zweiehalb Stund.",
+        "quelle": "https://de.wikipedia.org/wiki/Eishockey",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Der Spengler Cup läuft: Wie lang dauert ein Eishockeyspiel ohne Pausen und Unterbrüche? (30 bis 120)",
+          "einheit": "Minuten",
+          "info": "Mit allen Unterbrüchen sind es zwei bis zweieinhalb Stunden."
+        },
+        "en": {
+          "frage": "The Spengler Cup is on: how long is an ice hockey match without breaks and stoppages? (30 to 120)",
+          "einheit": "minutes",
+          "info": "With all the stoppages it takes two to two and a half hours."
+        }
+      },
+      {
+        "frage": "Lueg is Portemonnaie: Vo welem Jahr sind di eltischte Zähnerli, wo no gültig sind? (1850 bis 1890)",
+        "antwort": 1879,
+        "einheit": "",
+        "jahr": true,
+        "info": "Si gsehnd sit dänn immer gliich uus. Das gits suscht niene uf de Wält.",
+        "quelle": "https://de.wikipedia.org/wiki/Schweizer_Franken",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Schau ins Portemonnaie: Aus welchem Jahr sind die ältesten Zehnerli, die noch gültig sind? (1850 bis 1890)",
+          "einheit": "",
+          "info": "Sie sehen seither immer gleich aus. Das gibt es sonst nirgends auf der Welt."
+        },
+        "en": {
+          "frage": "Check your purse: from which year are the oldest Swiss 10-centime coins that are still valid? (1850 to 1890)",
+          "einheit": "",
+          "info": "They have looked the same ever since, longer than any other coin in the world."
+        }
+      },
+      {
+        "frage": "Und wie schwer isch en Füfliber? (5 bis 25)",
+        "antwort": 13.2,
+        "einheit": "Gramm",
+        "info": "Es Zwänzgerli wiegt nur 4 Gramm.",
+        "quelle": "https://de.wikipedia.org/wiki/Schweizer_Franken",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Und wie schwer ist ein Fünfliber? (5 bis 25)",
+          "einheit": "Gramm",
+          "info": "Ein Zwanzigrappenstück wiegt nur 4 Gramm."
+        },
+        "en": {
+          "frage": "And how heavy is a Swiss five-franc coin? (5 to 25)",
+          "einheit": "grams",
+          "info": "A 20-centime coin weighs only 4 grams."
+        }
+      },
+      {
+        "frage": "Z Öschtriich isch 2020 de gröscht Schneemaa vo de Wält gstande. Wie höch isch er gsi? (15 bis 80)",
+        "antwort": 38.04,
+        "einheit": "Meter",
+        "info": "Si händ em «Riesi» gseit.",
+        "quelle": "https://de.wikipedia.org/wiki/Schneemann",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "In Österreich stand 2020 der grösste Schneemann der Welt. Wie hoch war er? (15 bis 80)",
+          "einheit": "Meter",
+          "info": "Er hiess «Riesi»."
+        },
+        "en": {
+          "frage": "In 2020 the tallest snowman in the world stood in Austria. How tall was it? (15 to 80)",
+          "einheit": "metres",
+          "info": "They called it “Riesi”."
+        }
+      },
+      {
+        "frage": "Wie tüüf cha en Kaiserpinguin tauche? (200 bis 1’000)",
+        "antwort": 535,
+        "einheit": "Meter",
+        "info": "Er blibt bis zu 20 Minute under Wasser.",
+        "quelle": "https://de.wikipedia.org/wiki/Kaiserpinguin",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie tief kann ein Kaiserpinguin tauchen? (200 bis 1’000)",
+          "einheit": "Meter",
+          "info": "Er bleibt bis zu 20 Minuten unter Wasser."
+        },
+        "en": {
+          "frage": "How deep can an emperor penguin dive? (200 to 1’000)",
+          "einheit": "metres",
+          "info": "It can stay under water for up to 20 minutes."
+        }
+      },
+      {
+        "frage": "Wie gross isch de gröscht Mänsch gsi, wo mer je gmässe hät? (2 bis 4)",
+        "antwort": 2.72,
+        "einheit": "Meter",
+        "info": "De Robert Wadlow us de USA.",
+        "quelle": "https://de.wikipedia.org/wiki/Robert_Wadlow",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie gross war der grösste Mensch, der je gemessen wurde? (2 bis 4)",
+          "einheit": "Meter",
+          "info": "Robert Wadlow aus den USA."
+        },
+        "en": {
+          "frage": "How tall was the tallest person ever measured? (2 to 4)",
+          "einheit": "metres",
+          "info": "Robert Wadlow from the USA."
+        }
+      },
+      {
+        "frage": "Vierschanzetournee: Wie vill Springer sind im erschte Durchgang debii? (20 bis 80)",
+        "antwort": 50,
+        "einheit": "Springer",
+        "info": "Si springed Maa gäge Maa.",
+        "quelle": "https://de.wikipedia.org/wiki/Vierschanzentournee",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Vierschanzentournee: Wie viele Springer sind im ersten Durchgang dabei? (20 bis 80)",
+          "einheit": "Springer",
+          "info": "Sie springen Mann gegen Mann."
+        },
+        "en": {
+          "frage": "Four Hills Tournament: how many ski jumpers compete in the first round? (20 to 80)",
+          "einheit": "jumpers",
+          "info": "They jump in head-to-head pairs."
+        }
+      }
+    ],
+    "2026-12-30": [
+      {
+        "frage": "Glücksbringer fürs neue Jahr: Wie vill schwarzi Pünkt hät de bekanntischt Marieechäfer? (3 bis 12)",
+        "antwort": 7,
+        "einheit": "Pünkt",
+        "info": "Drü uf jedere Siite und eine i de Mitti.",
+        "quelle": "https://de.wikipedia.org/wiki/Siebenpunkt-Marienk%C3%A4fer",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Glücksbringer fürs neue Jahr: Wie viele schwarze Punkte hat der bekannteste Marienkäfer? (3 bis 12)",
+          "einheit": "Punkte",
+          "info": "Drei auf jeder Seite und einer in der Mitte."
+        },
+        "en": {
+          "frage": "Lucky charm for the new year: how many black spots does the best-known ladybird have? (3 to 12)",
+          "einheit": "spots",
+          "info": "Three on each side and one in the middle."
+        }
+      },
+      {
+        "frage": "De Basketball-Star LeBron James hät hüt Geburtstag. Wie alt wird er? (30 bis 60)",
+        "antwort": 42,
+        "einheit": "Jahr",
+        "info": "Er isch am 30. Dezämber 1984 uf d Wält cho und isch 2,06 Meter gross.",
+        "quelle": "https://de.wikipedia.org/wiki/LeBron_James",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Basketball-Star LeBron James hat heute Geburtstag. Wie alt wird er? (30 bis 60)",
+          "einheit": "Jahre",
+          "info": "Er kam am 30. Dezember 1984 zur Welt und ist 2,06 Meter gross."
+        },
+        "en": {
+          "frage": "It is basketball star LeBron James’s birthday today. How old is he turning? (30 to 60)",
+          "einheit": "years",
+          "info": "He was born on 30 December 1984 and is 2.06 metres tall."
+        }
+      },
+      {
+        "frage": "Rückblick 2026: Wie vill Medaille hät d Schwiiz a de Olympische Winterspiel in Italie gholt? (10 bis 40)",
+        "antwort": 23,
+        "einheit": "Medaille",
+        "info": "6 Mal Gold, 9 Mal Silber und 8 Mal Bronze.",
+        "quelle": "https://de.wikipedia.org/wiki/Medaillenspiegel_der_Olympischen_Winterspiele_2026",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Rückblick 2026: Wie viele Medaillen holte die Schweiz an den Olympischen Winterspielen in Italien? (10 bis 40)",
+          "einheit": "Medaillen",
+          "info": "6-mal Gold, 9-mal Silber und 8-mal Bronze."
+        },
+        "en": {
+          "frage": "Looking back at 2026: how many medals did Switzerland win at the Winter Olympics in Italy? (10 to 40)",
+          "einheit": "medals",
+          "info": "6 gold, 9 silver and 8 bronze."
+        }
+      },
+      {
+        "frage": "De Kylian Mbappé isch 2026 Torschützekönig vo de Fussball-WM worde. Mit wie vill Goal? (4 bis 20)",
+        "antwort": 10,
+        "einheit": "Goal",
+        "info": "De Lionel Messi isch mit 8 Goal Zweite worde.",
+        "quelle": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2026",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Kylian Mbappé wurde 2026 Torschützenkönig der Fussball-WM. Mit wie vielen Toren? (4 bis 20)",
+          "einheit": "Tore",
+          "info": "Lionel Messi wurde mit 8 Toren Zweiter."
+        },
+        "en": {
+          "frage": "Kylian Mbappé was top scorer at the 2026 football World Cup. With how many goals? (4 to 20)",
+          "einheit": "goals",
+          "info": "Lionel Messi came second with 8 goals."
+        }
+      },
+      {
+        "frage": "Vier sind Glück, aber es gaht no meh: Wie vill Blettli hät s Rekord-Chleeblatt us Japan? (20 bis 100)",
+        "antwort": 63,
+        "einheit": "Blettli",
+        "info": "Gfunde worde isches 2023.",
+        "quelle": "https://en.wikipedia.org/wiki/Four-leaf_clover",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Vier sind Glück, aber es geht noch mehr: Wie viele Blätter hat das Rekord-Kleeblatt aus Japan? (20 bis 100)",
+          "einheit": "Blätter",
+          "info": "Gefunden wurde es 2023."
+        },
+        "en": {
+          "frage": "Four is lucky, but there is more: how many leaves does the record clover from Japan have? (20 to 100)",
+          "einheit": "leaves",
+          "info": "It was found in 2023."
+        }
+      },
+      {
+        "frage": "D Rhätisch Bahn hät 2022 de längscht Reisezug vo de Wält fahre lah. Wie lang isch er gsi? (500 bis 3’000)",
+        "antwort": 1906,
+        "einheit": "Meter",
+        "info": "25 Züg sind anenand ghänkt gsi.",
+        "quelle": "https://de.wikipedia.org/wiki/Rh%C3%A4tische_Bahn",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Die Rhätische Bahn liess 2022 den längsten Reisezug der Welt fahren. Wie lang war er? (500 bis 3’000)",
+          "einheit": "Meter",
+          "info": "25 Züge waren aneinandergehängt."
+        },
+        "en": {
+          "frage": "In 2022 the Rhaetian Railway ran the longest passenger train in the world. How long was it? (500 to 3’000)",
+          "einheit": "metres",
+          "info": "25 trains were coupled together."
+        }
+      },
+      {
+        "frage": "Wie vill Buechstabestei hät es dütsches Scrabble? (50 bis 200)",
+        "antwort": 102,
+        "einheit": "Stei",
+        "info": "Zwei devo sind leer, das sind d Joker.",
+        "quelle": "https://de.wikipedia.org/wiki/Scrabble",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Wie viele Buchstabensteine hat ein deutsches Scrabble? (50 bis 200)",
+          "einheit": "Steine",
+          "info": "Zwei davon sind leer, das sind die Joker."
+        },
+        "en": {
+          "frage": "How many letter tiles are in a German Scrabble set? (50 to 200)",
+          "einheit": "tiles",
+          "info": "Two of them are blank, those are the jokers."
+        }
+      }
+    ],
+    "2026-12-31": [
+      {
+        "frage": "Same procedure as every year: Wie alt wird d Miss Sophie im «Dinner for One»? (60 bis 120)",
+        "antwort": 90,
+        "einheit": "Jahr",
+        "info": "Ihri vier Gescht läbed alli scho lang nüme.",
+        "quelle": "https://de.wikipedia.org/wiki/Dinner_for_One",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Same procedure as every year: Wie alt wird Miss Sophie in «Dinner for One»? (60 bis 120)",
+          "einheit": "Jahre",
+          "info": "Ihre vier Gäste leben alle schon lange nicht mehr."
+        },
+        "en": {
+          "frage": "Same procedure as every year: how old does Miss Sophie turn in “Dinner for One”? (60 to 120)",
+          "einheit": "years",
+          "info": "All four of her guests are long gone."
+        }
+      },
+      {
+        "frage": "Und wie oft stolperet de Butler James über de Tigerchopf? (5 bis 25)",
+        "antwort": 11,
+        "einheit": "Mal",
+        "info": "Eimal lauft er dra verbii und staunt sälber.",
+        "quelle": "https://de.wikipedia.org/wiki/Dinner_for_One",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Und wie oft stolpert Butler James über den Tigerkopf? (5 bis 25)",
+          "einheit": "Mal",
+          "info": "Einmal läuft er daran vorbei und staunt selbst."
+        },
+        "en": {
+          "frage": "And how many times does James the butler trip over the tiger’s head? (5 to 25)",
+          "einheit": "times",
+          "info": "Once he misses it and is amazed himself."
+        }
+      },
+      {
+        "frage": "Uf de Insle Kiritimati im Pazifik fiired si als eini vo de Erschte Neujahr. Wie vill Stund vor eus? (5 bis 20)",
+        "antwort": 13,
+        "einheit": "Stund",
+        "info": "D Insle heisst uf Dütsch au Wiehnachtsinsle.",
+        "quelle": "https://en.wikipedia.org/wiki/Kiritimati",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Auf der Insel Kiritimati im Pazifik feiert man als einer der Ersten Neujahr. Wie viele Stunden vor uns? (5 bis 20)",
+          "einheit": "Stunden",
+          "info": "Die Insel heisst auch Weihnachtsinsel."
+        },
+        "en": {
+          "frage": "The Pacific island of Kiritimati is among the first to see in the new year. How many hours before Switzerland? (5 to 20)",
+          "einheit": "hours",
+          "info": "It is also known as Christmas Island."
+        }
+      },
+      {
+        "frage": "Lauft hüt überall: I welem Jahr isch «Happy New Year» vo ABBA usecho? (1970 bis 2000)",
+        "antwort": 1980,
+        "einheit": "",
+        "jahr": true,
+        "info": "S Lied isch uf em Album «Super Trouper».",
+        "quelle": "https://en.wikipedia.org/wiki/Happy_New_Year_(song)",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Läuft heute überall: In welchem Jahr kam «Happy New Year» von ABBA heraus? (1970 bis 2000)",
+          "einheit": "",
+          "info": "Das Lied ist auf dem Album «Super Trouper»."
+        },
+        "en": {
+          "frage": "It is playing everywhere today: in which year did ABBA’s “Happy New Year” come out? (1970 to 2000)",
+          "einheit": "",
+          "info": "The song is on the album “Super Trouper”."
+        }
+      },
+      {
+        "frage": "S gröschte Füürwärk vo de Wält isch 2026 z Washington gsi. Wie vill Füürwärkskörper sind ufe? (300’000 bis 1’500’000)",
+        "antwort": 840537,
+        "einheit": "Füürwärkskörper",
+        "info": "Das isch am 4. Juli gsi, am Nationalfiirtig vo de USA.",
+        "quelle": "https://www.guinnessworldrecords.com/world-records/largest-firework-display",
+        "medium": "Guinness World Records",
+        "de": {
+          "frage": "Das grösste Feuerwerk der Welt gab es 2026 in Washington. Wie viele Feuerwerkskörper stiegen auf? (300’000 bis 1’500’000)",
+          "einheit": "Feuerwerkskörper",
+          "info": "Das war am 4. Juli, am Nationalfeiertag der USA."
+        },
+        "en": {
+          "frage": "The biggest firework display in the world was in Washington in 2026. How many fireworks went up? (300’000 to 1’500’000)",
+          "einheit": "fireworks",
+          "info": "That was on 4 July, Independence Day."
+        }
+      },
+      {
+        "frage": "Im Appezällerland sind hüt d Silvesterchläus unterwägs. Bis wie schwer sind Kostüm und Schälle zäme? (10 bis 50)",
+        "antwort": 30,
+        "einheit": "Kilo",
+        "info": "Mit dem laufed si vo Huus zu Huus und zaured, das isch en Naturjodel.",
+        "quelle": "https://de.wikipedia.org/wiki/Silvesterklaus",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Im Appenzellerland sind heute die Silvesterchläuse unterwegs. Bis wie schwer sind Kostüm und Schellen zusammen? (10 bis 50)",
+          "einheit": "Kilo",
+          "info": "Damit ziehen sie von Haus zu Haus und singen einen Naturjodel."
+        },
+        "en": {
+          "frage": "In Appenzell the Silvesterchläuse are out in costume today. Up to how heavy are costume and bells together? (10 to 50)",
+          "einheit": "kilos",
+          "info": "They carry it from house to house and sing a natural yodel."
+        }
+      },
+      {
+        "frage": "Fascht Mitternacht: Wie gross isch de Durchmässer vo de Turmuhr vo St. Peter z Züri? (4 bis 20)",
+        "antwort": 8.64,
+        "einheit": "Meter",
+        "info": "S isch s gröschte Turmzifferblatt vo Europa.",
+        "quelle": "https://de.wikipedia.org/wiki/St._Peter_(Z%C3%BCrich)",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Fast Mitternacht: Wie gross ist der Durchmesser der Turmuhr von St. Peter in Zürich? (4 bis 20)",
+          "einheit": "Meter",
+          "info": "Es ist das grösste Turmzifferblatt Europas."
+        },
+        "en": {
+          "frage": "Almost midnight: what is the diameter of the clock on St. Peter’s church in Zurich? (4 to 20)",
+          "einheit": "metres",
+          "info": "It is the largest church clock face in Europe."
+        }
+      }
+    ],
+    "2027-01-01": [
+      {
+        "frage": "Es guets Neus! Wie vill ganzi Wuche hät es Jahr? (30 bis 80)",
+        "antwort": 52,
+        "einheit": "Wuche",
+        "info": "Plus ei Tag, im Schaltjahr zwei.",
+        "quelle": "https://de.wikipedia.org/wiki/Jahr",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Ein gutes neues Jahr! Wie viele ganze Wochen hat ein Jahr? (30 bis 80)",
+          "einheit": "Wochen",
+          "info": "Plus einen Tag, im Schaltjahr zwei."
+        },
+        "en": {
+          "frage": "Happy New Year! How many full weeks are there in a year? (30 to 80)",
+          "einheit": "weeks",
+          "info": "Plus one day, or two in a leap year."
+        }
+      },
+      {
+        "frage": "Guete Vorsatz gfasst? Nach wie vill Täg wird öppis im Schnitt zur Gwohnet? (20 bis 100)",
+        "antwort": 66,
+        "einheit": "Täg",
+        "info": "Je nach Mänsch sinds 18 bis 254 Täg gsi. Also dranblibe!",
+        "quelle": "https://en.wikipedia.org/wiki/Habit",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Einen guten Vorsatz gefasst? Nach wie vielen Tagen wird etwas im Schnitt zur Gewohnheit? (20 bis 100)",
+          "einheit": "Tage",
+          "info": "Je nach Mensch waren es 18 bis 254 Tage. Also dranbleiben!"
+        },
+        "en": {
+          "frage": "Made a resolution? After how many days, on average, does something become a habit? (20 to 100)",
+          "einheit": "days",
+          "info": "It ranged from 18 to 254 days depending on the person. So keep at it!"
+        }
+      },
+      {
+        "frage": "De jüngscht Kanton hät hüt Geburtstag: Sit welem Jahr gits de Kanton Jura? (1950 bis 1990)",
+        "antwort": 1979,
+        "einheit": "",
+        "jahr": true,
+        "info": "Vorher hät er zu Bern ghört.",
+        "quelle": "https://de.wikipedia.org/wiki/Kanton_Jura",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Der jüngste Kanton hat heute Geburtstag: Seit welchem Jahr gibt es den Kanton Jura? (1950 bis 1990)",
+          "einheit": "",
+          "info": "Vorher gehörte er zu Bern."
+        },
+        "en": {
+          "frage": "The youngest canton has its birthday today: since which year has the canton of Jura existed? (1950 to 1990)",
+          "einheit": "",
+          "info": "Before that it was part of Bern."
+        }
+      },
+      {
+        "frage": "Am Morge spieled d Wiener Philharmoniker s Neujahrskonzärt. I wie vill Länder wirds ungefähr übertreit? (50 bis 250)",
+        "antwort": 150,
+        "einheit": "Länder",
+        "info": "Über 50 Millione Lüüt lueged zue.",
+        "quelle": "https://de.wikipedia.org/wiki/Neujahrskonzert_der_Wiener_Philharmoniker",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Am Morgen spielen die Wiener Philharmoniker das Neujahrskonzert. In wie viele Länder wird es ungefähr übertragen? (50 bis 250)",
+          "einheit": "Länder",
+          "info": "Über 50 Millionen Leute schauen zu."
+        },
+        "en": {
+          "frage": "The Vienna Philharmonic play their New Year’s Concert this morning. Roughly how many countries show it? (50 to 250)",
+          "einheit": "countries",
+          "info": "More than 50 million people watch."
+        }
+      },
+      {
+        "frage": "Au d Migros hät mal chlii aagfange: Mit wie vill verschidene Produkt isch si 1925 gstartet? (3 bis 15)",
+        "antwort": 6,
+        "einheit": "Produkt",
+        "info": "Kafi, Seife, Riis, Zucker, Kokosfett und Hörnli.",
+        "quelle": "https://history.migros.ch/de/timeline.html",
+        "medium": "Migros",
+        "de": {
+          "frage": "Auch die Migros hat klein angefangen: Mit wie vielen verschiedenen Produkten startete sie 1925? (3 bis 15)",
+          "einheit": "Produkte",
+          "info": "Kaffee, Seife, Reis, Zucker, Kokosfett und Hörnli."
+        },
+        "en": {
+          "frage": "Migros started small too: how many different products did the Swiss supermarket have in 1925? (3 to 15)",
+          "einheit": "products",
+          "info": "Coffee, soap, rice, sugar, coconut fat and pasta."
+        }
+      },
+      {
+        "frage": "Am 1. Januar isch «Frankenstein» usecho. D Gschicht spielt zum Teil z Gänf. I welem Jahr isch das gsi? (1800 bis 1840)",
+        "antwort": 1818,
+        "einheit": "",
+        "jahr": true,
+        "info": "D Mary Shelley isch da erscht 20 gsi.",
+        "quelle": "https://en.wikipedia.org/wiki/Frankenstein",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Am 1. Januar erschien «Frankenstein». Die Geschichte spielt zum Teil in Genf. In welchem Jahr war das? (1800 bis 1840)",
+          "einheit": "",
+          "info": "Mary Shelley war da erst 20."
+        },
+        "en": {
+          "frage": "“Frankenstein”, partly set in Geneva, was published on 1 January. In which year? (1800 to 1840)",
+          "einheit": "",
+          "info": "Mary Shelley was only 20 at the time."
+        }
+      },
+      {
+        "frage": "Neujahr im All: Wie oft pro Tag gaht für d Lüüt uf de Ruumstation ISS d Sunne uuf? (6 bis 30)",
+        "antwort": 16,
+        "einheit": "Mal",
+        "info": "Zum Schlafe decked si drum d Fänschter ab.",
+        "quelle": "https://de.wikipedia.org/wiki/Internationale_Raumstation",
+        "medium": "Wikipedia",
+        "de": {
+          "frage": "Neujahr im All: Wie oft pro Tag geht für die Leute auf der Raumstation ISS die Sonne auf? (6 bis 30)",
+          "einheit": "Mal",
+          "info": "Zum Schlafen decken sie darum die Fenster ab."
+        },
+        "en": {
+          "frage": "New Year in space: how many times a day does the sun rise for people on the ISS? (6 to 30)",
+          "einheit": "times",
+          "info": "That is why they cover the windows to sleep."
+        }
+      }
     ]
   },
-  "reserve": [
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21"
-  ]
+  "reserve": []
 }
