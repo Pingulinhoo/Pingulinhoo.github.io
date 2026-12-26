@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NameBlend: baby names from both your names</title>
+<meta name="description" content="Type your two first names and NameBlend finds baby names that sound like both of you. Try it here. Coming soon to iPhone, free, with 42 origins.">
+<link rel="canonical" href="https://pingulinhoo.github.io/nameblend/">
+<link rel="alternate" hreflang="en" href="https://pingulinhoo.github.io/nameblend/">
+<link rel="alternate" hreflang="de" href="https://pingulinhoo.github.io/nameblend/de/">
+<link rel="alternate" hreflang="x-default" href="https://pingulinhoo.github.io/nameblend/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="NameBlend: baby names from both your names">
+<meta property="og:description" content="Type your two first names and NameBlend finds baby names that sound like both of you. Try it here. Coming soon to iPhone, free, with 42 origins.">
+<meta property="og:url" content="https://pingulinhoo.github.io/nameblend/">
+<meta property="og:image" content="https://pingulinhoo.github.io/nameblend/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffeeba">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module">
+const form = document.querySelector('form'), load = () => import('./demo.js')
+form.addEventListener('pointerover', load, { once: true })
+form.addEventListener('focusin', load, { once: true })
+form.addEventListener('submit', async (e) => { e.preventDefault(); (await load()).run(form) })
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","@id":"https://pingulinhoo.github.io/nameblend/#app","name":"NameBlend","url":"https://pingulinhoo.github.io/nameblend/","description":"Type your two first names and NameBlend finds baby names that sound like both of you. Try it here. Coming soon to iPhone, free, with 42 origins.","applicationCategory":"LifestyleApplication","operatingSystem":"iOS 15.0","image":"https://pingulinhoo.github.io/nameblend/og.jpg","inLanguage":["ar","de","en","es","fr","hi","id","it","ja","ko","nl","pl","pt","ru","th","tr","uk","vi","zh-Hans","zh-Hant"],"offers":{"@type":"Offer","price":"0","priceCurrency":"CHF"},"author":{"@type":"Person","name":"Sascha Wyss"}},{"@type":"FAQPage","@id":"https://pingulinhoo.github.io/nameblend/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"How does NameBlend find baby names?","acceptedAnswer":{"@type":"Answer","text":"The app works out where your two first names may come from. Then it takes names from there and compares beginnings, endings, shared letters and rhythm with yours. The best matches come first."}},{"@type":"Question","name":"What does NameBlend cost?","acceptedAnswer":{"@type":"Answer","text":"Nothing. The app is free and shows ads. You start with up to 40 names. If there are more for you, you get them after a short ad video."}},{"@type":"Question","name":"Do we need an account or two phones?","acceptedAnswer":{"@type":"Answer","text":"No. There is no account, and you both choose on one phone."}},{"@type":"Question","name":"What happens to our names?","acceptedAnswer":{"@type":"Answer","text":"They stay on your phone unless you share something yourself. The app works everything out right there and also works offline. On this page, too, your names never leave your browser. The ads in the app come from Google AdMob, and our privacy policy tells you what data that involves."}},{"@type":"Question","name":"Which phones does it work on?","acceptedAnswer":{"@type":"Answer","text":"iPhones with iOS 15 or later. There is no Android version."}}]}]}</script>
+</head>
+<body>
+<div class="top" id="top">
+<header class="wrap bar">
+<a class="brand" href="./"><img src="icon.svg" width="38" height="38" alt="">NameBlend</a>
+<nav><a href="#faq">Questions</a><a href="de/" hreflang="de" lang="de">Deutsch</a></nav>
+</header>
+<div class="wrap hero">
+<div><h1>Baby names that sound like you two</h1><p>Type your two first names. NameBlend looks for baby names with the same origins as yours and puts the best matches first.</p><p class="status">Coming soon to the App Store for iPhone. Free, with ads.</p></div>
+<form method="dialog">
+<div class="orbs"><i class="orb-halo orb-a"></i><i class="orb-halo orb-b"></i><i class="orb-ball orb-a"></i><i class="orb-ball orb-b"></i><i class="orb-lens"><i class="orb-mix"></i></i><i class="orb-rim orb-a"></i><i class="orb-rim orb-b"></i>
+<label class="field field-a">You<input name="a" value="Sofia" maxlength="30" autocomplete="off" autocapitalize="words" spellcheck="false"></label>
+<label class="field field-b">Your partner<input name="b" value="Daniel" maxlength="30" autocomplete="off" autocapitalize="words" spellcheck="false"></label></div>
+<div class="controls">
+<p id="error" role="alert" hidden>Please type both first names.</p>
+<fieldset class="sex"><legend class="sr">Girl or boy</legend><label><input type="radio" name="sex" value="f" checked>Girl</label><label><input type="radio" name="sex" value="m">Boy</label></fieldset>
+<button class="go">Find baby names</button>
+</div>
+</form>
+</div>
+</div>
+<main>
+<section class="wrap found">
+<h2 id="names-title" tabindex="-1" data-title="Names for {a} and {b}">Names for Sofia and Daniel</h2>
+<ul id="names"><li><b class="name">B<span class="glow mark-a">i</span><span class="glow mark-ab">a</span><span class="glow mark-b">n</span>ca</b><span class="place">Brazil, Portugal</span><span class="why">“ia” as in Sofia<br>“an” as in Daniel</span></li><li><b class="name">Am<span class="glow mark-b">el</span><span class="glow mark-a">ia</span></b><span class="place">English</span><span class="why">“ia” as in Sofia<br>“el” as in Daniel</span></li><li><b class="name">Am<span class="glow mark-b">an</span>da</b><span class="place">Brazil, Portugal</span><span class="why">“an” as in Daniel</span></li><li><b class="name">C<span class="glow mark-b">el</span><span class="glow mark-a">ia</span></b><span class="place">Spain</span><span class="why">“ia” as in Sofia<br>“el” as in Daniel</span></li><li><b class="name"><span class="glow mark-b">An</span>a</b><span class="place">Brazil, Portugal</span><span class="why">“an” as in Daniel</span></li><li><b class="name">St<span class="glow mark-b">el</span>la</b><span class="place">English</span><span class="why">“el” as in Daniel</span></li></ul>
+<p>The light shows which letters come from whom: yellow from you, blue from your partner, green from both. In the app you get more names and choose together.</p>
+</section>
+<section class="trio"><div class="wrap">
+<h2>Find the name together</h2>
+<ul><li><div><h3>Every card tells you why</h3><p>The same beginning, the same ending, shared letters, the same rhythm or a similar origin.</p></div><div class="crop"><img class="phone" src="img/en-2.jpg" width="640" height="1360" alt="Name card for Gaia from Italy with the reason it goes with Giulia" loading="lazy"></div></li><li><div><h3>Vote in secret on one phone</h3><p>You take turns choosing. Then you see which names you both love.</p></div><div class="crop"><img class="phone" src="img/en-3.jpg" width="640" height="1360" alt="Result of a vote with three names that both partners love" loading="lazy"></div></li><li><div><h3>Keep your favorites</h3><p>All the names you like are in one list. Share it with your family.</p></div><div class="crop"><img class="phone" src="img/en-4.jpg" width="640" height="1360" alt="List of five saved baby names with their origins" loading="lazy"></div></li></ul>
+</div></section>
+<section class="wrap harmony">
+<div><h2>How do you two sound?</h2><p>Name harmony compares your own two names by sound, rhythm and roots. In most cases you also see how they sound blended. Giulia and Kenji become Giulinji or Kelia.</p><p>It is about your names, not your love. Nothing is left to chance.</p></div>
+<img class="phone" src="img/en-5.jpg" width="640" height="1360" alt="Name harmony for Giulia and Kenji: 53 percent" loading="lazy">
+</section>
+<section class="world"><div class="wrap">
+<h2>Names from 42 origins</h2><p>You can type your names in your own script too, for example 健二, Анна or محمد. The app itself speaks 20 languages.</p>
+<ul><li>Albania</li><li>Arabic</li><li>Armenia</li><li>Brazil, Portugal</li><li>Chinese</li><li>Croatia, Serbia</li><li>Czechia, Slovakia</li><li>Eastern Africa</li><li>Eastern Europe</li><li>English</li><li>Ethiopia</li><li>Finland</li><li>France</li><li>Georgia</li><li>Germany, Switzerland</li><li>Ghana</li><li>Greece</li><li>Hebrew</li><li>Hungary</li><li>Igbo</li><li>India</li><li>Indonesia</li><li>Ireland</li><li>Italy</li><li>Japan</li><li>Korean</li><li>Lithuania, Latvia</li><li>Mexico</li><li>Netherlands</li><li>Persian</li><li>Philippines</li><li>Poland</li><li>Polynesia</li><li>Romania</li><li>South Africa</li><li>Spain</li><li>Sweden, Norway</li><li>Tamil</li><li>Thailand</li><li>Türkiye</li><li>Vietnam</li><li>Yoruba</li></ul>
+</div></section>
+<section class="wrap faq" id="faq">
+<h2>Questions and answers</h2>
+<dl><dt>How does NameBlend find baby names?</dt><dd>The app works out where your two first names may come from. Then it takes names from there and compares beginnings, endings, shared letters and rhythm with yours. The best matches come first.</dd><dt>What does NameBlend cost?</dt><dd>Nothing. The app is free and shows ads. You start with up to 40 names. If there are more for you, you get them after a short ad video.</dd><dt>Do we need an account or two phones?</dt><dd>No. There is no account, and you both choose on one phone.</dd><dt>What happens to our names?</dt><dd>They stay on your phone unless you share something yourself. The app works everything out right there and also works offline. On this page, too, your names never leave your browser. The ads in the app come from Google AdMob, and our privacy policy tells you what data that involves.</dd><dt>Which phones does it work on?</dt><dd>iPhones with iOS 15 or later. There is no Android version.</dd></dl>
+</section>
+</main>
+<div class="end"><div class="wrap">
+<h2>Which name will it be?</h2><p>Start with your own two names.</p><a class="go-top" href="#top">Try your names</a>
+<footer><span>NameBlend by Sascha Wyss, Abtwil SG, Switzerland</span><nav><a href="mailto:supportbischeneidgenoss@gmail.com?subject=NameBlend">supportbischeneidgenoss@gmail.com</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav></footer>
+</div></div>
+</body>
+</html>
