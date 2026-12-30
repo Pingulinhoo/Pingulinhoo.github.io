@@ -1086,15 +1086,67 @@ function v(e) {
 	let t = f(e);
 	return l.test(t) ? p(t) ?? re(t) : c(e);
 }
-// src/lib/names.ts
-var y = Object.keys(n), b = [.../* @__PURE__ */ new Set([
+var y = {
+	modern: {
+		mx: "Valentina Camila Regina Ximena Renata Valeria Victoria Isabella Romina Frida Emilia Julieta Luciana Miranda Itzel Yaretzi Citlali Aitana Danna Alondra Nayeli Jimena Santiago Mateo Sebastián Leonardo Emiliano Gael Rodrigo Samuel Iker Maximiliano Tadeo Bruno Damián",
+		es: "Lucía Sofía Martina Valeria Alba Emma Daniela Carla Noa Vega Lola Valentina Olivia Aitana Triana Laia Leire Jimena Hugo Martín Lucas Mateo Leo Iker Bruno Unai Adrián",
+		br: "Valentina Sofia Júlia Isabela Lívia Heloísa Manuela Larissa Letícia Camila Amanda Bruna Lorena Lara Yasmin Isadora Esther Vitória Eduarda Melissa Bianca Luana Matilde Leonor Miguel Arthur Bernardo Heitor Davi Theo Lucas Matheus Enzo Benício Lorenzo Murilo Vinícius Caio Levi Martim Duarte Dinis Igor",
+		it: "Sofia Giulia Aurora Ginevra Alice Emma Giorgia Greta Matilde Ludovica Gaia Noemi Viola Giada Rebecca Lavinia Leonardo Mattia Tommaso Gabriele Edoardo Samuele Diego Enea Gioele Nicolò Simone Alessio Jacopo",
+		fr: "Jade Inès Lina Ambre Léna Zoé Romane Clémence Noémie Apolline Capucine Maëlys Léo Maël Noah Liam Nathan Gabin Théo Mathis Timothée Nolan Lucas Ethan",
+		de: "Emma Mia Emilia Lina Lea Lena Leonie Mila Ella Lara Amelie Nele Maja Nora Romy Melina Ronja Selina Fabienne Noah Leon Ben Elias Finn Luca Matteo Theo Liam Levin Nico Jannik Till",
+		en: "Olivia Ava Mia Chloe Scarlett Hazel Aurora Penelope Stella Ruby Poppy Isla Ivy Imogen Arabella Harper Ashley Madison Brooke Savannah Zoe Noah Liam Ethan Mason Jackson Caleb Elijah Wyatt Connor Logan Hunter Austin Tyler Leo Owen",
+		ie: "Aoife Saoirse Fiadh Caoimhe Éabha Sadhbh Cara Alannah Croía Laoise Síofra Doireann Aoibheann Síomha Éadaoin Muireann Cillian Oisín Fionn Darragh Cian Tadhg Rónán Senan Dáithí Odhrán Dáire Fiachra",
+		no: "Nora Maja Ella Olivia Alma Freja Saga Wilma Ebba Thea Tuva Alva Vilde Tiril Stella Svea Tyra Ylva Tilde Lovisa Iben Lilja Noah Liam Oliver Elias Hugo Viggo Malte Arvid Ludvig Theodor Sindre Eskil Linus",
+		nl: "Mila Tess Nora Liv Lotte Evi Saar Noor Fenna Milou Fleur Isa Roos Femke Nina Lieke Esmée Jasmijn Elin Floor Suze Lynn Jip Linde Daan Noah Sem Levi Finn Luuk Milan Bram Mees Jesse Stijn Gijs Tijn Teun Rens",
+		fi: "Aada Venla Pihla Iida Oona Enni Lumi Minea Elli Aava Neea Nella Saana Hilla Kaisla Viivi Sanni Taika Tilda Emma Ella Onni Leevi Eeli Eetu Niilo Lenni Otso Nooa Luka Veeti Aatos Oiva Joel Elias",
+		pl: "Zuzanna Maja Lena Pola Amelia Oliwia Liliana Nadia Blanka Kornelia Nina Michalina Jagoda Iga Róża Aniela Łucja Kalina Matylda Marcelina Nikodem Tymon Oliwier Igor Miłosz Natan Ksawery Borys Kajetan Jeremi Fabian Olaf Tymoteusz",
+		cz: "Eliška Viktorie Sofie Adéla Natálie Ema Nela Amálie Rozálie Laura Mia Stella Nina Linda Lea Apolena Timea Matyáš Vojtěch Štěpán Šimon Tobiáš Kryštof Jonáš Oliver Theodor Eliáš Sebastian Tadeáš Jáchym Hugo",
+		ru: "Milana Alisa Arina Uliana Kira Zlata Yaroslava Miroslava Vasilisa Varvara Eva Yeva Solomiia Emiliia Emilia Polina Artyom Lev Matvey Timofey Daniil Mark Makar Timur Platon Arseny Matvii Artem Davyd Tymofii Luka Tymur Arsenii Marko",
+		yu: "Mia Lana Lucija Mila Ema Dunja Una Nika Lara Tara Lea Nađa Asja Iskra Tijana Anđela Sofija Teodora Luka Filip Jakov Mateo Leon Fran Roko Vuk Lovro Borna Tin Ognjen Relja Maksim Vukašin",
+		al: "Era Dua Rina Ema Sara Dea Erza Lea Klea Melisa Vesa Besa Rea Erina Ajla Tea Leon Aron Dion Noel Luan Rron Drin Art Edon Lorik Arian Leart Redon Erion Rinor Dren",
+		gr: "Nefeli Melina Ariadni Danae Myrto Iliana Zoe Chloe Iris Lydia Rafaela Iason Orestis Ektoras Rafail Aris Filippos Angelos Odysseas",
+		hu: "Hanna Luca Zoé Lili Boglárka Léna Mira Csenge Flóra Olívia Maja Lilla Izabella Alíz Janka Liza Natália Blanka Dorina Bianka Kamilla Szonja Jázmin Zselyke Boróka Bence Dominik Levente Noel Marcell Zalán Olivér Milán Botond Zsombor Benedek Hunor Zétény Nimród Csongor Soma Ármin",
+		ro: "Sofia Daria Antonia Ilinca Mara Natalia Sara Bianca Iulia Emma Olivia Alesia Medeea Amalia Miruna Carla David Matei Luca Tudor Vlad Victor Rareș Darius Raul Denis Patrick Mihnea Iustin Sebastian Eduard Albert",
+		lt: "Sofija Emilija Gabija Austėja Elza Alise Amelija Viltė Ugnė Kotryna Luknė Adelė Urtė Miglė Goda Rugilė Estere Kamilė Lukas Matas Benas Nojus Kajus Herkus Markuss Emīls Olivers Dominykas Gustavs Jokūbas",
+		tr: "Defne Elif Asya Eylül Ela Azra Nehir Duru Ada Zümra Miray Lina Mira Alya Öykü Masal Nil Mina Alparslan Kerem Emir Göktuğ Atlas Eymen Çınar Poyraz Kuzey Aras Asaf Miraç Metehan Ayaz Ege Doruk Rüzgar",
+		ar: "Yara Malak Jana Leen Tala Layan Rima Shahd Rawan Aya Haya Dina Rana Rayan Yazan Laith Jad Zain",
+		ir: "Ava Baran Helia Kimia Melika Kiana Yeganeh Setareh Negin Yasaman Nazanin Parisa Elnaz Mahsa Kian Arman Nima Sina Shayan Arsham Arad Artin Radin Mani Soroush Sepehr Kasra Parham Pouya Erfan",
+		il: "Noa Maya Shira Talia Romi Libi Ayala Noga Hila Yaara Emuna Adi Liora Noam Eitan Itai Uri Itamar Omer Ido Yotam Harel Ariel Idan",
+		am: "Nare Milena Mane Elen Yeva Nane Arpi Liana Meri Arpine Davit Hayk Gor Areg Narek",
+		ge: "Elene Salome Barbare Nia Lizi Elisabed Teona Nutsa Saba Sandro Andria Demetre Ioane Tsotne Mate Luka Nikoloz",
+		in: "Ananya Aditi Isha Diya Kavya Riya Shreya Myra Kiara Navya Ira Ishita Anika Tanvi Trisha Nitya Swara Janhvi Aarav Vivaan Ishaan Kabir Ayaan Arnav Dhruv Shaurya Rudra Pranav Parth Yash",
+		ta: "Nila Yazhini Oviya Janani Harini Keerthana Kayalvizhi Dharshini Kavin Kathir Vetri Tharun Yuvan Vimal Anbu Maran",
+		cn: "Xinyi Ruoxi Zihan Yutong Xinyue Kexin Yuhan Mengyao Shihan Anqi Ziyi Xinran Siqi Yaqi Shiqi Haoyu Yichen Haoran Zihao Haoxuan Yuze Yuchen Zeyu Zirui Zixuan",
+		jp: "Himari Yuna Hina Akari Mei Koharu Honoka Riko Ichika Miyu Kanon Sana Rin Mio Kotone Momoka Rina Sumire Haruto Ren Minato Yuto Sota Riku Haruki Hiroto Kaito Itsuki Yamato Arata Ryusei Yuma",
+		kr: "Seoyeon Jiwoo Haeun Jia Yuna Chaewon Yerin Hayoon Dahyun Nari Soomin Minjun Seojun Siwoo Eunwoo Yejun Dohyun Juwon Woojin",
+		vn: "Linh Vy My Nhi Trâm Hân Châu Tiên Diệp Trân Khang Bảo Khoa Khôi Phúc Quân Đăng Nhật Thiện Phát",
+		th: "Natcha Nicha Pimchanok Ploy Rinrada Thanawat Jirayu Kawin Teerapat Thanakorn Thanapat",
+		id: "Alya Kirana Nayla Keisha Raisa Salsabila Almira Rania Syifa Nadira Nabila Raka Rafi Rizky Satria Farhan Gilang Rangga Naufal Alif Fauzan Haikal Zidan Zaki Arya",
+		ph: "Althea Samantha Nicole Mikaela Tala Alyssa Kathryn Janine Danica Trisha Kyla Nadine Janelle Jillian Princess Jovelyn Mayumi Nathaniel Santino Joshua Alden Jericho Adrian Gabriel Angelo Lakan Makisig Dakila",
+		yo: "Simisola Oyinkansola Oyindamola Ayomide Morayo Wuraola Ebunoluwa Temitope Damilola Ayodele Oluwaseun Ayokunle",
+		ig: "Chimamanda Amara Adaeze Chiamaka Amarachi Ifunanya Ezinne Chimaobi Chimezie Ikemefuna Tobenna",
+		sw: "Zuri Malaika Imani Nia Makena Amani Shani Lulu Jabari Baraka",
+		zu: "Lwazi Lerato Naledi Mbali Palesa Refilwe Khanyisile Nolwazi Noluthando Nobuhle Hlengiwe Ayanda Siyabonga Tshepo Bandile Lungelo Njabulo Kgosi Lukhanyo",
+		et: "Liya Makeda Mahlet Kidist Kalkidan Arsema Melat Saron Eyerusalem Dagmawit Nahom Natnael Kaleb Henok Biniam Yonas Abel Ermias Dagmawi",
+		pi: "Kaia Mareva Vaiana Kiana Anahera Nikau Taika Makoa Ariki Manaaki Kai"
+	},
+	classic: /* @__PURE__ */ JSON.parse("{\"mx\":\"María Guadalupe Andrea Alejandra Gabriela Ana Elena Laura Isabel Carolina Adriana Patricia Rosa Verónica Mónica Leticia Rosario Esperanza Rocío José Juan Luis Carlos Miguel Alejandro Daniel Francisco Antonio Manuel Pedro Jorge Rafael Fernando Eduardo Javier Jesús Ricardo Roberto Enrique Alberto Arturo Sergio Raúl Armando Alfredo\",\"es\":\"María Carmen Ana Elena Laura Marta Cristina Isabel Beatriz Pilar Patricia Inés Rocío Victoria Clara Mercedes Consuelo Milagros Montserrat Begoña Araceli Azucena Manuel Antonio Juan José Carlos Miguel Francisco Javier Luis Rafael Fernando Pedro Alberto Jorge Ángel Enrique Ramón Salvador Agustín Andrés\",\"br\":\"Helena Maria Ana Beatriz Mariana Cecília Clara Carolina Catarina Joana Inês Teresa Rita Margarida Raquel Patrícia Adriana Renata Elisa Madalena José João Pedro Paulo Carlos Luiz Francisco Antônio Joaquim Eduardo Ricardo André Fernando Daniel Rafael Henrique Alexandre Marcelo Afonso Tomás Vicente Rui Sebastião\",\"it\":\"Chiara Anna Francesca Sara Elena Elisa Maria Laura Caterina Lucia Silvia Marta Margherita Eleonora Alessandra Claudia Elisabetta Paola Giovanna Beatrice Vittoria Cecilia Francesco Alessandro Lorenzo Andrea Matteo Giuseppe Antonio Giovanni Pietro Marco Davide Luca Michele Giacomo Filippo Vincenzo Giorgio Stefano Paolo Carlo Roberto Luigi Enrico\",\"fr\":\"Louise Alice Anna Juliette Julia Jeanne Claire Sophie Marie Julie Charlotte Caroline Hélène Élise Amélie Isabelle Louis Paul Antoine Alexandre Thomas Nicolas Pierre Julien Simon Benjamin Étienne Guillaume Olivier François Vincent Jacques Mathieu\",\"de\":\"Anna Marie Johanna Charlotte Laura Julia Sarah Katharina Helena Franziska Elena Antonia Theresa Maria Elisabeth Paul Felix Alexander David Daniel Michael Thomas Stefan Andreas Christian Matthias Johannes Sebastian Philipp Tobias Florian Simon Benjamin Karl Christoph\",\"en\":\"Emma Charlotte Elizabeth Grace Emily Hannah Eleanor Lucy Alice Sarah Anna Rebecca Katherine Victoria Caroline Beatrice Clara Rachel Georgia Rose Jane Audrey William Henry James Thomas George Edward John David Michael Joseph Samuel Alexander Daniel Benjamin Matthew Robert Nicholas Andrew Christopher Stephen Simon Patrick Lewis\",\"ie\":\"Maeve Orla Sinéad Siobhán Áine Nora Fiona Deirdre Kathleen Eileen Máire Úna Nuala Bríd Eithne Gráinne Seán Conor Patrick Brian Kevin Declan Cormac Séamus Niall Colm Brendan Éamon Fergus Dónal Barry Desmond Pádraig Peadar Tomás\",\"no\":\"Anna Ingrid Astrid Ida Sofie Elsa Julia Clara Sara Sigrid Hanna Johanna Ellen Marie Maria Karin Kristin Liv Solveig Erik Henrik Kristian Johan Lars Anders Karl Alexander Andreas Fredrik Jakob Magnus Martin Gustav Nils Sven\",\"nl\":\"Emma Julia Sophie Sara Eva Anna Laura Charlotte Vera Hanna Iris Marit Saskia Annelies Liesbeth Marijke Hilde Marieke Willem Hendrik Pieter Thomas Cornelis Geert Frans Maarten Adriaan David Simon Matthijs Joris Hugo\",\"fi\":\"Aino Sofia Helmi Anni Alma Kerttu Elina Kaisa Liisa Eeva Ilona Riikka Sanna Linnea Veera Elsa Juho Mikael Matti Antti Heikki Juhani Tapio Olavi Kalevi Pekka Timo Tuomas Jukka Erkki Jaakko Ilmari Mikko Eero Lauri\",\"pl\":\"Zofia Hanna Julia Maria Helena Aleksandra Anna Magdalena Ewa Joanna Katarzyna Jadwiga Marianna Marta Agnieszka Małgorzata Elżbieta Jan Aleksander Jakub Stanisław Mikołaj Szymon Wojciech Adam Michał Piotr Tomasz Krzysztof Paweł Andrzej Marcin Antoni Franciszek\",\"cz\":\"Anna Tereza Lucie Kateřina Veronika Zuzana Marie Hana Helena Jana Petra Lenka Alžběta Magdaléna Barbora Jan Tomáš Josef Václav Martin Petr Jiří Michal Pavel Jakub David Marek Karel František\",\"ru\":\"Anna Maria Olga Olena Tatiana Tetiana Natalia Nataliia Irina Iryna Ekaterina Marina Maryna Nadia Nadiia Vera Vira Lyubov Liubov Nina Ludmila Liudmyla Svetlana Svitlana Oksana Halyna Yulia Yuliia Anastasia Anastasiia Oleksandra Mariia Kateryna Alexander Oleksandr Mikhail Mykhailo Ivan Dmitri Dmytro Andrei Andrii Nikolai Mykola Alexei Oleksii Sergei Serhii Volodymyr Vladimir Yuri Yurii Pavel Pavlo Vasyl Petro Boris Borys Anatoly Anatolii Viktor\",\"yu\":\"Milica Ana Elena Petra Marija Eva Katarina Hana Ivana Jelena Magdalena Marta Helena Danica Ljubica Vesna Jasna Marko Stefan Nikola David Ivan Petar Aleksandar Pavle Josip Andrej Jovan Dušan Martin Miloš Konstantin Dimitrije Bogdan Ante Damir Boris Milan\",\"al\":\"Teuta Drita Vjosa Diellza Donika Zana Valbona Majlinda Mimoza Flutura Arjeta Anila Merita Afërdita Shpresa Shqipe Ilir Arben Agron Besnik Gjergj Artan Dritan Burim Petrit Skënder Sokol Fatos Agim Bujar Flamur Fatmir Altin Ardian\",\"gr\":\"Maria Eleni Katerina Ioanna Anna Eirini Vasiliki Georgia Anastasia Christina Dimitra Konstantina Evangelia Sofia Giorgos Dimitris Konstantinos Yannis Nikolaos Panagiotis Vasilis Michalis Andreas Antonis Petros Pavlos Ilias Stavros Athanasios Theodoros Christos Georgios\",\"hu\":\"Anna Sára Júlia Katalin Erzsébet Zsuzsanna Judit Ágnes Piroska Borbála Johanna Orsolya Ildikó Eszter István László Péter András János Sándor Mihály József Ferenc Zoltán Gábor Attila Tamás György Miklós Imre Lajos Vilmos Gergely\",\"ro\":\"Maria Ioana Elena Ana Eva Alexandra Anastasia Teodora Ștefania Gabriela Cristina Victoria Irina Magdalena Ileana Ecaterina Andrei Ștefan Alexandru Gabriel Mihai Ioan Cristian Daniel Radu George Constantin Anton Mircea Paul Petru Gheorghe Ion\",\"lt\":\"Ieva Marta Anna Marija Rūta Saulė Barbora Eglė Laima Monika Līga Ilze Rasa Aušra Jūratė Daiva Dace Inese Daina Baiba Agnese Jonas Jānis Kārlis Tomas Vytautas Mindaugas Gediminas Darius Andrius Mārtiņš Linas Kęstutis Algirdas Saulius Juris Andris Valdis Edgars Simonas\",\"tr\":\"Meryem Zehra Leyla Ayşe Esra Fatma Merve Emine Hatice Yasemin Aslı Özlem Sibel Deniz Melek Mustafa Ali Mehmet Ahmet Murat Hüseyin İbrahim Hasan Süleyman Yusuf Ömer Hamza Kemal Orhan Selim\",\"ar\":\"Mariam Fatima Aisha Zainab Khadija Amina Layla Salma Huda Samira Nadia Jamila Safiya Hafsa Zahra Asma Halima Karima Latifa Nawal Mohammed Ahmed Ali Omar Ibrahim Hassan Hussein Youssef Abdullah Khalid Mustafa Mahmoud Ismail Karim Bilal Hamza Yahya Salman\",\"ir\":\"Shirin Zahra Maryam Fatemeh Leila Mina Anahita Soraya Fereshteh Azadeh Roya Parvaneh Shahrzad Ali Mohammad Reza Hossein Mehdi Amir Dariush Cyrus Kourosh Babak Farhad Hamid Saeed Bahram Sohrab Rostam Jamshid Khosrow\",\"il\":\"Tamar Yael Leah Esther Naomi Michal Miriam Rivka Hadas Avigail Dalia Dafna Shoshana Yehudit Yosef Moshe Avraham Yitzhak Yaakov Shlomo Shimon Yehuda Binyamin Shmuel Meir Amos Gideon Shaul\",\"am\":\"Mariam Ani Lilit Lusine Anahit Sona Gayane Narine Anush Armine Karine Gohar Hasmik Ruzanna Tigran Aram Arman Levon Armen Arsen Gevorg Vahe Vardan Hovhannes Sargis Grigor Ashot Ruben Stepan\",\"ge\":\"Nino Mariam Tamar Ketevan Nana Medea Rusudan Manana Eteri Lali Natela Tinatin Nani Darejan Giorgi Davit Zurab Vakhtang Otar Shota Guram Merab Temur Tengiz Teimuraz Tamaz Nodar Revaz Shalva Mikheil Konstantine Vasil Grigol\",\"in\":\"Priya Meera Anjali Pooja Lakshmi Radha Tara Divya Neha Nandini Vidya Shanti Padma Sunita Nisha Leela Arjun Aditya Rohan Rahul Krishna Vikram Sanjay Ravi Raj Vijay Anand Mohan Govind Prakash Suresh Rajesh Gautam Madhav Uday\",\"ta\":\"Meenakshi Lakshmi Kaveri Selvi Valli Kavitha Vasuki Nalini Amudha Divya Murugan Kumaran Saravanan Senthil Anand Kannan Ganesh Rajan Selvam Siva Sundar Balaji\",\"cn\":\"Mei Meiling Fang Lan Yan Jing Ying Xiuying Guiying Xiulan Xiumei Meihua Yulan Wei Jun Ming Bo Lei Peng Feng Long Bin Qiang Jian Yong Guoqiang Jianguo Jianjun Jianhua\",\"jp\":\"Sakura Hana Aoi Yuki Emi Naomi Mariko Keiko Akiko Kumiko Yuriko Noriko Chiyo Midori Izumi Kaori Sayuri Megumi Yumi Akira Kenji Hiroshi Takashi Makoto Kazuki Daisuke Satoshi Takeshi Shinji Koji Masaru Yutaka Ichiro Taro Tetsuya Koichi\",\"kr\":\"Jisoo Jiyeon Eunji Hyejin Mina Yuri Sooyoung Jihoon Hyunwoo Jaehyun Donghyun Jinwoo Sungmin Jaewon Seungwoo Sangwoo Jinho Youngho Seungho\",\"vn\":\"Mai Lan Hương Hà Thủy Hoa Hạnh Nhung Tuyết Nguyệt Hiền Cúc Huệ Lệ Đức Nam Hoàng Tuấn Quang Dũng Hùng Trung Vinh Thành Hải Lâm Cường Mạnh Thắng Bình Trường\",\"th\":\"Malee Kanya Suda Ratana Siriporn Sukanya Wanida Kannika Sunisa Anong Somchai Somsak Prasert Preecha Wichai Pornchai Suchart Kasem Mongkol Chatchai Thongchai Narong\",\"id\":\"Aisyah Putri Ayu Dewi Annisa Siti Indah Wulan Ratna Lestari Fitri Nurul Sri Retno Kartika Melati Farah Khadijah Surya Yusuf Ibrahim Budi Eko Hendra Agus Teguh Wisnu Adi Bambang Joko Slamet Yudi Iwan Wahyu Indra Ridwan\",\"ph\":\"Andrea Angela Cristina Carmela Bernadette Teresita Corazon Imelda Luzviminda Estrella Evangeline Divina Jocelyn Rosalie Rowena Grace Miguel Joaquin Rafael Antonio Ramon Luis Manuel Eduardo Ernesto Fernando Rolando Renato Danilo Reynaldo Andres Emilio Francis\",\"yo\":\"Folasade Yewande Titilayo Funmilayo Yetunde Bolanle Modupe Mojisola Aderonke Yemisi Iyabo Adunni Abimbola Adeola Adewale Adebayo Babatunde Olumide Ademola Kayode Olufemi Adekunle Olatunji Kolawole Segun Olawale Oladipo Tunde\",\"ig\":\"Ngozi Nkechi Nneka Ijeoma Ifeoma Chinyere Nnenna Uzoamaka Ada Obiageli Adaku Emeka Chidi Obinna Nnamdi Ikenna Chukwuma Chinua Okechukwu Ifeanyi Uche Ndubuisi Okezie\",\"gh\":\"Ama Akosua Abena Adwoa Efua Yaa Akua Afia Esi Araba Maame Aba Kwame Kofi Kojo Yaw Kwabena Kwaku Kwasi Kwadwo Ekow Kobina Kwamena Osei Opoku Mensah\",\"sw\":\"Amina Aisha Neema Zawadi Asha Achieng Wanjiru Wambui Akinyi Wanjiku Zainabu Halima Rehema Jamila Khadija Fatuma Salma Atieno Juma Salim Hassan Musa Bakari Hamisi Ramadhani Said Issa Abdalla Kamau Mwangi Kimani Njoroge Otieno Odhiambo Omondi\",\"zu\":\"Thandiwe Nomvula Lindiwe Busisiwe Nomsa Sibongile Zodwa Nonhlanhla Zanele Fikile Dikeledi Thabo Sipho Themba Bongani Sizwe Mandla Jabulani Vusi Thulani Dumisani Sibusiso\",\"et\":\"Selam Hiwot Hanna Rahel Tigist Almaz Abeba Meseret Genet Aster Meaza Lulit Dawit Daniel Solomon Yohannes Samuel Tewodros Abebe Haile Tesfaye Bekele Girma Tadesse Mulugeta Berhanu Kebede\",\"pi\":\"Leilani Moana Malia Nalani Noelani Mele Lani Sina Mere Miriama Hinemoa Ngaire Tiare Salote Wiremu Hemi Hohepa Paora Rawiri Tamati Henare Sione Tavita Ioane Keanu Kimo Kawika Matiu Hoani\"}"),
+	meaning: /* @__PURE__ */ JSON.parse("{\"mx\":{\"Sofía\":\"wisdom\",\"Valentina\":\"strength\",\"Regina\":\"noble\",\"Fernanda\":\"courage\",\"Valeria\":\"strength\",\"Victoria\":\"victory\",\"Alejandra\":\"protector\",\"Gabriela\":\"strength\",\"Lucía\":\"light\",\"Ana\":\"grace\",\"Elena\":\"light\",\"Emilia\":\"strength\",\"Luciana\":\"light\",\"Laura\":\"tree\",\"Montserrat\":\"mountain\",\"Paloma\":\"bird\",\"Esperanza\":\"hope\",\"Dulce\":\"sweetness\",\"Verónica\":\"fame\",\"Patricia\":\"noble\",\"Rosa\":\"rose\",\"Alondra\":\"bird\",\"Estrella\":\"star\",\"Luz\":\"light\",\"Perla\":\"pearl\",\"Leticia\":\"joy\",\"Xóchitl\":\"flower\",\"Mateo\":\"gift\",\"Leonardo\":\"lion\",\"Alejandro\":\"protector\",\"Juan\":\"grace\",\"Luis\":\"fame\",\"Fernando\":\"courage\",\"Eduardo\":\"protector\",\"Ricardo\":\"strength\",\"David\":\"love\",\"Francisco\":\"freedom\",\"Gabriel\":\"strength\",\"Alberto\":\"noble\",\"Iván\":\"grace\",\"Gerardo\":\"strength\",\"Cuauhtémoc\":\"bird\"},\"es\":{\"Lucía\":\"light\",\"Sofía\":\"wisdom\",\"Valeria\":\"strength\",\"Alba\":\"dawn\",\"Sara\":\"noble\",\"Valentina\":\"strength\",\"Olivia\":\"tree\",\"Ana\":\"grace\",\"Elena\":\"light\",\"Laura\":\"tree\",\"Irene\":\"peace\",\"Inés\":\"purity\",\"Alicia\":\"noble\",\"Clara\":\"light\",\"Victoria\":\"victory\",\"Eva\":\"life\",\"Beatriz\":\"joy\",\"Patricia\":\"noble\",\"Celia\":\"sky\",\"Montserrat\":\"mountain\",\"Azucena\":\"lily\",\"Lucas\":\"light\",\"Mateo\":\"gift\",\"Leo\":\"lion\",\"Alejandro\":\"protector\",\"David\":\"love\",\"Juan\":\"grace\",\"Francisco\":\"freedom\",\"Víctor\":\"victory\",\"Ignacio\":\"fire\",\"Luis\":\"fame\",\"Gabriel\":\"strength\",\"Alberto\":\"noble\",\"Fernando\":\"courage\",\"Enrique\":\"noble\",\"Guillermo\":\"protector\",\"Iván\":\"grace\",\"Ramón\":\"protector\"},\"br\":{\"Helena\":\"light\",\"Clara\":\"light\",\"Lucas\":\"light\",\"Alice\":\"noble\",\"Patrícia\":\"noble\",\"Laura\":\"tree\",\"Valentina\":\"strength\",\"Gabriela\":\"strength\",\"Matilde\":\"strength\",\"Gabriel\":\"strength\",\"Ricardo\":\"strength\",\"Sofia\":\"wisdom\",\"Beatriz\":\"joy\",\"Letícia\":\"joy\",\"Ana\":\"grace\",\"João\":\"grace\",\"Amanda\":\"love\",\"Inês\":\"purity\",\"Marina\":\"sea\",\"Yasmin\":\"flower\",\"Margarida\":\"flower\",\"Isadora\":\"gift\",\"Esther\":\"star\",\"Rita\":\"pearl\",\"Enzo\":\"noble\",\"Vinícius\":\"victory\",\"Vicente\":\"victory\",\"Vítor\":\"victory\",\"Eduardo\":\"protector\",\"Alexandre\":\"protector\",\"Leonardo\":\"lion\",\"Fernanda\":\"courage\",\"Fernando\":\"courage\",\"Francisco\":\"freedom\"},\"it\":{\"Sofia\":\"wisdom\",\"Aurora\":\"dawn\",\"Alice\":\"noble\",\"Beatrice\":\"joy\",\"Vittoria\":\"victory\",\"Chiara\":\"light\",\"Anna\":\"grace\",\"Greta\":\"pearl\",\"Matilde\":\"strength\",\"Ludovica\":\"fame\",\"Sara\":\"noble\",\"Gaia\":\"earth\",\"Elena\":\"light\",\"Arianna\":\"purity\",\"Viola\":\"flower\",\"Laura\":\"tree\",\"Valentina\":\"strength\",\"Serena\":\"peace\",\"Ilaria\":\"joy\",\"Margherita\":\"flower\",\"Lucia\":\"light\",\"Irene\":\"peace\",\"Giada\":\"gem\",\"Adele\":\"noble\",\"Stella\":\"star\",\"Alessandra\":\"protector\",\"Giovanna\":\"grace\",\"Flavia\":\"gold\",\"Donatella\":\"gift\",\"Leonardo\":\"lion\",\"Francesco\":\"freedom\",\"Alessandro\":\"protector\",\"Mattia\":\"gift\",\"Riccardo\":\"strength\",\"Matteo\":\"gift\",\"Federico\":\"peace\",\"Giovanni\":\"grace\",\"Vittorio\":\"victory\",\"Luigi\":\"fame\"},\"fr\":{\"Louise\":\"fame\",\"Jade\":\"gem\",\"Alice\":\"noble\",\"Sarah\":\"noble\",\"Rose\":\"rose\",\"Anna\":\"grace\",\"Léna\":\"light\",\"Zoé\":\"life\",\"Clara\":\"light\",\"Lucie\":\"light\",\"Charlotte\":\"strength\",\"Éva\":\"life\",\"Anaïs\":\"purity\",\"Victoire\":\"victory\",\"Océane\":\"sea\",\"Claire\":\"light\",\"Sophie\":\"wisdom\",\"Adèle\":\"noble\",\"Capucine\":\"flower\",\"Céline\":\"sky\",\"Valentine\":\"strength\",\"Aurélie\":\"gold\",\"Maëlys\":\"noble\",\"Brigitte\":\"strength\",\"Nadine\":\"hope\",\"Clarisse\":\"light\",\"Gabriel\":\"strength\",\"Léo\":\"lion\",\"Louis\":\"fame\",\"Adam\":\"earth\",\"Lucas\":\"light\",\"Maël\":\"noble\",\"Liam\":\"protector\",\"Ethan\":\"strength\",\"Nathan\":\"gift\",\"Victor\":\"victory\",\"Axel\":\"peace\",\"Alexandre\":\"protector\",\"Guillaume\":\"protector\",\"Nolan\":\"strength\",\"Léon\":\"lion\",\"Félix\":\"luck\",\"Loïc\":\"fame\",\"Vincent\":\"victory\",\"Aurélien\":\"gold\",\"Benoît\":\"blessing\",\"Frédéric\":\"peace\",\"Éric\":\"noble\"},\"de\":{\"Hannah\":\"grace\",\"Emilia\":\"strength\",\"Sophie\":\"wisdom\",\"Lena\":\"light\",\"Anna\":\"grace\",\"Leonie\":\"lion\",\"Frieda\":\"peace\",\"Johanna\":\"grace\",\"Charlotte\":\"strength\",\"Laura\":\"tree\",\"Mila\":\"grace\",\"Greta\":\"pearl\",\"Mathilda\":\"strength\",\"Sarah\":\"noble\",\"Helena\":\"light\",\"Elena\":\"light\",\"Heidi\":\"noble\",\"Jana\":\"grace\",\"Ursula\":\"bear\",\"Leon\":\"lion\",\"Felix\":\"luck\",\"Lukas\":\"light\",\"Matteo\":\"gift\",\"Liam\":\"protector\",\"Luis\":\"fame\",\"Alexander\":\"protector\",\"David\":\"love\",\"Levin\":\"friend\",\"Jan\":\"grace\",\"Johannes\":\"grace\",\"Vincent\":\"victory\",\"Friedrich\":\"peace\",\"Wolfgang\":\"wolf\",\"Konrad\":\"courage\",\"Urs\":\"bear\",\"Beat\":\"blessing\"},\"en\":{\"Olivia\":\"tree\",\"Hazel\":\"tree\",\"Ashley\":\"tree\",\"Charlotte\":\"strength\",\"Amelia\":\"strength\",\"Matilda\":\"strength\",\"Ethan\":\"strength\",\"Gabriel\":\"strength\",\"Andrew\":\"strength\",\"Sophia\":\"wisdom\",\"Grace\":\"grace\",\"Hannah\":\"grace\",\"Anna\":\"grace\",\"Jane\":\"grace\",\"John\":\"grace\",\"Lily\":\"lily\",\"Abigail\":\"joy\",\"Beatrice\":\"joy\",\"Violet\":\"flower\",\"Daisy\":\"flower\",\"Florence\":\"flower\",\"Poppy\":\"flower\",\"Heather\":\"flower\",\"Aurora\":\"dawn\",\"Lucy\":\"light\",\"Clara\":\"light\",\"Phoebe\":\"light\",\"Lucas\":\"light\",\"Luke\":\"light\",\"Audrey\":\"noble\",\"Alice\":\"noble\",\"Sarah\":\"noble\",\"Harriet\":\"noble\",\"Henry\":\"noble\",\"Harry\":\"noble\",\"Patrick\":\"noble\",\"Zoe\":\"life\",\"Stella\":\"star\",\"Ruby\":\"gem\",\"Katherine\":\"purity\",\"Victoria\":\"victory\",\"Nicholas\":\"victory\",\"Rose\":\"rose\",\"Brooke\":\"water\",\"William\":\"protector\",\"Liam\":\"protector\",\"Alexander\":\"protector\",\"Edward\":\"protector\",\"Theodore\":\"gift\",\"Matthew\":\"gift\",\"Nathan\":\"gift\",\"Jonathan\":\"gift\",\"Leo\":\"lion\",\"David\":\"love\",\"Adam\":\"earth\",\"Robert\":\"fame\",\"Felix\":\"luck\"},\"ie\":{\"Aoife\":\"beauty\",\"Saoirse\":\"freedom\",\"Niamh\":\"light\",\"Fiadh\":\"deer\",\"Róisín\":\"rose\",\"Caoimhe\":\"love\",\"Sadhbh\":\"sweetness\",\"Orla\":\"gold\",\"Siobhán\":\"grace\",\"Áine\":\"light\",\"Cara\":\"love\",\"Sorcha\":\"light\",\"Caitlín\":\"purity\",\"Shauna\":\"grace\",\"Liam\":\"protector\",\"Seán\":\"grace\",\"Oisín\":\"deer\",\"Shane\":\"grace\",\"Ruairí\":\"noble\",\"Eoghan\":\"noble\",\"Pádraig\":\"noble\",\"Brendan\":\"noble\",\"Fergus\":\"strength\",\"Tiernan\":\"noble\",\"Dónal\":\"noble\",\"Fiachra\":\"noble\",\"Fergal\":\"courage\",\"Eoin\":\"grace\",\"Patrick\":\"noble\",\"Aidan\":\"fire\",\"Darragh\":\"tree\"},\"no\":{\"Olivia\":\"tree\",\"Astrid\":\"beauty\",\"Anna\":\"grace\",\"Ingrid\":\"beauty\",\"Linnea\":\"flower\",\"Clara\":\"light\",\"Frida\":\"beauty\",\"Selma\":\"peace\",\"Liv\":\"protector\",\"Sara\":\"noble\",\"Sigrid\":\"victory\",\"Agnes\":\"purity\",\"Hanna\":\"grace\",\"Johanna\":\"grace\",\"Sunniva\":\"sun\",\"Stella\":\"star\",\"Ylva\":\"wolf\",\"Karin\":\"purity\",\"Lilja\":\"lily\",\"Helga\":\"blessing\",\"Siri\":\"victory\",\"William\":\"protector\",\"Lucas\":\"light\",\"Liam\":\"protector\",\"Axel\":\"peace\",\"Erik\":\"noble\",\"Henrik\":\"noble\",\"Johan\":\"grace\",\"Lars\":\"tree\",\"Ludvig\":\"fame\",\"Arvid\":\"bird\",\"Karl\":\"freedom\",\"Alexander\":\"protector\",\"Jonas\":\"bird\",\"Fredrik\":\"peace\",\"Rasmus\":\"love\",\"Bjørn\":\"bear\",\"Valdemar\":\"fame\",\"Sigurd\":\"victory\",\"Birger\":\"help\",\"Ulf\":\"wolf\"},\"nl\":{\"Mila\":\"grace\",\"Sophie\":\"wisdom\",\"Zoë\":\"life\",\"Sara\":\"noble\",\"Eva\":\"life\",\"Liv\":\"protector\",\"Anna\":\"grace\",\"Noor\":\"light\",\"Olivia\":\"tree\",\"Maud\":\"strength\",\"Fleur\":\"flower\",\"Esmée\":\"love\",\"Jasmijn\":\"flower\",\"Floor\":\"flower\",\"Lynn\":\"water\",\"Vera\":\"faith\",\"Charlotte\":\"strength\",\"Laura\":\"tree\",\"Merel\":\"bird\",\"Hanna\":\"grace\",\"Lena\":\"light\",\"Lucas\":\"light\",\"Jesse\":\"gift\",\"Lars\":\"tree\",\"Koen\":\"courage\",\"Willem\":\"protector\",\"Hendrik\":\"noble\",\"Wouter\":\"noble\",\"Vincent\":\"victory\",\"David\":\"love\",\"Adam\":\"earth\",\"Frank\":\"freedom\",\"Geert\":\"strength\"},\"fi\":{\"Sofia\":\"wisdom\",\"Olivia\":\"tree\",\"Pihla\":\"tree\",\"Helmi\":\"pearl\",\"Lilja\":\"lily\",\"Sanna\":\"lily\",\"Linnea\":\"flower\",\"Emilia\":\"strength\",\"Martta\":\"noble\",\"Eeva\":\"life\",\"Leo\":\"lion\",\"Onni\":\"joy\",\"Toivo\":\"hope\",\"Otso\":\"bear\",\"Luka\":\"light\",\"Urho\":\"courage\",\"Aleksi\":\"help\",\"Rasmus\":\"love\",\"Matti\":\"gift\"},\"pl\":{\"Zofia\":\"wisdom\",\"Hanna\":\"grace\",\"Laura\":\"tree\",\"Lena\":\"light\",\"Emilia\":\"strength\",\"Amelia\":\"strength\",\"Wiktoria\":\"victory\",\"Helena\":\"light\",\"Aleksandra\":\"protector\",\"Anna\":\"grace\",\"Nadia\":\"hope\",\"Gabriela\":\"strength\",\"Milena\":\"love\",\"Sara\":\"noble\",\"Małgorzata\":\"pearl\",\"Joanna\":\"grace\",\"Grażyna\":\"beauty\",\"Beata\":\"blessing\",\"Jan\":\"grace\",\"Leon\":\"lion\",\"Aleksander\":\"protector\",\"Stanisław\":\"fame\",\"Adam\":\"earth\",\"Wiktor\":\"victory\",\"Gabriel\":\"strength\",\"Mateusz\":\"gift\",\"Miłosz\":\"love\",\"Henryk\":\"noble\",\"Konrad\":\"courage\",\"Przemysław\":\"wisdom\"},\"cz\":{\"Anna\":\"grace\",\"Adéla\":\"noble\",\"Laura\":\"tree\",\"Lucie\":\"light\",\"Klára\":\"light\",\"Kateřina\":\"purity\",\"Veronika\":\"fame\",\"Stella\":\"star\",\"Sára\":\"noble\",\"Gabriela\":\"strength\",\"Helena\":\"light\",\"Jana\":\"grace\",\"Ludmila\":\"love\",\"Libuše\":\"love\",\"Jan\":\"grace\",\"Adam\":\"earth\",\"Lukáš\":\"light\",\"David\":\"love\",\"Jonáš\":\"bird\",\"Václav\":\"fame\",\"Viktor\":\"victory\",\"Karel\":\"freedom\",\"Albert\":\"noble\",\"Richard\":\"courage\",\"Robin\":\"fame\",\"Alexandr\":\"protector\",\"Miroslav\":\"peace\",\"Jaroslav\":\"fame\",\"Luboš\":\"love\",\"Bohumil\":\"love\"},\"ru\":{\"Sofia\":\"wisdom\",\"Anna\":\"grace\",\"Victoria\":\"victory\",\"Eva\":\"life\",\"Zlata\":\"gold\",\"Veronika\":\"fame\",\"Vasilisa\":\"noble\",\"Arina\":\"peace\",\"Olena\":\"light\",\"Oleksandra\":\"protector\",\"Alina\":\"noble\",\"Irina\":\"peace\",\"Margarita\":\"pearl\",\"Marina\":\"sea\",\"Valeria\":\"strength\",\"Nadia\":\"hope\",\"Miroslava\":\"peace\",\"Svetlana\":\"light\",\"Olesya\":\"protector\",\"Vera\":\"faith\",\"Emilia\":\"strength\",\"Lyubov\":\"love\",\"Lilia\":\"lily\",\"Ludmila\":\"love\",\"Ekaterina\":\"purity\",\"Svitlana\":\"light\",\"Alexander\":\"protector\",\"Lev\":\"lion\",\"Ivan\":\"grace\",\"Bohdan\":\"gift\",\"Nikita\":\"victory\",\"Alexei\":\"protector\",\"Fedor\":\"gift\",\"Ruslan\":\"lion\",\"Stanislav\":\"fame\",\"Viktor\":\"victory\",\"Mykola\":\"victory\",\"David\":\"love\",\"Vladislav\":\"fame\",\"Savva\":\"wisdom\",\"Vsevolod\":\"noble\",\"Vasyl\":\"noble\",\"Vyacheslav\":\"fame\",\"Anatoly\":\"dawn\",\"Andriy\":\"strength\",\"Daryna\":\"gift\",\"Iryna\":\"peace\",\"Nadiia\":\"hope\",\"Liubov\":\"love\",\"Oleksandr\":\"protector\",\"Luka\":\"light\",\"Andrii\":\"strength\",\"Fedir\":\"gift\",\"Vitalii\":\"life\",\"Anatolii\":\"dawn\",\"Yevhen\":\"noble\"},\"yu\":{\"Sofija\":\"wisdom\",\"Milica\":\"sweetness\",\"Sara\":\"noble\",\"Emir\":\"noble\",\"Ana\":\"grace\",\"Mila\":\"grace\",\"Jana\":\"grace\",\"Iva\":\"grace\",\"Ivan\":\"grace\",\"Lucija\":\"light\",\"Elena\":\"light\",\"Jelena\":\"light\",\"Helena\":\"light\",\"Lamija\":\"light\",\"Jasna\":\"light\",\"Luka\":\"light\",\"Nika\":\"victory\",\"Viktorija\":\"victory\",\"Nikola\":\"victory\",\"Viktor\":\"victory\",\"Teodora\":\"gift\",\"Dora\":\"gift\",\"Mateo\":\"gift\",\"Teodor\":\"gift\",\"Bogdan\":\"gift\",\"Eva\":\"life\",\"Katarina\":\"purity\",\"Nađa\":\"hope\",\"Selma\":\"peace\",\"Damir\":\"peace\",\"Nevena\":\"flower\",\"Danica\":\"star\",\"Milena\":\"love\",\"Ljubica\":\"love\",\"David\":\"love\",\"Miloš\":\"love\",\"Dragan\":\"love\",\"Vesna\":\"spring\",\"Branka\":\"protector\",\"Aleksandar\":\"protector\",\"Olivera\":\"tree\",\"Lazar\":\"help\",\"Leon\":\"lion\",\"Hamza\":\"lion\",\"Vuk\":\"wolf\",\"Vukašin\":\"wolf\",\"Ognjen\":\"fire\",\"Zoran\":\"dawn\",\"Slobodan\":\"freedom\",\"Zlatko\":\"gold\"},\"al\":{\"Dua\":\"love\",\"Sara\":\"noble\",\"Arta\":\"gold\",\"Jeta\":\"life\",\"Drita\":\"light\",\"Liridona\":\"freedom\",\"Afërdita\":\"dawn\",\"Shpresa\":\"hope\",\"Leon\":\"lion\",\"Rron\":\"life\",\"Ilir\":\"freedom\",\"Endrit\":\"light\",\"Ardit\":\"gold\",\"Arlind\":\"gold\",\"Liridon\":\"freedom\",\"Fisnik\":\"noble\",\"Armend\":\"gold\",\"Besnik\":\"faith\",\"Dritan\":\"light\",\"Petrit\":\"bird\",\"Fatos\":\"courage\",\"Agim\":\"dawn\",\"Fatmir\":\"luck\"},\"gr\":{\"Sofia\":\"wisdom\",\"Katerina\":\"purity\",\"Ioanna\":\"grace\",\"Anna\":\"grace\",\"Zoe\":\"life\",\"Alexandra\":\"protector\",\"Daphne\":\"tree\",\"Theodora\":\"gift\",\"Marina\":\"sea\",\"Stella\":\"star\",\"Eva\":\"life\",\"Elpida\":\"hope\",\"Fotini\":\"light\",\"Olga\":\"blessing\",\"Margarita\":\"pearl\",\"Yannis\":\"grace\",\"Nikolaos\":\"victory\",\"Leonidas\":\"lion\",\"Athanasios\":\"eternity\",\"Charalampos\":\"joy\",\"Nikos\":\"victory\"},\"hu\":{\"Hanna\":\"grace\",\"Anna\":\"grace\",\"Zsófia\":\"wisdom\",\"Zoé\":\"life\",\"Boglárka\":\"flower\",\"Léna\":\"light\",\"Flóra\":\"flower\",\"Sára\":\"noble\",\"Olívia\":\"tree\",\"Laura\":\"tree\",\"Dóra\":\"gift\",\"Gréta\":\"pearl\",\"Alíz\":\"noble\",\"Adél\":\"noble\",\"Emília\":\"strength\",\"Dorina\":\"gift\",\"Jázmin\":\"flower\",\"Virág\":\"flower\",\"Johanna\":\"grace\",\"Fruzsina\":\"joy\",\"Orsolya\":\"bear\",\"Katalin\":\"purity\",\"Ágnes\":\"purity\",\"Csilla\":\"star\",\"Zsuzsanna\":\"lily\",\"Bence\":\"victory\",\"Ádám\":\"earth\",\"Dávid\":\"love\",\"Benedek\":\"blessing\",\"Bálint\":\"strength\",\"Ákos\":\"bird\",\"Zoltán\":\"noble\",\"Ármin\":\"protector\",\"Viktor\":\"victory\",\"János\":\"grace\",\"Sándor\":\"protector\",\"Ferenc\":\"freedom\",\"Zsolt\":\"noble\",\"Lajos\":\"fame\"},\"ro\":{\"Sofia\":\"wisdom\",\"Elena\":\"light\",\"Clara\":\"light\",\"Ileana\":\"light\",\"Luminița\":\"light\",\"Ana\":\"grace\",\"Anca\":\"grace\",\"Eva\":\"life\",\"Alexandra\":\"protector\",\"Alexandru\":\"protector\",\"Teodora\":\"gift\",\"Bogdan\":\"gift\",\"Sara\":\"noble\",\"Adelina\":\"noble\",\"Alina\":\"noble\",\"Vlad\":\"noble\",\"Albert\":\"noble\",\"Patrick\":\"noble\",\"Gabriela\":\"strength\",\"Amalia\":\"strength\",\"Gabriel\":\"strength\",\"Olivia\":\"tree\",\"Irina\":\"peace\",\"Mircea\":\"peace\",\"Victoria\":\"victory\",\"Victor\":\"victory\",\"Viorica\":\"flower\",\"Florin\":\"flower\",\"David\":\"love\",\"Radu\":\"joy\",\"Robert\":\"fame\"},\"lt\":{\"Sofija\":\"wisdom\",\"Anna\":\"grace\",\"Ugnė\":\"fire\",\"Adelė\":\"noble\",\"Eglė\":\"tree\",\"Laima\":\"luck\",\"Greta\":\"pearl\",\"Viktorija\":\"victory\",\"Agnė\":\"purity\",\"Gintarė\":\"gem\",\"Agnese\":\"purity\",\"Aušra\":\"dawn\",\"Daina\":\"song\",\"Lukas\":\"light\",\"Adomas\":\"earth\",\"Ignas\":\"fire\",\"Guntis\":\"fire\",\"Valdis\":\"noble\"},\"tr\":{\"Zeynep\":\"gem\",\"Defne\":\"tree\",\"Azra\":\"purity\",\"Nehir\":\"water\",\"Duru\":\"purity\",\"Zümra\":\"gem\",\"Zehra\":\"flower\",\"Yasemin\":\"flower\",\"Ayşe\":\"life\",\"Aylin\":\"moon\",\"Ece\":\"noble\",\"Beyza\":\"purity\",\"Ceren\":\"deer\",\"Yağmur\":\"rain\",\"Damla\":\"water\",\"Begüm\":\"noble\",\"Cansu\":\"life\",\"Pınar\":\"water\",\"Irmak\":\"water\",\"Emine\":\"faith\",\"Gülşen\":\"flower\",\"Deniz\":\"sea\",\"Nilüfer\":\"flower\",\"Kerem\":\"noble\",\"Ali\":\"noble\",\"Emir\":\"noble\",\"Göktuğ\":\"sky\",\"Mert\":\"courage\",\"Emre\":\"love\",\"Efe\":\"courage\",\"Hamza\":\"lion\",\"Can\":\"life\",\"Kaan\":\"noble\",\"Umut\":\"hope\",\"Barış\":\"peace\",\"Baran\":\"rain\",\"Yiğit\":\"courage\",\"Yunus\":\"bird\",\"Hakan\":\"noble\",\"Serkan\":\"noble\",\"Alper\":\"courage\",\"Orhan\":\"noble\",\"Gökhan\":\"noble\",\"Uğur\":\"luck\",\"Arslan\":\"lion\",\"Süleyman\":\"peace\"},\"ar\":{\"Aisha\":\"life\",\"Noor\":\"light\",\"Salma\":\"peace\",\"Yasmin\":\"flower\",\"Amira\":\"noble\",\"Zainab\":\"flower\",\"Farah\":\"joy\",\"Reem\":\"deer\",\"Hala\":\"light\",\"Jamila\":\"beauty\",\"Hanan\":\"love\",\"Safiya\":\"purity\",\"Hafsa\":\"lion\",\"Zahra\":\"flower\",\"Amal\":\"hope\",\"Iman\":\"faith\",\"Nawal\":\"gift\",\"Lamia\":\"light\",\"Ali\":\"noble\",\"Hamza\":\"lion\",\"Hassan\":\"beauty\",\"Khalid\":\"eternity\",\"Karim\":\"noble\",\"Amir\":\"noble\",\"Zain\":\"beauty\",\"Malik\":\"noble\",\"Hussein\":\"beauty\",\"Nabil\":\"noble\",\"Jamal\":\"beauty\"},\"ir\":{\"Zahra\":\"flower\",\"Niloufar\":\"flower\",\"Baran\":\"rain\",\"Nazanin\":\"love\",\"Negar\":\"love\",\"Darya\":\"sea\",\"Setareh\":\"star\",\"Soraya\":\"star\",\"Mahsa\":\"moon\",\"Mahtab\":\"moon\",\"Negin\":\"gem\",\"Sahar\":\"dawn\",\"Pegah\":\"dawn\",\"Melika\":\"noble\",\"Ali\":\"noble\",\"Amir\":\"noble\",\"Nasrin\":\"rose\",\"Taraneh\":\"song\",\"Donya\":\"earth\",\"Azadeh\":\"freedom\",\"Forough\":\"light\",\"Omid\":\"hope\",\"Sepehr\":\"sky\",\"Bahram\":\"victory\",\"Jahangir\":\"victory\"},\"il\":{\"Tamar\":\"tree\",\"Shira\":\"song\",\"Avigail\":\"joy\",\"Esther\":\"star\",\"Ariella\":\"lion\",\"Dafna\":\"tree\",\"Ilana\":\"tree\",\"Nava\":\"beauty\",\"Ziva\":\"light\",\"Vered\":\"rose\",\"Sigal\":\"flower\",\"Adi\":\"gem\",\"Ariel\":\"lion\",\"Eitan\":\"strength\",\"Yonatan\":\"gift\",\"Nadav\":\"noble\",\"Yair\":\"light\",\"Yitzhak\":\"joy\",\"Asher\":\"luck\",\"Shlomo\":\"peace\",\"Uriel\":\"light\",\"Matan\":\"gift\",\"Eyal\":\"deer\",\"Oren\":\"tree\",\"Ilan\":\"tree\",\"Ronen\":\"joy\",\"Zeev\":\"wolf\",\"Ezra\":\"help\",\"Meir\":\"light\"},\"am\":{\"Milena\":\"love\",\"Arpine\":\"sun\",\"Gohar\":\"gem\",\"Taguhi\":\"noble\",\"Anna\":\"grace\",\"Davit\":\"love\",\"Areg\":\"sun\",\"Hovhannes\":\"grace\",\"Bagrat\":\"gift\",\"Hrachya\":\"fire\"},\"ge\":{\"Salome\":\"peace\",\"Tamar\":\"tree\",\"Natia\":\"light\",\"Tinatin\":\"light\",\"Natela\":\"light\",\"Luka\":\"light\",\"Davit\":\"love\",\"Aleksandre\":\"protector\",\"Vakhtang\":\"wolf\",\"Tengiz\":\"sea\",\"Teimuraz\":\"strength\",\"Solomon\":\"peace\"},\"in\":{\"Priya\":\"love\",\"Neha\":\"love\",\"Sneha\":\"love\",\"Diya\":\"light\",\"Deepika\":\"light\",\"Jyoti\":\"light\",\"Prakash\":\"light\",\"Ira\":\"earth\",\"Nandini\":\"joy\",\"Anand\":\"joy\",\"Priyanka\":\"sweetness\",\"Sanjana\":\"peace\",\"Vidya\":\"wisdom\",\"Vivek\":\"wisdom\",\"Padma\":\"flower\",\"Arnav\":\"sea\",\"Vikram\":\"courage\",\"Yash\":\"fame\",\"Rohit\":\"sun\",\"Ravi\":\"sun\",\"Sanjay\":\"victory\",\"Vijay\":\"victory\",\"Raj\":\"noble\",\"Suresh\":\"noble\",\"Uday\":\"dawn\"},\"ta\":{\"Ramya\":\"beauty\",\"Nalini\":\"flower\",\"Surya\":\"sun\",\"Vijay\":\"victory\",\"Aravind\":\"flower\",\"Dinesh\":\"sun\",\"Ajith\":\"victory\",\"Anand\":\"joy\",\"Prakash\":\"light\"},\"cn\":{\"Haitao\":\"sea\",\"Guoqiang\":\"strength\"},\"jp\":{\"Hikari\":\"light\",\"Sayuri\":\"lily\",\"Izumi\":\"water\",\"Nozomi\":\"hope\",\"Kenta\":\"strength\"},\"vn\":{\"Lan\":\"flower\",\"Minh\":\"light\",\"Phước\":\"blessing\"},\"th\":{\"Wichai\":\"victory\",\"Mongkol\":\"luck\"},\"id\":{\"Aisyah\":\"life\",\"Nabila\":\"noble\",\"Zahra\":\"flower\",\"Ayu\":\"beauty\",\"Amira\":\"noble\",\"Intan\":\"gem\",\"Ratna\":\"gem\",\"Nurul\":\"light\",\"Gita\":\"song\",\"Siti\":\"noble\",\"Farah\":\"joy\",\"Hasna\":\"beauty\",\"Widya\":\"wisdom\",\"Arya\":\"noble\",\"Satria\":\"noble\",\"Farhan\":\"joy\",\"Surya\":\"sun\",\"Hafiz\":\"protector\",\"Fauzan\":\"victory\",\"Zaki\":\"purity\"},\"ph\":{\"Sofia\":\"wisdom\",\"Nicole\":\"victory\",\"Vincent\":\"victory\",\"Jasmine\":\"flower\",\"Gabriela\":\"strength\",\"Gabriel\":\"strength\",\"Kathryn\":\"purity\",\"Dalisay\":\"purity\",\"Pia\":\"faith\",\"Danica\":\"star\",\"Estrella\":\"star\",\"Trisha\":\"noble\",\"Princess\":\"noble\",\"Enrique\":\"noble\",\"Patrick\":\"noble\",\"Clarissa\":\"light\",\"Janelle\":\"grace\",\"Grace\":\"grace\",\"Joy\":\"joy\",\"Ligaya\":\"joy\",\"Hazel\":\"tree\",\"Melody\":\"song\",\"Rosalie\":\"rose\",\"Nathaniel\":\"gift\",\"Mateo\":\"gift\",\"Alden\":\"friend\",\"Alvin\":\"friend\",\"Francis\":\"freedom\",\"Kenneth\":\"beauty\",\"Luis\":\"fame\",\"Rolando\":\"fame\",\"Eduardo\":\"protector\",\"Fernando\":\"courage\"},\"yo\":{\"Morenike\":\"love\",\"Titilayo\":\"joy\",\"Oyinkansola\":\"sweetness\",\"Morayo\":\"joy\",\"Ebunoluwa\":\"gift\",\"Atinuke\":\"love\",\"Ajoke\":\"love\",\"Abike\":\"love\",\"Ayoka\":\"joy\",\"Ayomide\":\"joy\",\"Kayode\":\"joy\",\"Akintunde\":\"courage\",\"Segun\":\"victory\",\"Akin\":\"courage\",\"Akinwunmi\":\"courage\",\"Akinlabi\":\"courage\",\"Ayokunle\":\"joy\",\"Femi\":\"love\",\"Ayodele\":\"joy\"},\"ig\":{\"Adaeze\":\"noble\",\"Amarachi\":\"grace\",\"Chiamaka\":\"beauty\",\"Ngozi\":\"blessing\",\"Amaka\":\"beauty\",\"Onyinye\":\"gift\",\"Chidinma\":\"beauty\",\"Ifunanya\":\"love\",\"Uzoamaka\":\"beauty\",\"Isioma\":\"luck\",\"Ikenna\":\"strength\",\"Ikechukwu\":\"strength\",\"Azubuike\":\"strength\",\"Chigozie\":\"blessing\",\"Chibuike\":\"strength\",\"Chibueze\":\"noble\",\"Ndubuisi\":\"life\",\"Ugonna\":\"bird\",\"Enyinnaya\":\"friend\"},\"gh\":{\"Osei\":\"noble\",\"Owusu\":\"strength\",\"Oheneba\":\"noble\"},\"sw\":{\"Zuri\":\"beauty\",\"Jamila\":\"beauty\",\"Aisha\":\"life\",\"Imani\":\"faith\",\"Salma\":\"peace\",\"Amani\":\"peace\",\"Said\":\"joy\",\"Khalid\":\"eternity\",\"Wafula\":\"rain\"},\"zu\":{\"Lerato\":\"love\",\"Thandiwe\":\"love\",\"Mbali\":\"flower\",\"Nomvula\":\"rain\",\"Palesa\":\"flower\",\"Busisiwe\":\"blessing\",\"Khanyisile\":\"light\",\"Nonhlanhla\":\"luck\",\"Xoliswa\":\"peace\",\"Nomalanga\":\"sun\",\"Nomathemba\":\"faith\",\"Thabo\":\"joy\",\"Themba\":\"faith\",\"Tumelo\":\"faith\",\"Sibusiso\":\"blessing\",\"Jabulani\":\"joy\",\"Tshepo\":\"hope\",\"Nkosana\":\"noble\",\"Nkululeko\":\"freedom\",\"Thamsanqa\":\"blessing\"},\"et\":{\"Hanna\":\"grace\",\"Sara\":\"noble\",\"Solomon\":\"peace\",\"Yohannes\":\"grace\",\"Haile\":\"strength\",\"Tesfaye\":\"hope\"},\"pi\":{\"Leilani\":\"flower\",\"Moana\":\"sea\",\"Kailani\":\"sea\",\"Aroha\":\"love\",\"Tiare\":\"flower\",\"Melia\":\"flower\",\"Nani\":\"beauty\",\"Lani\":\"sky\",\"Kaia\":\"sea\",\"Tehani\":\"love\",\"Koa\":\"courage\",\"Makoa\":\"courage\",\"Ikaika\":\"strength\"}}")
+}, b = (e) => Object.fromEntries(Object.entries(e).map(([e, t]) => [e, new Set(t.split(" "))])), ie = {
+	modern: b(y.modern),
+	classic: b(y.classic)
+}, ae = (e, t) => y.meaning[t]?.[e];
+function x(e, t, n) {
+	return n ? n === "short" ? c(e).length <= 5 : n === "meaning" ? !!ae(e, t) : !!ie[n][t]?.has(e) : !0;
+}
+var S = (e, t) => ["f", "m"].every((r) => n[e][r].split(" ").filter((n) => x(n, e, t)).length >= 4), C = Object.keys(n), w = [.../* @__PURE__ */ new Set([
 	"en",
 	"es",
 	"fr",
 	"it",
 	"de",
-	...y
-])], x = .25, S = [
+	...C
+])], oe = .25, se = [
 	[/[\p{Script=Hiragana}\p{Script=Katakana}]/u, ["jp"]],
 	[/\p{Script=Hangul}/u, ["kr"]],
 	[/\p{Script=Han}/u, ["cn", "jp"]],
@@ -1109,7 +1161,7 @@ var y = Object.keys(n), b = [.../* @__PURE__ */ new Set([
 	[/\p{Script=Tamil}/u, ["ta"]],
 	[/\p{Script=Thai}/u, ["th"]],
 	[/\p{Script=Ethiopic}/u, ["et"]]
-], ie = {
+], ce = {
 	nl: .7,
 	yu: .7,
 	no: .6,
@@ -1127,11 +1179,11 @@ var y = Object.keys(n), b = [.../* @__PURE__ */ new Set([
 	lt: .3,
 	et: .3,
 	ph: .3
-}, C = [], w = "", T = (e) => {
+}, T = [], E = "", D = (e) => {
 	let t = `^${e}$`, n = [];
 	for (let e of [2, 3]) for (let r = 0; r + e <= t.length; r++) n.push(t.slice(r, r + e));
 	return n;
-}, ae = (e) => t[e === "mx" ? "es" : e]?.split(" ") ?? [], oe = {
+}, le = (e) => t[e === "mx" ? "es" : e]?.split(" ") ?? [], O = {
 	de: "matteo luca luis marco mike enzo ivan igor sandro kevin justin dennis marvin steven tony cindy mandy peggy jennifer jessica celine nathalie michel yves cedric chantal corinne fabienne yannick louis raphael amelie marion joel viktor",
 	en: "jean monique elena marco luis carlos maria",
 	fr: "ethan dylan jordan anthony tiffany cindy steven tony kevin jennifer jessica brandon ivan enzo matteo lorenzo",
@@ -1146,29 +1198,29 @@ var y = Object.keys(n), b = [.../* @__PURE__ */ new Set([
 	cz: "olga",
 	ro: "luca",
 	hu: "luca"
-}, E = /* @__PURE__ */ new Map(), D = /* @__PURE__ */ new Set();
-for (let e of y) {
+}, k = /* @__PURE__ */ new Map(), A = /* @__PURE__ */ new Set();
+for (let e of C) {
 	let { f: t, m: i, also: a } = n[e], o = (t, n) => {
 		for (let r of t) {
 			let t = c(r);
-			E.has(t) || E.set(t, /* @__PURE__ */ new Map());
-			let i = E.get(t), a = e === "ph" && i.size > Number(i.has(e)) || oe[e]?.split(" ").includes(t);
-			D.add(`${e} ${r.toLowerCase()}`), i.set(e, Math.max(i.get(e) ?? 0, a ? 1.25 : n));
+			k.has(t) || k.set(t, /* @__PURE__ */ new Map());
+			let i = k.get(t), a = e === "ph" && i.size > Number(i.has(e)) || O[e]?.split(" ").includes(t);
+			A.add(`${e} ${r.toLowerCase()}`), i.set(e, Math.max(i.get(e) ?? 0, a ? 1.25 : n));
 		}
 	};
 	e === "ru" && o(`${r.f} ${r.m}`.split(" "), 1), o((a ?? "").split(" ").filter(Boolean), 4), o(`${t} ${i}`.split(" "), 5);
 }
-var se = new Set(E.keys());
-for (let e of y) for (let t of ae(e)) se.has(t) || E.set(t, (E.get(t) ?? /* @__PURE__ */ new Map()).set(e, 1));
-var O;
-function ce() {
-	let e = Object.fromEntries(y.map((e) => [e, {
+var ue = new Set(k.keys());
+for (let e of C) for (let t of le(e)) ue.has(t) || k.set(t, (k.get(t) ?? /* @__PURE__ */ new Map()).set(e, 1));
+var de;
+function et() {
+	let e = Object.fromEntries(C.map((e) => [e, {
 		count: /* @__PURE__ */ new Map(),
 		total: 0,
 		names: 0
 	}])), t = /* @__PURE__ */ new Set();
-	for (let [n, r] of E) {
-		let i = T(n);
+	for (let [n, r] of k) {
+		let i = D(n);
 		for (let e of i) t.add(e);
 		for (let t of r.keys()) {
 			let n = e[t];
@@ -1181,10 +1233,10 @@ function ce() {
 		size: t.size
 	};
 }
-var k = (e) => {
-	let t = y.reduce((t, n) => t + e[n], 0);
-	return Object.fromEntries(y.map((n) => [n, e[n] / t]));
-}, le = (e) => {
+var j = (e) => {
+	let t = C.reduce((t, n) => t + e[n], 0);
+	return Object.fromEntries(C.map((n) => [n, e[n] / t]));
+}, tt = (e) => {
 	let t = e.replace(/sh/g, "s").replace(/zh/g, "z").replace(/ch/g, "c"), n = (e) => e.replace(/y(?=[aeou])/g, "j");
 	return [
 		e,
@@ -1194,29 +1246,29 @@ var k = (e) => {
 		e.replace(/kh/g, "h")
 	];
 };
-function A(e) {
-	let t = m(e) ? void 0 : S.find(([t]) => t.test(e))?.[1];
+function M(e) {
+	let t = m(e) ? void 0 : se.find(([t]) => t.test(e))?.[1];
 	g() && t?.[0] === "cn" && (t = ["jp", "cn"]);
-	let n = v(e), r = t ? le(n).find((e) => E.has(e)) ?? n : n, i = _(e) ? E.get(r) : void 0;
+	let n = v(e), r = t ? tt(n).find((e) => k.has(e)) ?? n : n, i = _(e) ? k.get(r) : void 0;
 	if (t) {
 		let e = t.filter((e) => i?.has(e));
-		return k(Object.fromEntries(y.map((n) => [n, e.length ? e.includes(n) ? i.get(n) : 0 : +(n === t[0])])));
+		return j(Object.fromEntries(C.map((n) => [n, e.length ? e.includes(n) ? i.get(n) : 0 : +(n === t[0])])));
 	}
-	if (i) return k(Object.fromEntries(y.map((e) => [e, i.get(e) ?? 0])));
-	let { models: a, size: o } = O ??= ce(), s = T(r), c = y.map((e) => {
+	if (i) return j(Object.fromEntries(C.map((e) => [e, i.get(e) ?? 0])));
+	let { models: a, size: o } = de ??= et(), s = D(r), c = C.map((e) => {
 		let { count: t, total: n, names: r } = a[e];
-		return s.reduce((e, r) => e + Math.log(((t.get(r) ?? 0) + .1) / (n + .1 * o)), x * Math.log(r));
+		return s.reduce((e, r) => e + Math.log(((t.get(r) ?? 0) + .1) / (n + .1 * o)), oe * Math.log(r));
 	}), l = Math.max(...c);
-	return k(Object.fromEntries(y.map((e, t) => [e, Math.exp(c[t] - l)])));
+	return j(Object.fromEntries(C.map((e, t) => [e, Math.exp(c[t] - l)])));
 }
-function j(e, t) {
+function nt(e, t) {
 	let [n, r] = [e, t].map((e) => {
-		let t = A(e), n = f(e).normalize("NFC").toLowerCase();
-		return k(Object.fromEntries(y.map((e) => [e, t[e] * (C.includes(e) ? 4 : ie[e] ?? 1) * (D.has(`${e} ${n}`) ? 1 : .5)])));
-	}), i = (e, t) => k(Object.fromEntries(y.map((n) => [n, e[n] * (.8 + t[n])]))), a = [i(n, r), i(r, n)], o = b.map((e) => ({
+		let t = M(e), n = f(e).normalize("NFC").toLowerCase();
+		return j(Object.fromEntries(C.map((e) => [e, t[e] * (T.includes(e) ? 4 : ce[e] ?? 1) * (A.has(`${e} ${n}`) ? 1 : .5)])));
+	}), i = (e, t) => j(Object.fromEntries(C.map((n) => [n, e[n] * (.8 + t[n])]))), a = [i(n, r), i(r, n)], o = w.map((e) => ({
 		culture: e,
 		raw: (a[0][e] + a[1][e]) / 2
-	})).sort((e, t) => t.raw - e.raw), s = Math.min(.12, .6 * o[0].raw), c = a.map((e) => b.reduce((t, n) => e[n] > e[t] ? n : t)), l = [.../* @__PURE__ */ new Set([...c, ...o.filter((e) => e.raw >= s).map((e) => e.culture)])].slice(0, 3), u = (e) => {
+	})).sort((e, t) => t.raw - e.raw), s = Math.min(.12, .6 * o[0].raw), c = a.map((e) => w.reduce((t, n) => e[n] > e[t] ? n : t)), l = [.../* @__PURE__ */ new Set([...c, ...o.filter((e) => e.raw >= s).map((e) => e.culture)])].slice(0, 3), u = (e) => {
 		let [t, n] = a.map((t) => e.reduce((e, n) => e + t[n], 0));
 		return e.map((e) => ({
 			culture: e,
@@ -1225,27 +1277,27 @@ function j(e, t) {
 	};
 	return u(u(l).filter((e) => e.share >= .24 || c.includes(e.culture)).map((e) => e.culture));
 }
-function M(e, t) {
+function N(e, t) {
 	let n = (e) => new Set(Array.from({ length: e.length + 1 }, (t, n) => `^${e}$`.slice(n, n + 2))), r = n(e), i = n(t);
 	return 2 * [...r].filter((e) => i.has(e)).length / (r.size + i.size);
 }
-var N = (e, t) => {
-	let n = M(e, t);
+var P = (e, t) => {
+	let n = N(e, t);
 	return n > .7 ? 0 : n;
-}, P = (e, t) => {
+}, F = (e, t) => {
 	let n = c(e);
 	return t === "vn" ? n : n.replace(/ph/g, "f").replace(/th/g, "t").replace(/[ck]h(?=[lr])|c(?![eiyh])/g, "k").replace(/ks/g, "x").replace(/ohn/, "on").replace(/y/g, "i").replace(/(.)\1/g, "$1").replace(/dr$/, "der").replace(/oei$/, "oe").replace(/h$/, "");
-}, ue = ({ name: e, culture: t }, n, r) => {
+}, rt = ({ name: e, culture: t }, n, r) => {
 	let i = J(e, t, n, r);
 	return i.a || i.b ? `${i.a}|${i.b}` : JSON.stringify(H({
 		name: e,
 		culture: t
 	}, n, r));
 };
-function de(e, t, n) {
+function it(e, t, n) {
 	let r = e.map((e) => ({
 		s: e,
-		key: ue(e, t, n)
+		key: rt(e, t, n)
 	})), i = [], a = /* @__PURE__ */ new Map(), o = "";
 	for (; r.length;) {
 		let e = i.length < 10, t = r.slice(0, e ? 30 : 8).findIndex((t) => t.key !== o && (!e || (a.get(t.key) ?? 0) < 2));
@@ -1255,78 +1307,106 @@ function de(e, t, n) {
 	}
 	return i;
 }
-var F = (e) => d(e.toLowerCase().replace(/ی/g, "ي").replace(/ک/g, "ك"));
-function et(e, t, i) {
-	let a = j(e, t), o = v(e), s = v(t), l = [e, t].map((e) => F(f(e))), u = /* @__PURE__ */ new Map(), d = /* @__PURE__ */ new Map();
-	for (let { culture: e, share: t } of a) (e === "ru" && w === "uk" ? r : n[e])[i].split(" ").map((t) => ({
+var I = (e) => d(e.toLowerCase().replace(/ی/g, "ي").replace(/ک/g, "ك"));
+function L(e, t, { culture: r, style: i }) {
+	if (r) return [{
+		culture: r,
+		share: 1
+	}];
+	let a = nt(e, t);
+	return !i || a.some((e) => S(e.culture, i)) ? a : Object.keys(n).filter((e) => S(e, i)).map((e, t, n) => ({
+		culture: e,
+		share: 1 / n.length
+	}));
+}
+function at(e, t, i, a) {
+	let o = L(e, t, a), s = v(e), l = v(t), u = [e, t].map((e) => I(f(e))), d = /* @__PURE__ */ new Map(), p = /* @__PURE__ */ new Map();
+	for (let { culture: e, share: t } of o) (e === "ru" && E === "uk" ? r : n[e])[i].split(" ").filter((t) => x(t, e, a.style)).map((t) => ({
 		name: t,
-		own: F(K(t, e) ?? t)
-	})).filter(({ name: t, own: n }) => ![o, s].some((n) => P(n, e) === P(t, e)) && !l.includes(n)).map(({ name: e, own: t }) => ({
+		own: I(K(t, e) ?? t)
+	})).filter(({ name: t, own: n }) => ![s, l].some((n) => F(n, e) === F(t, e)) && !u.includes(n)).map(({ name: e, own: t }) => ({
 		name: e,
 		own: t,
-		sound: N(c(e), o) + N(c(e), s)
+		sound: P(c(e), s) + P(c(e), l)
 	})).sort((e, t) => t.sound - e.sound).forEach(({ name: n, own: r }, i) => {
-		let a = (i + .5) / t, o = d.get(r) ?? P(n, e);
-		d.set(r, o);
-		let s = u.get(o);
-		s ? s.place = Math.min(s.place, a) / (s.culture === e ? 1 : 2) : u.set(o, {
+		let a = (i + .5) / t, o = p.get(r) ?? F(n, e);
+		p.set(r, o);
+		let s = d.get(o);
+		s ? s.place = Math.min(s.place, a) / (s.culture === e ? 1 : 2) : d.set(o, {
 			name: n,
 			culture: e,
 			place: a
 		});
 	});
-	for (let n of u.values()) {
+	for (let n of d.values()) {
 		let r = J(n.name, n.culture, e, t);
-		Math.max(r.a.length, r.b.length) >= 3 && [o, s].every((e) => M(c(n.name), e) <= .7) && (n.place /= 2);
+		Math.max(r.a.length, r.b.length) >= 3 && [s, l].every((e) => N(c(n.name), e) <= .7) && (n.place /= 2);
 	}
 	return {
-		origins: a,
-		names: de([...u.values()].sort((e, t) => e.place - t.place).map(({ name: e, culture: t }) => ({
+		origins: o,
+		names: it([...d.values()].sort((e, t) => e.place - t.place).map(({ name: e, culture: t }) => ({
 			name: e,
 			culture: t
 		})), e, t)
 	};
 }
-var I, L = (e) => e.replace(/[ゃゅょャュョ]/g, "").length, R = Object.fromEntries([
+var R;
+function ot(e, t, n, r = {}) {
+	let i = [
+		e,
+		t,
+		n,
+		r.culture,
+		r.style,
+		T,
+		g(),
+		E
+	].join("|");
+	return R?.key !== i && (R = {
+		key: i,
+		result: at(e, t, n, r)
+	}), R.result;
+}
+var z = (e) => e.replace(/[ゃゅょャュョ]/g, "").length, B = Object.fromEntries([
 	"kr",
 	"cn",
 	"jp"
-].map((e) => [e, new Map(Object.entries(i.show[e]).map(([e, t]) => [c(e), L(t)]))])), z = [
+].map((e) => [e, new Map(Object.entries(i.show[e]).map(([e, t]) => [c(e), z(t)]))])), st = [
 	"",
 	"james charles george georges grace blake zane jules jacques gilles yves hugues joe mae sue sean jean jeanne dean neal shane maeve niamh",
 	"nicole michelle nadine janine celine yvonne denise jerome raul andre rene aime dante daphne heather chelsea easton reagan siobhan sinead georgia chiara",
 	"juliet harriet eleanor eloise adeline salome desire",
 	"penelope hermione persephone calliope ariadne"
 ].map((e) => e.split(" "));
-function B(e) {
+function V(e) {
 	let t = f(e);
-	if (/^[\p{Script=Hangul}\p{Script=Hiragana}\p{Script=Katakana}ー]+$/u.test(t) || !g() && /^\p{Script=Han}+$/u.test(t)) return L(t);
+	if (/^[\p{Script=Hangul}\p{Script=Hiragana}\p{Script=Katakana}ー]+$/u.test(t) || !g() && /^\p{Script=Han}+$/u.test(t)) return z(t);
 	if (/^\p{Script=Cyrillic}/u.test(t)) return t.match(/[аеёиоуыэюяіїє]/gi)?.length ?? 1;
-	let n = v(e.normalize("NFC").replace(/([aeo])([ïëíú])/gi, "$1h$2")), r = z.findIndex((e) => e.includes(n));
+	let n = v(e.normalize("NFC").replace(/([aeo])([ïëíú])/gi, "$1h$2")), r = st.findIndex((e) => e.includes(n));
 	if (r > 0) return r;
-	let i = (g() ? R.jp.get(n) : void 0) ?? R.kr.get(n) ?? R.cn.get(n);
+	let i = (g() ? B.jp.get(n) : void 0) ?? B.kr.get(n) ?? B.cn.get(n);
 	if (i) return i;
 	if (g() && U.test(t)) return n.match(/[aeiou]|n(?![aeiouy])/g)?.length ?? 1;
-	if ((E.get(n)?.get("vn") ?? 0) >= 4 || /[\u1EA0-\u1EF9ơư]/i.test(t)) return 1;
-	let a = (w === "pl" ? n.replace(/([^aeiouy])i(?=[aeou])/g, "$1") : n).replace(/qu/g, "q").replace(/gu(?=[aei])/g, "g").replace(/^gi(?=[aou])/, "g").replace(/^ju(?=a)/, "j").replace(/^y(?=[aeiou])/, "j").replace(/([aeiou][^aeiouy]*)y(?=[aeiou])/g, "$1j").replace(/([kh])y(?=[ou])/g, "$1j").replace(/iel(?=$|[ael])/, [
+	if ((k.get(n)?.get("vn") ?? 0) >= 4 || /[\u1EA0-\u1EF9ơư]/i.test(t)) return 1;
+	let a = (E === "pl" ? n.replace(/([^aeiouy])i(?=[aeou])/g, "$1") : n).replace(/qu/g, "q").replace(/gu(?=[aei])/g, "g").replace(/^gi(?=[aou])/, "g").replace(/^ju(?=a)/, "j").replace(/^y(?=[aeiou])/, "j").replace(/([aeiou][^aeiouy]*)y(?=[aeiou])/g, "$1j").replace(/([kh])y(?=[ou])/g, "$1j").replace(/iel(?=$|[ael])/, [
 		"es",
 		"it",
 		"pl"
-	].includes(w) ? "el" : "ihel").replace(/chael$/, w === "en" ? "chel" : "chael"), o = a.match(/aoi|ieu|ao$|au|eu|ei|ai|oi|ay|ey|oy|uy|ie|ee|oo|ou|aa|ii|uu|[aeiouy]/g)?.length ?? 1;
+	].includes(E) ? "el" : "ihel").replace(/chael$/, E === "en" ? "chel" : "chael"), o = a.match(/aoi|ieu|ao$|au|eu|ei|ai|oi|ay|ey|oy|uy|ie|ee|oo|ou|aa|ii|uu|[aeiouy]/g)?.length ?? 1;
 	if (o < 2 || !/[^aeiouy]e$/.test(a) || /[éèêë]$/i.test(t)) return o;
-	let { en: s, fr: c } = A(e);
-	return o - Number(s + c > (["en", "fr"].includes(w) ? .2 : .5));
+	let { en: s, fr: c } = M(e);
+	return o - Number(s + c > (["en", "fr"].includes(E) ? .2 : .5));
 }
-var V = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u;
+var ct = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Hangul}]/u;
 function H({ name: e, culture: t }, n, r) {
 	let i = v(e), a = [n, r].map((n) => {
-		let r = v(n), a = _(n), o = a && !V.test(n);
+		let r = v(n), a = _(n), o = a && !ct.test(n);
 		return {
 			who: n.trim(),
 			start: o && r.slice(0, 2) === i.slice(0, 2),
 			end: o && r.slice(-2) === i.slice(-2),
-			rhythm: a && B(n) === B(e),
-			roots: A(n)[t]
+			rhythm: a && V(n) === V(e),
+			roots: M(n)[t]
 		};
 	}), [o, s] = a;
 	if (o.start && s.end && !o.end) return {
@@ -1350,7 +1430,7 @@ function H({ name: e, culture: t }, n, r) {
 	return o.rhythm && s.rhythm ? { kind: "rhythmBoth" } : o.rhythm || s.rhythm ? {
 		kind: "rhythm",
 		who: o.rhythm ? o.who : s.who
-	} : o.roots > .2 && s.roots > .2 ? { kind: "rootsBoth" } : {
+	} : o.roots > .2 && s.roots > .2 ? { kind: "rootsBoth" } : Math.max(o.roots, s.roots) < .05 ? { kind: "wish" } : {
 		kind: "roots",
 		who: o.roots >= s.roots ? o.who : s.who
 	};
@@ -1367,7 +1447,7 @@ function W(e, t, n) {
 		let o = 0;
 		for (; i + o < e.length && a + o < t.length && e[i + o] === t[a + o];) o++;
 		let s = n.slice(a, a + o).join("");
-		s.length > r.text.length && (s.length > 1 || rt.test(s)) && (r = {
+		s.length > r.text.length && (s.length > 1 || dt.test(s)) && (r = {
 			text: s,
 			from: e.slice(0, i).join("").length,
 			to: e.slice(0, i + o).join("").length
@@ -1375,7 +1455,7 @@ function W(e, t, n) {
 	}
 	return {
 		...r,
-		text: r.text.toLocaleLowerCase(w || void 0).replace(/\u0307/g, "")
+		text: r.text.toLocaleLowerCase(E || void 0).replace(/\u0307/g, "")
 	};
 }
 function G(e, t, n) {
@@ -1389,7 +1469,7 @@ function G(e, t, n) {
 		b: i(n)
 	};
 }
-var tt = {
+var lt = {
 	静: "靜",
 	颖: "穎",
 	丽: "麗",
@@ -1416,12 +1496,12 @@ var tt = {
 	瑶: "瑤"
 };
 function K(e, t) {
-	let n = i.show, r = t === "cn" && w === "zh-Hant" ? n.cn?.[e]?.replace(/./g, (e) => tt[e] ?? e) : n[t]?.[e], a = t === "ru" ? n.uk?.[e] : void 0;
-	return !a || a === r ? r ?? a : w === "uk" ? a : w === "ru" ? r : void 0;
+	let n = i.show, r = t === "cn" && E === "zh-Hant" ? n.cn?.[e]?.replace(/./g, (e) => lt[e] ?? e) : n[t]?.[e], a = t === "ru" ? n.uk?.[e] : void 0;
+	return !a || a === r ? r ?? a : E === "uk" ? a : E === "ru" ? r : void 0;
 }
-var nt = /[เแโใไ]?(?:\P{M}\u094D)*\P{M}[\p{M}ะาำๅ]*/gu, rt = /[\p{Script=Han}\p{Script=Hangul}\p{Script=Hiragana}\p{Script=Katakana}]/u;
+var ut = /[เแโใไ]?(?:\P{M}\u094D)*\P{M}[\p{M}ะาำๅ]*/gu, dt = /[\p{Script=Han}\p{Script=Hangul}\p{Script=Hiragana}\p{Script=Katakana}]/u;
 function q(e, t, n) {
-	let r = (e) => e.match(nt) ?? [], i = U.test(e) ? r(F(e)) : [], a = (e) => W(i, r(F(f(e))), r(f(e)));
+	let r = (e) => e.match(ut) ?? [], i = U.test(e) ? r(I(e)) : [], a = (e) => W(i, r(I(f(e))), r(f(e)));
 	return {
 		a: a(t),
 		b: a(n)
@@ -1434,7 +1514,7 @@ function J(e, t, n, r) {
 		b: i.b.text || a.b.text
 	};
 }
-var it = {
+var en = {
 	ar: {
 		151: "شرق أوروبا",
 		"014": "شرق أفريقيا",
@@ -1535,7 +1615,7 @@ var it = {
 		"014": "東非",
 		"061": "玻里尼西亞"
 	}
-}, at = {
+}, tn = {
 	mx: ["region", "MX"],
 	es: ["region", "ES"],
 	br: [
@@ -1602,7 +1682,7 @@ var it = {
 	zu: ["region", "ZA"],
 	et: ["region", "ET"],
 	pi: ["region", "061"]
-}, ot = {
+}, nn = {
 	ja: "、",
 	"zh-Hans": "、",
 	"zh-Hant": "、",
@@ -1610,14 +1690,14 @@ var it = {
 };
 function Y(e, t) {
 	try {
-		let [n, ...r] = at[e], i = new Intl.DisplayNames([t], { type: n }), a = r.map((e) => it[t]?.[e] ?? i.of(e)).join(ot[t] ?? ", ");
+		let [n, ...r] = tn[e], i = new Intl.DisplayNames([t], { type: n }), a = r.map((e) => en[t]?.[e] ?? i.of(e)).join(nn[t] ?? ", ");
 		return a.charAt(0).toLocaleUpperCase(t) + a.slice(1);
 	} catch {
 		return n[e].en;
 	}
 }
 // node_modules/react/cjs/react.production.js
-var st = /* @__PURE__ */ e(((e) => {
+var rn = /* @__PURE__ */ e(((e) => {
 	var t = {
 		isMounted: function() {
 			return !1;
@@ -1642,13 +1722,13 @@ var st = /* @__PURE__ */ e(((e) => {
 	}
 	var s = o.prototype = new a();
 	s.constructor = o, n(s, i.prototype), s.isPureReactComponent = !0;
-})), ct = /* @__PURE__ */ e(((e, t) => {
-	t.exports = st();
-})), lt = /* @__PURE__ */ e(((e) => {})), ut = /* @__PURE__ */ e(((e, t) => {
-	t.exports = lt();
+})), an = /* @__PURE__ */ e(((e, t) => {
+	t.exports = rn();
+})), on = /* @__PURE__ */ e(((e) => {})), sn = /* @__PURE__ */ e(((e, t) => {
+	t.exports = on();
 }));
-ct(), ut();
-function X(e, t, n) {
+an(), sn();
+function cn(e, t, n) {
 	let r = /[^\P{L}\p{Script=Latin}]/u.test(e) ? q(e, t, n) : G(e, t, n);
 	if (/[\p{Script=Arabic}\p{Script=Devanagari}]/u.test(e)) return [{
 		text: e,
@@ -1664,7 +1744,7 @@ function X(e, t, n) {
 	}), i;
 }
 // src/i18n/ar.json
-var dt = {
+var X = {
 	startTitle: "Welcher Babyname klingt nach euch beiden?",
 	you: "Du",
 	partner: "Dein Schatz",
@@ -1674,7 +1754,6 @@ var dt = {
 	boy: "Junge",
 	find: "Babynamen finden",
 	needBoth: "Tippt zuerst beide Vornamen ein.",
-	toHarmony: "Wie klingt ihr zusammen?",
 	toList: "Unsere Liste",
 	keep: "Merken",
 	skip: "Weiter",
@@ -1763,8 +1842,27 @@ var dt = {
 	removed: "{name} entfernt",
 	close: "Schliessen",
 	sharedLetters: "Gemeinsame Buchstaben: {letters}",
-	reportAdText: "Tippt auf das kleine Symbol in der Ecke einer Anzeige, um sie zu melden."
-}, en = {
+	reportAdText: "Tippt auf das kleine Symbol in der Ecke einer Anzeige, um sie zu melden.",
+	tabNames: "Babyname",
+	tabMatch: "Passt ihr zusammen?",
+	matchTitle: "Wie gut passt ihr zusammen?",
+	matchText: "Klang, Rhythmus und Wurzeln eurer zwei Namen, in Prozent.",
+	matchStart: "Ergebnis zeigen",
+	wish: "Land und Stil",
+	wishAny: "Alle",
+	wishStyle: "Stil",
+	wishCulture: "Land und Kultur",
+	wishAuto: "Passend zu euren Namen",
+	wishDone: "Fertig",
+	wishCount: "Passende Namen: {n}",
+	wishChange: "Land oder Stil ändern",
+	styleModern: "Modern",
+	styleClassic: "Klassisch",
+	styleMeaning: "Schöne Bedeutung",
+	styleShort: "Kurz",
+	meaning: "Bedeutung: {word}",
+	whyWish: "Passt zu eurem Wunsch."
+}, ln = {
 	startTitle: "Which baby name sounds like both of you?",
 	you: "You",
 	partner: "Your partner",
@@ -1774,7 +1872,6 @@ var dt = {
 	boy: "Boy",
 	find: "Find baby names",
 	needBoth: "Type both first names first.",
-	toHarmony: "How do you two sound?",
 	toList: "Our list",
 	keep: "Keep",
 	skip: "Skip",
@@ -1863,10 +1960,29 @@ var dt = {
 	removed: "{name} removed",
 	close: "Close",
 	sharedLetters: "Letters you share: {letters}",
-	reportAdText: "To report an ad, tap the small symbol in its corner."
+	reportAdText: "To report an ad, tap the small symbol in its corner.",
+	tabNames: "Baby name",
+	tabMatch: "Are you a match?",
+	matchTitle: "How well do you two match?",
+	matchText: "The sound, rhythm and roots of your two names, in percent.",
+	matchStart: "Show our result",
+	wish: "Country and style",
+	wishAny: "Any",
+	wishStyle: "Style",
+	wishCulture: "Country and culture",
+	wishAuto: "To suit your names",
+	wishDone: "Done",
+	wishCount: "Matching names: {n}",
+	wishChange: "Change country or style",
+	styleModern: "Modern",
+	styleClassic: "Classic",
+	styleMeaning: "Beautiful meaning",
+	styleShort: "Short",
+	meaning: "Meaning: {word}",
+	whyWish: "Fits what you asked for."
 }, Z = (e, t) => e.replace(/\{(\w+)\}/g, (e, n) => t[n] ?? "");
 // src/ui/Why.tsx
-function tn(e, t, n, r, i) {
+function un(e, t, n, r, i) {
 	let a = J(t, n, r, i), [o, s] = [r.trim(), i.trim()];
 	if (a.a && a.a === a.b) return [Z(e.echoBoth, {
 		part: a.a,
@@ -1890,28 +2006,15 @@ function tn(e, t, n, r, i) {
 // site/demo.ts
 var Q = (e) => e.replace(/[&<>"]/g, (e) => `&#${e.charCodeAt(0)};`);
 function $(e, t, n, r) {
-	return !v(e) || !v(t) ? "" : function(e, t, n) {
-		let r = [
-			e,
-			t,
-			n,
-			C,
-			g(),
-			w
-		].join("|");
-		return I?.key !== r && (I = {
-			key: r,
-			result: et(e, t, n)
-		}), I.result;
-	}(e, t, n).names.slice(0, 6).map(({ name: n, culture: i }) => {
-		let a = X(n, e, t).map((e) => e.owner ? `<span class="glow mark-${e.owner}">${Q(e.text)}</span>` : Q(e.text)).join(""), o = K(n, i);
-		return `<li><b class="name">${a}</b><span class="place">${Q(Y(i, r) + (o && o !== n ? ` ${o}` : ""))}</span><span class="why">${tn(r === "de" ? dt : en, n, i, e, t).map(Q).join("<br>")}</span></li>`;
+	return !v(e) || !v(t) ? "" : ot(e, t, n).names.slice(0, 6).map(({ name: n, culture: i }) => {
+		let a = cn(n, e, t).map((e) => e.owner ? `<span class="glow mark-${e.owner}">${Q(e.text)}</span>` : Q(e.text)).join(""), o = K(n, i);
+		return `<li><b class="name">${a}</b><span class="place">${Q(Y(i, r) + (o && o !== n ? ` ${o}` : ""))}</span><span class="why">${un(r === "de" ? X : ln, n, i, e, t).map(Q).join("<br>")}</span></li>`;
 	}).join("");
 }
-var nn = (e) => Object.keys(n).map((t) => Y(t, e)).sort((t, n) => t.localeCompare(n, e));
-function rn(e) {
+var dn = (e) => Object.keys(n).map((t) => Y(t, e)).sort((t, n) => t.localeCompare(n, e));
+function er(e) {
 	let t = document.querySelector("#names-title"), n = new FormData(e), [r, i] = ["a", "b"].map((e) => String(n.get(e)).trim()), a = $(r, i, n.get("sex"), document.documentElement.lang);
 	if (document.querySelector("#error").hidden = !!a, !a) return e.querySelector(v(r) ? "[name=b]" : "[name=a]").focus();
 	document.querySelector("#names").innerHTML = a, t.textContent = t.dataset.title.replace(/\{(a|b)\}/g, (e, t) => t === "a" ? r : i), t.focus({ preventScroll: !0 }), t.scrollIntoView({ block: "start" });
 }
-export { nn as places, $ as results, rn as run };
+export { dn as places, $ as results, er as run };
